@@ -1,4 +1,4 @@
-import * as THREE from 'https://unpkg.com/three@0.160.0/build/three.module.js';
+import * as THREE from 'three';
 import { RoomEnvironment } from 'https://unpkg.com/three@0.160.0/examples/jsm/environments/RoomEnvironment.js';
 
 const D = Math.PI / 180;
@@ -72,6 +72,7 @@ const easeOut = (t) => 1 - Math.pow(1 - t, 3);
 function init(root) {
   if (root.dataset.ready) return;
   root.dataset.ready = '1';
+  root.classList.add('crx-armed');
   const stage = root.querySelector('.crx-stage');
   const canvas = document.createElement('canvas');
   stage.appendChild(canvas);
@@ -82,7 +83,7 @@ function init(root) {
   try {
     renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
   } catch (e) {
-    root.classList.add('crx-nogl');
+    root.classList.add('crx-nogl', 'crx-in');
     return;
   }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
