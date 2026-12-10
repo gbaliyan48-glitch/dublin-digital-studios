@@ -206,6 +206,81 @@ A: Yes. Every site is built mobile-first and tested across phones, tablets and d
 Q: Do you provide hosting and domains?
 A: Domain, hosting and third-party subscriptions are not included in package prices. They are quoted separately, and we advise you on the right options.
 
+## App Development
+
+URL: https://www.dublindigitalstudios.com/services/app-development
+
+We design and build mobile apps and web applications: customer apps, booking and ordering apps, internal tools and MVPs for startups, with the backend, APIs and admin panels behind them.
+
+## What we build
+
+- Mobile apps for iOS and Android, built cross-platform or native depending on what your app needs.
+- Web applications: dashboards, portals, booking systems and internal tools that run in the browser.
+- MVPs for startups: a focused first version to test with real users before you invest in everything.
+- Backends and APIs: Node.js and Express.js backends, databases, payment gateways, CRMs and third-party integrations.
+- Admin panels so your team can manage content, orders and users without a developer.
+
+## Our app development process
+
+1. Discovery: goals, users, must-have features and what can wait for version two.
+2. UX and UI design: user flows, wireframes and visual design you approve before code.
+3. Development in sprints: working builds you can test as we go.
+4. Testing: devices, performance and edge cases.
+5. Launch: App Store and Google Play submission, or web deployment, plus handover.
+
+## What affects app development cost
+
+Cost depends on the number of screens and features, whether you need iOS, Android and web, integrations, the backend, and how polished the design must be. We quote after a discovery call, in writing. Read our guide: How much does app development cost?
+
+## Apps plus growth
+
+Because we are also a performance marketing and creative agency, we can plan your launch campaign, app store visuals and user acquisition alongside the build.
+
+Q: Do you build both iOS and Android apps?
+A: Yes. We build for iOS and Android, either cross-platform from one codebase or natively, depending on what your app needs.
+
+Q: How much does an app cost?
+A: It depends on screens, features, platforms, integrations and the backend. We give a written quote after a free discovery call.
+
+Q: Do you work with clients in Saudi Arabia, the UAE and other countries?
+A: Yes. Our team is based in Noida, India, and builds apps remotely for clients in the Gulf, North America, Australia, Ireland and elsewhere.
+
+## E-commerce Website Development
+
+URL: https://www.dublindigitalstudios.com/services/ecommerce-website-development
+
+DIY store builders get you online. A custom store built around your products, customers and checkout gets you sales. We design and build e-commerce websites, then help you drive traffic to them.
+
+## What is included
+
+- Custom store design that fits your brand, not a theme everyone else uses.
+- Product and category pages written and structured for search and conversion.
+- Checkout and payments: payment gateways, shipping rules, taxes and order emails.
+- Shopify or custom builds, depending on your catalogue, budget and how much control you need.
+- Speed and mobile performance, because most shoppers buy on their phones.
+- Tracking from day one: GA4 e-commerce events and the Meta pixel, so ads can optimise for purchases.
+
+## DIY builder or custom store?
+
+Website builders are a fine start for very small catalogues. A custom or professionally built store makes sense when you need a distinctive brand, faster pages, better product filtering, marketplace or ERP integrations, or a checkout tuned to your customers.
+
+## Launch and growth
+
+We can run your launch on Meta and Google ads, produce product creatives and Reels through our creative studio, and set up SEO for product and category pages.
+
+## Pricing
+
+E-commerce builds usually start from our Professional package ($599 USD) and move to Premium ($999+) as features grow. You get a written quote first. See website development for package details.
+
+Q: Do you build Shopify stores?
+A: Yes. We build on Shopify when it fits, and custom stores when you need more control over design, performance or integrations.
+
+Q: How much does an e-commerce website cost?
+A: E-commerce builds usually start from our $599 Professional package and move to $999+ as features grow. Final pricing is confirmed in a written quote.
+
+Q: Can you also market the store?
+A: Yes. We run Meta and Google ads, produce product creatives and set up SEO for product and category pages.
+
 ## Creative Design & Branding
 
 URL: https://www.dublindigitalstudios.com/services/creative-design
@@ -242,7 +317,7 @@ A: Yes. We work from your logo, colours, fonts and tone of voice, or help you bu
 Q: Do you produce video as well as static design?
 A: Yes. We edit short-form video for Reels, Shorts and ads, alongside static and carousel designs.
 
-## AI Agents & Marketing Automation
+## AI Marketing & AI Agents
 
 URL: https://www.dublindigitalstudios.com/services/ai-agents-automation
 
@@ -271,6 +346,42 @@ A: An AI agent is software that uses a language model to carry out a multi-step 
 
 Q: Will AI replace our marketing team?
 A: No. The goal is to remove repetitive work so your team spends more time on strategy, creative and customers. Important decisions stay with people.
+
+## Digital Marketing Agency in Noida & Delhi NCR
+
+URL: https://www.dublindigitalstudios.com/digital-marketing-agency-noida
+
+Dublin Digital Studios is based in Sector 3, Noida. We help businesses across Noida, Greater Noida, Delhi, Gurgaon and Ghaziabad grow with performance marketing, social media, SEO, websites and apps.
+
+## Your local agency in Noida
+
+Our team works from Sector 3, Noida, so NCR businesses can meet us in person as well as on calls and WhatsApp. We work with businesses across Delhi NCR and with clients in other countries.
+
+## Services for Noida and Delhi NCR businesses
+
+- Website development from $299 USD, custom-designed and mobile-first.
+- Performance marketing on Meta, Google and YouTube, built around leads, calls and WhatsApp enquiries.
+- Social media marketing with Reels and festive campaign creatives.
+- SEO and local SEO, including Google Business Profile, so you appear in local search and Maps.
+- App development and e-commerce websites.
+- AI agents that reply to new leads quickly.
+
+## Industries we serve in NCR
+
+Healthcare and clinics, real estate, education and institutes, restaurants and cafés, beauty and salons, product brands and e-commerce, service providers, political campaigns and astrology.
+
+## Choosing the best digital marketing agency in Noida
+
+Visit or call the agencies on your shortlist, look at their live work, ask how they track leads and who owns your ad accounts and website. Our 12-question checklist works for any city.
+
+Q: Where is your office in Noida?
+A: Our team is based in Sector 3, Noida, Uttar Pradesh. Message us on WhatsApp at +91 88400 06050 to arrange a meeting.
+
+Q: Do you serve Delhi, Gurgaon and Ghaziabad?
+A: Yes. We work with businesses across Delhi NCR, including Delhi, Gurgaon, Ghaziabad and Greater Noida.
+
+Q: How much does a website cost in Noida?
+A: Our website packages start at $299 USD (Starter), $599 (Professional) and $999+ (Advanced Custom), confirmed in a written quote.
 
 ## Digital Marketing Agency for Dublin Businesses
 
@@ -449,6 +560,45 @@ A: Our website packages start at $299 USD (Starter), $599 (Professional) and $99
 
 Q: Do you have an office in Dubai?
 A: No. Our team is based in India, 1.5 hours ahead of the UAE, and works remotely with Dubai and UAE businesses over video calls and WhatsApp.
+
+## Web Development Company for Dubai & UAE
+
+URL: https://www.dublindigitalstudios.com/web-development-company-dubai
+
+Custom websites, e-commerce stores and web apps for businesses in Dubai, Abu Dhabi and Sharjah, designed for an international audience and built to load fast on mobile.
+
+## Websites built for the UAE market
+
+- Premium, custom design for a market used to high production values, with no recycled templates.
+- Bilingual English and Arabic with right-to-left (RTL) layouts. Arabic copy comes from you or your translator; we handle layout, development and testing.
+- WhatsApp-first enquiries with click-to-chat buttons tracked in GA4.
+- Real estate listings, booking systems and e-commerce for the sectors that drive UAE search demand.
+- Speed and SEO built in, so your site can rank for searches like "web development company in dubai".
+
+## Packages and pricing (USD)
+
+- Starter: Custom Business Website, from $299
+- Professional: Professional Business Website, from $599
+- Premium: Advanced Custom Website, from $999+
+
+Final pricing depends on scope and is confirmed in a written quote. Domain, hosting and subscriptions are quoted separately.
+
+## How we work with UAE clients
+
+Our team in Noida, India, is only 1.5 hours ahead of the UAE, so we share the working day. Calls, design reviews and updates happen online and on WhatsApp. See also our digital marketing services for Dubai.
+
+## Choosing the best web development company in Dubai
+
+Ask for live websites, a written quote, who owns the code and domain, how the site will be hosted and maintained, and whether SEO basics are included. Read how much a website costs in 2026.
+
+Q: Do you have an office in Dubai?
+A: No. Our team is based in Noida, India, 1.5 hours ahead of the UAE, and works with Dubai and UAE businesses remotely over video calls and WhatsApp.
+
+Q: Do you build Arabic websites?
+A: Yes. We build bilingual English and Arabic websites with right-to-left layouts. The Arabic text is supplied by you or a translator.
+
+Q: How much does a website cost in Dubai with you?
+A: Our packages start at $299 USD (Starter), $599 (Professional) and $999+ (Advanced Custom), confirmed in a written quote.
 
 ## Digital Marketing Agency for Philippines
 
@@ -664,6 +814,140 @@ A: Our website packages start at $299 USD (Starter), $599 (Professional) and $99
 
 Q: Do you work with South African businesses?
 A: Yes. We work remotely with South African businesses, with most of the working day overlapping between our time zones.
+
+## Digital Marketing for Small Businesses
+
+URL: https://www.dublindigitalstudios.com/digital-marketing-agency-small-business
+
+Small businesses need marketing that pays for itself, with no long contracts and no jargon. We build your website, run the ads and content that bring customers in, and report in plain language.
+
+## What small businesses get from us
+
+- A website that converts, from $299 USD, custom-designed and mobile-first.
+- Google Ads and Meta ads focused on calls, bookings, WhatsApp chats and sales.
+- Local SEO and Google Business Profile setup, so you show up when nearby customers search.
+- Social media content, including Reels and short-form video, on a realistic posting plan.
+- Simple reporting: what you spent, what came back and what we will do next.
+
+## How we keep it affordable
+
+We are a remote team based in India, so you get agency-level strategy, creative and development without big-city agency overheads. Pricing is in US dollars and every project gets a written quote.
+
+## A sensible first 90 days
+
+1. Weeks 1–2: tracking, offer and website or landing page fixes.
+2. Weeks 3–6: launch ads with several creative angles; start local SEO.
+3. Weeks 7–12: put more budget into what works, cut what does not, and add content.
+
+Read the full plan: Performance marketing on a small budget.
+
+## Who we help
+
+Restaurants, clinics, salons and beauty brands, real estate agents, contractors and home services, e-commerce stores, professional services and local retailers.
+
+Q: How much does digital marketing cost for a small business?
+A: It depends on your goals and ad budget. Websites start at $299 USD, and we scope marketing plans to what you can invest, with a written quote.
+
+Q: Do I need a long contract?
+A: No. We prefer to earn the next month with results.
+
+Q: Do you work with small businesses in the USA?
+A: Yes. We work remotely with small businesses in the USA, Canada, Ireland, Australia and other countries.
+
+## Real Estate Marketing
+
+URL: https://www.dublindigitalstudios.com/industries/real-estate-marketing
+
+Property buyers research online for weeks before they call. We make sure developers, brokers and agents show up with strong creative, fast listing pages and ads aimed at qualified buyers, not just clicks.
+
+## What we do for real estate
+
+- Lead generation campaigns on Meta and Google for launches, off-plan projects and ready properties.
+- Real estate SEO, one of the fastest-rising searches in Dubai: project, area and property-type pages that rank.
+- Listing and project websites with galleries, floor plans, enquiry forms and WhatsApp buttons.
+- Creative: project reveal videos, Reels, carousels and launch key visuals.
+- Lead quality tracking: we track WhatsApp conversations and qualified leads in GA4, not just form fills.
+
+## Markets
+
+We work with property businesses in Dubai and the UAE, Saudi Arabia, India and Noida and other markets.
+
+Q: Do you run real estate ads in Dubai?
+A: Yes. We run Meta and Google campaigns for Dubai and UAE property businesses, remotely from our team in India.
+
+Q: How do you improve lead quality?
+A: We use qualifying questions, WhatsApp-first enquiries and conversion tracking so budget moves to the campaigns that produce real buyers.
+
+## Healthcare & Dental Marketing
+
+URL: https://www.dublindigitalstudios.com/industries/healthcare-dental-marketing
+
+Patients choose clinics they trust, and they decide online. We build clinic websites, local SEO and ad campaigns that make it easy to find you, trust you and book.
+
+## What we do for clinics
+
+- Clinic websites with service pages, doctor profiles, online booking and WhatsApp or call buttons. Dental clinic website design searches are rising fast in Australia.
+- Local SEO and Google Business Profile so you appear for "[treatment] near me" in your area.
+- Google Ads for high-intent treatments, with call and booking tracking.
+- Social content that educates patients and builds trust.
+
+## Responsible healthcare marketing
+
+Healthcare advertising has rules that vary by country. We write accurate, non-misleading content, avoid unverifiable claims, and you approve all clinical statements.
+
+Healthcare is one of our core categories, alongside real estate and professional services.
+
+Q: Do you build websites for dental clinics?
+A: Yes. We build clinic websites with treatment pages, doctor profiles, booking and local SEO.
+
+Q: Who approves medical content?
+A: You do. We draft accurate, non-misleading copy, and your clinicians approve every clinical statement.
+
+## Contractors & Home Services Marketing
+
+URL: https://www.dublindigitalstudios.com/industries/contractors-home-services-marketing
+
+When a pipe bursts or a renovation starts, customers search and call the first trustworthy result. We build websites, local SEO and ads that make your phone ring.
+
+## What we do for contractors
+
+- Websites built for calls: click-to-call, quote forms, service area pages and before/after galleries.
+- Local SEO for every service and town you cover.
+- Google Ads and Local Services-style campaigns focused on calls and quote requests.
+- Social media marketing for contractors, a rising search in Canada: project videos, before/afters and reviews.
+- Call and lead tracking so you know which jobs came from which channel.
+
+## Markets
+
+We work remotely with trades and home service businesses in Canada, the USA and Australia. See also our small business marketing.
+
+Q: Can you help a small trade business get more calls?
+A: Yes. We focus on a fast website with click-to-call, local SEO for your service area and Google Ads for high-intent searches.
+
+## Law Firm Marketing
+
+URL: https://www.dublindigitalstudios.com/industries/law-firm-marketing
+
+Clients looking for a lawyer want expertise and trust, fast. We build professional law firm websites, practice area pages, legal SEO and ad campaigns that turn searches into consultations.
+
+## What we do for law firms
+
+- Law firm websites with practice area pages, attorney profiles, case types and consultation booking. Website design for law firms is a rising search in Canada.
+- Legal SEO for practice areas and locations, plus FAQ content that answers real client questions.
+- Google Ads for high-value practice areas, with call and form tracking.
+- Content and AI search visibility so assistants can describe your firm accurately.
+
+## Compliance
+
+Legal advertising rules differ by jurisdiction. We avoid guarantees of outcomes and misleading claims, and your firm approves all content.
+
+We work remotely with firms in the USA, Canada, Ireland and other markets.
+
+Q: Do you build websites for law firms?
+A: Yes. We build law firm websites with practice area pages, attorney profiles and consultation booking.
+
+Q: Do you follow legal advertising rules?
+A: We avoid outcome guarantees and misleading claims, and your firm approves all content against the rules in your jurisdiction.
 
 ## What Is Generative Engine Optimisation (GEO)? A 2026 Guide to AI Search Visibility
 
@@ -913,3 +1197,72 @@ A small budget forces focus, and focus is good for performance marketing. Here i
 - Judging results after two or three days.
 
 Dublin Digital Studios runs performance marketing for businesses in Dublin, Ireland, India and worldwide. Message us on WhatsApp for a free growth audit.
+
+## How Much Does App Development Cost in 2026? What Drives the Price
+
+URL: https://www.dublindigitalstudios.com/blog/how-much-does-app-development-cost
+Author: Gaurav Singh Baliyan, Owner, Dublin Digital Studios. Published 2026-12-10.
+
+"How much does an app cost?" is one of the most searched questions in app development, and the honest answer is: it depends on what the app must do. Here are the factors that move the price, so you can scope and compare quotes with confidence.
+
+## The 7 factors that drive app development cost
+
+1. Platforms. iOS only, Android only, both, or web too. Cross-platform builds can cover iOS and Android from one codebase.
+2. Number of screens and features. Each login flow, profile, search, cart or chat adds design and development time.
+3. Design polish. A clean standard interface costs less than custom animations and a fully bespoke design system.
+4. Backend. Apps that store data, sync between users or run business logic need a server, database and admin panel.
+5. Integrations. Payments, maps, CRMs, booking systems and third-party APIs each add work.
+6. Security and compliance. Health, finance and personal data need extra care.
+7. Maintenance. Operating system updates, bug fixes and new features continue after launch.
+
+## Start with an MVP
+
+A minimum viable product (MVP) is the smallest version that solves the core problem for real users. It costs a fraction of a full platform and tells you what to build next. List every feature you want, then mark each one "launch" or "later". Be strict.
+
+## How to compare app development quotes
+
+- Make sure each quote covers the same features, platforms and backend.
+- Ask who owns the source code and app store accounts.
+- Ask what testing, launch support and maintenance are included.
+- Ask to see live apps the team has shipped.
+
+## Get a quote
+
+Dublin Digital Studios builds mobile and web apps for clients in India, the Gulf, North America, Australia and worldwide. We quote in writing after a free discovery call.
+
+## SEO Agency Pricing in 2026: What You Pay For and How to Compare
+
+URL: https://www.dublindigitalstudios.com/blog/seo-agency-pricing
+Author: Gaurav Singh Baliyan, Owner, Dublin Digital Studios. Published 2026-12-10.
+
+"SEO agency pricing" searches are rising, and for good reason: SEO proposals are hard to compare. Here is how agencies typically price SEO, what should be included, and how to judge value.
+
+## How SEO agencies price their work
+
+- Monthly retainers: ongoing technical work, content and reporting. The most common model.
+- Project fees: a one-off audit, a site migration or a technical fix list.
+- Hourly consulting: advice for in-house teams that do the work themselves.
+
+## What a good SEO engagement includes in 2026
+
+- Technical SEO: crawlability, indexing, speed, mobile, structured data and sitemaps.
+- Content: service pages, location pages and articles that answer real customer questions.
+- Authority: genuine mentions, directory listings, reviews and links, never bought link schemes.
+- AI search visibility (GEO): making sure Google AI Overviews, ChatGPT and other assistants can read and cite your business correctly.
+- Reporting from Google Search Console and GA4, tied to leads and sales.
+
+## Red flags
+
+- Guaranteed rankings or "page one in 30 days".
+- Large numbers of cheap backlinks.
+- No access to your own Search Console and analytics.
+- Reports full of rankings but no leads or revenue.
+
+## Questions to ask
+
+1. What will you fix in the first month, and why?
+2. Which pages and keywords will you target first?
+3. How will you measure results in leads and revenue?
+4. Who does the work, and how often do we talk?
+
+Dublin Digital Studios offers SEO and AI search optimisation with written quotes and transparent reporting.
