@@ -62,3 +62,6 @@ h3{font-size:22px;line-height:1.25;margin:28px 0 8px}
 .ftr img{height:56px;width:auto}
 @media (prefers-reduced-motion:reduce){*{transition:none !important}}
 .tbl{overflow-x:auto;margin:20px 0}.tbl table{border-collapse:collapse;width:100%;font-size:15px}.tbl th,.tbl td{border:1px solid #313030;padding:10px 12px;text-align:left;vertical-align:top}.tbl th{background:#1C1B1B;color:#fff;font-weight:600}
+.hero-img{background:linear-gradient(90deg,rgba(17,17,17,.97) 0%,rgba(17,17,17,.88) 42%,rgba(17,17,17,.45) 75%,rgba(17,17,17,.25) 100%),var(--hero) center/cover no-repeat}
+@media (max-width:760px){.hero-img{background:linear-gradient(180deg,rgba(17,17,17,.75),rgba(17,17,17,.93)),var(--hero) center/cover no-repeat}}
+.card-img{max-width:none;width:calc(100% + 48px);margin:-24px -24px 6px;aspect-ratio:16/9;object-fit:cover;border-radius:20px 20px 0 0;display:block;height:auto}
