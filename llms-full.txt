@@ -949,6 +949,251 @@ A: Yes. We build law firm websites with practice area pages, attorney profiles a
 Q: Do you follow legal advertising rules?
 A: We avoid outcome guarantees and misleading claims, and your firm approves all content against the rules in your jurisdiction.
 
+## Performance Marketing vs Digital Marketing: What's the Difference and Which Does Your Business Need?
+
+URL: https://www.dublindigitalstudios.com/blog/performance-marketing-vs-digital-marketing
+Author: Gaurav Singh Baliyan, Owner, Dublin Digital Studios. Published 2026-12-10.
+
+"Performance marketing" is searched more than 22,000 times a month in India, and many of those searches are business owners trying to understand how it differs from digital marketing. The short answer: performance marketing is a part of digital marketing, defined by how it is paid for and measured.
+
+## What is digital marketing?
+
+Digital marketing is every way a business reaches customers online: your website, SEO, social media, content, email, WhatsApp, paid ads and online reputation. Some of it builds results slowly (SEO, content, brand), and some of it is designed to produce results quickly (ads).
+
+## What is performance marketing?
+
+Performance marketing is the part of digital marketing where spend is tied directly to a measurable action: a lead, a sale, an app install or a booking. In India that usually means:
+
+- Meta ads (Facebook and Instagram), including lead forms and click-to-WhatsApp ads.
+- Google Ads: Search, Performance Max, YouTube and Shopping.
+- Marketplace and app campaigns for e-commerce and apps.
+
+Every rupee is tracked against results such as cost per lead (CPL), cost per acquisition (CPA) and return on ad spend (ROAS).
+
+## The key differences
+
+| | Digital marketing | Performance marketing |
+| --- | --- | --- |
+| Scope | All online marketing | Paid campaigns tied to actions |
+| Main goal | Visibility, trust and demand over time | Leads and sales now |
+| Measured by | Traffic, rankings, engagement, leads | CPL, CPA, ROAS, revenue |
+| Speed | Months for SEO and content | Days to weeks |
+| Stops when budget stops? | SEO and content keep working | Results stop when ads stop |
+
+## Which does your business need?
+
+Most Indian businesses need both, in a sensible order:
+
+1. Fix the foundations: a fast website or landing page, GA4 and conversion tracking, and a clear offer.
+2. Start performance marketing to get leads now, testing several creative angles on Meta and high-intent keywords on Google.
+3. Build long-term digital marketing alongside it: SEO, Reels and content, and reviews, so your cost per lead falls over time.
+
+## Common mistakes Indian businesses make
+
+- Running ads to a slow or confusing website.
+- Judging campaigns after two days.
+- Measuring likes instead of leads and sales.
+- Never testing new creatives, so results decline as audiences tire of the same ad.
+- Ignoring WhatsApp, where many Indian customers prefer to enquire.
+
+## How we help
+
+Dublin Digital Studios is a performance marketing and digital marketing agency based in Noida, working with businesses across India. Message us on WhatsApp for a free audit of your ads and website.
+
+## Trading Online Voucher Ireland: How Small Businesses Can Get Up to €2,500 Towards Trading Online
+
+URL: https://www.dublindigitalstudios.com/blog/trading-online-voucher-ireland-guide
+Author: Gaurav Singh Baliyan, Owner, Dublin Digital Studios. Published 2026-12-10.
+
+If you run a small business in Ireland and want to sell or take bookings online, the Trading Online Voucher Scheme can cover part of the cost. It is delivered by the 31 Local Enterprise Offices (LEOs). Details and availability can change, so always confirm with your own LEO before you commit to a project.
+
+## What is the Trading Online Voucher?
+
+The voucher is matched funding for small businesses to build or improve their ability to trade online. Local Enterprise Office pages describe it as 50% of eligible costs, up to a maximum of €2,500, excluding VAT. That means a €5,000 project could receive up to €2,500, and you fund the rest.
+
+## Who usually qualifies
+
+According to Local Enterprise Office guidance, applicants typically need to:
+
+- Be based in the Republic of Ireland.
+- Have 10 or fewer employees.
+- Have been trading for at least six months.
+- Have a limited online trading presence today.
+- Attend an information seminar or webinar with their LEO before applying.
+
+Some sectors are excluded by their business classification, and approval is competitive, so eligibility does not guarantee a voucher. Businesses that already received one may be able to apply for a second voucher for upgrades.
+
+## What it can pay for
+
+The focus is on trading online: e-commerce, online booking and payment systems, and the digital marketing that drives online sales. Some LEOs list a basic brochure website (with no online trading) as ineligible, so plan a project that genuinely lets customers buy, book or pay online.
+
+Typical eligible ideas include:
+
+- An e-commerce store or online ordering system.
+- Online booking with payment for services.
+- Digital marketing to promote your new online sales channel.
+
+## How to plan a strong application
+
+1. Start with the outcome: what will customers be able to do online that they cannot do now?
+2. Get a written quote that itemises the work. Your LEO will want to see what you are paying for.
+3. Do not start or pay before approval. Spending incurred before approval is generally ineligible.
+4. Plan the timing. Approved vouchers usually have a drawdown deadline, so be ready to deliver.
+5. Track results. Recipients are asked to report on online trading afterwards, so set up GA4 and sales tracking from day one.
+
+## How Dublin Digital Studios can help
+
+We build e-commerce websites, online booking systems and performance marketing campaigns for Irish businesses, working remotely from India. We can provide an itemised quote for your LEO application. Your application, eligibility and approval are between you and your Local Enterprise Office.
+
+## Sources
+
+- Local Enterprise Office Sligo: Trading Online Voucher overview
+- Local Enterprise Office Wexford: eligibility
+- Local Enterprise Office Dún Laoghaire-Rathdown: what is not covered
+
+## Small Business Digital Marketing Plan for US Businesses: A Practical 2026 Template
+
+URL: https://www.dublindigitalstudios.com/blog/small-business-digital-marketing-plan-usa
+Author: Gaurav Singh Baliyan, Owner, Dublin Digital Studios. Published 2026-12-10.
+
+Searches like "digital marketing agency for small business" run into the thousands each month in the US. Owners know they need marketing; what they lack is a plan that fits their time and budget. Here is one.
+
+## Step 1: Get the foundations right (weeks 1–2)
+
+- A fast, mobile-first website with a clear headline, your service area, prices or "from" prices, reviews and one obvious call to action.
+- Google Business Profile: complete every field, add photos and services, and ask happy customers for reviews. For local businesses this is often the single most valuable free listing.
+- Tracking: GA4, call tracking and conversion events for forms, calls and bookings.
+
+## Step 2: Capture people already searching (weeks 2–6)
+
+- Google Ads Search campaigns on high-intent keywords ("[service] + [city]", "emergency [service]"), sending traffic to matching landing pages.
+- Local SEO: a page for each core service and each main town you serve, with genuinely useful content.
+- AI search readiness: clear facts, structured data and FAQs so Google AI Overviews and assistants describe you correctly.
+
+## Step 3: Create demand (weeks 4–12)
+
+- Meta ads (Facebook and Instagram) with short videos, before/after content and offers. US ad auctions are competitive, so test several creative angles rather than tiny tweaks.
+- Short-form video on Instagram Reels, TikTok and YouTube Shorts.
+- Email: a simple monthly newsletter and automated follow-ups for leads who did not buy.
+
+## A simple budget split to start
+
+There is no universal number, but many small businesses start by splitting their monthly ad budget roughly between Google Search (capturing demand) and Meta (creating demand), then shift money to whichever produces cheaper customers after a few weeks of data.
+
+## What to measure every month
+
+- Leads and sales by channel, from GA4 and your call tracking.
+- Cost per lead and cost per customer.
+- Google Business Profile calls, direction requests and reviews.
+- Organic traffic and rankings for your service pages.
+
+## Mistakes to avoid
+
+- Spreading a small budget across five platforms.
+- Running ads to your homepage instead of a focused landing page.
+- No follow-up process, so leads go cold.
+- Long agency contracts before results.
+
+## Get help
+
+Dublin Digital Studios works with US small businesses remotely, with websites from $299 and clear, written quotes. See our USA page.
+
+## Mobile App Development in Saudi Arabia: Features, PDPL, Arabic UX and How to Choose a Company
+
+URL: https://www.dublindigitalstudios.com/blog/mobile-app-development-saudi-arabia
+Author: Gaurav Singh Baliyan, Owner, Dublin Digital Studios. Published 2026-12-10.
+
+"Mobile app development companies in Saudi Arabia" became a breakout search on Google Trends this year. Saudi customers bank, shop, book and order on their phones, and businesses are racing to meet them there. Before you hire a developer, here is what to plan for.
+
+## 1. Design for Arabic first, not as an afterthought
+
+Most Saudi users expect Arabic. A good Arabic app is not just mirrored English:
+
+- Right-to-left (RTL) layouts that flip navigation, icons and swipe directions correctly.
+- Arabic typography that stays readable at small sizes.
+- Bilingual switching for users who prefer English.
+- Arabic copy written natively, not machine-translated.
+
+## 2. Plan for the PDPL from day one
+
+Saudi Arabia's Personal Data Protection Law (PDPL) governs personal data, and legal guides note it applies to any entity processing data of Saudi residents, wherever that entity is based. For an app that means planning consent, privacy notices, data minimisation, security and where data is stored. Get advice from a qualified Saudi legal adviser; your developer should build to that advice.
+
+## 3. Local payments and integrations
+
+Plan which payment methods your customers expect, plus integrations such as maps, delivery, SMS or WhatsApp notifications, and your CRM or ERP. Each integration adds time and cost.
+
+## 4. What drives the cost
+
+Industry guides for the Saudi market quote wide ranges, from tens of thousands of riyals for simple apps to far more for enterprise platforms. The real drivers are:
+
+- Platforms (iOS, Android, web) and number of screens.
+- Backend, admin panel and integrations.
+- Arabic and English content and RTL design.
+- Security and compliance work.
+- Ongoing maintenance and updates.
+
+Start with a focused MVP that solves one core problem well, then grow. Read our general guide: How much does app development cost?
+
+## 5. How to choose a mobile app development company
+
+- Ask to see live Arabic apps they have shipped.
+- Confirm who owns the code and the App Store and Google Play accounts.
+- Ask how they handle PDPL requirements, security and testing.
+- Get a written, itemised quote and a clear timeline.
+- Check time zone overlap and communication. Saudi Arabia is just 2.5 hours behind India, so remote teams there share nearly the whole working day.
+
+## How we help
+
+Dublin Digital Studios builds mobile and web apps for businesses in Saudi Arabia, with RTL-ready design and launch marketing through our performance and creative teams. Arabic copy is supplied by you or your translator.
+
+## Sources
+
+- Chambers Practice Guides: TMT 2026 comparisons (PDPL scope)
+
+## Social Media Marketing for Contractors in Canada: A 2026 Playbook
+
+URL: https://www.dublindigitalstudios.com/blog/social-media-marketing-for-contractors-canada
+Author: Gaurav Singh Baliyan, Owner, Dublin Digital Studios. Published 2026-12-10.
+
+Searches for "social media marketing for contractors" rose sharply in Canada this year. Renovation, roofing, landscaping, HVAC, plumbing and electrical businesses are realising that homeowners check Instagram and Facebook before they call. Here is a playbook you can run in a few hours a week.
+
+## 1. Post proof, not promotions
+
+Homeowners want to see that you do good work and turn up on time. The best-performing contractor content is:
+
+- Before and after photos and short videos of real jobs (with the client's permission).
+- Time-lapse of a job from start to finish.
+- Quick tips: "3 signs your furnace needs servicing before winter".
+- Meet the crew: the people who will be in the customer's home.
+- Reviews: screenshots or short clips from happy customers.
+
+## 2. Plan around Canadian seasons
+
+Your content calendar should follow the weather: roofing and exterior work in spring and summer, heating and insulation before winter, snow removal and emergency services when the first storm hits. Plan campaigns a few weeks before demand spikes.
+
+## 3. Use Facebook and Instagram ads locally
+
+- Target your service area by postal code or radius.
+- Use before/after videos as ads, with a clear offer ("free estimate this month").
+- Send people to a quote form or click-to-call landing page, not just your profile.
+- Retarget website visitors who did not request a quote.
+
+## 4. Turn reviews into a system
+
+After every job, send a short message asking for a Google review. Reviews feed your Google Business Profile, your website and your social posts.
+
+## 5. Follow Canada's anti-spam rules for email and texts
+
+Canada's Anti-Spam Legislation (CASL) sets consent rules for commercial emails and text messages. Get clear consent before adding customers to newsletters or promotional texts, identify your business, and include an easy unsubscribe.
+
+## 6. Measure what matters
+
+Track quote requests, calls and booked jobs from social media, not just likes. Use GA4 and call tracking so you know which posts and ads produce paying customers.
+
+## How we help
+
+Dublin Digital Studios runs social media marketing and marketing for contractors and home services for businesses in Canada, working remotely with overnight turnaround on content.
+
 ## What Is Generative Engine Optimisation (GEO)? A 2026 Guide to AI Search Visibility
 
 URL: https://www.dublindigitalstudios.com/blog/what-is-generative-engine-optimization-geo
