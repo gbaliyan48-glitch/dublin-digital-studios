@@ -155,7 +155,7 @@ html{scroll-behavior:smooth}
 <div style="display: flex; transition: transform 1000ms var(--eio); transform: {{ trackX }}">
 
 <div style="width: 100%; flex-shrink: 0; position: relative; aspect-ratio: 16 / 9; background: #111111">
-<video ref="{{ videoRef }}" src="assets/showreel.mp4" muted="{{ true }}" autoPlay="{{ true }}" playsInline="{{ true }}" preload="auto" aria-label="Dublin Digital Studios showreel" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block"></video>
+<video ref="{{ videoRef }}" src="assets/showreel-silent.mp4" muted="{{ true }}" autoPlay="{{ true }}" playsInline="{{ true }}" preload="auto" aria-label="Dublin Digital Studios showreel" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block"></video>
 
 </div>
 <div style="width: 100%; flex-shrink: 0; position: relative; aspect-ratio: 16 / 9; background: #111111">
@@ -955,7 +955,12 @@ class Component extends DCLogic {
     this.video = null;
     this.videoRef = (el) => {
       this.video = el;
-      if (el) { el.muted = true; el.volume = 0; const p = el.play(); if (p && p.catch) p.catch(() => {}); }
+      if (el) {
+        const hush = () => { if (!el.muted) el.muted = true; if (el.volume !== 0) el.volume = 0; };
+        el.defaultMuted = true; el.setAttribute('muted', ''); hush();
+        if (!el.__hushed) { el.__hushed = true; ['volumechange', 'play', 'playing', 'loadedmetadata'].forEach((ev) => el.addEventListener(ev, hush)); }
+        const p = el.play(); if (p && p.catch) p.catch(() => {});
+      }
     };
   }
   wa(msg) {
