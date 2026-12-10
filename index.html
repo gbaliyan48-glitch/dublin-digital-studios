@@ -399,7 +399,7 @@ html{scroll-behavior:smooth}
 .cur{position:fixed;left:0;top:0;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#FFD600;box-shadow:0 0 0 1.5px #111111;pointer-events:none;z-index:200;opacity:0;transition:opacity 250ms ease-out,width 450ms var(--eo),height 450ms var(--eo),margin 450ms var(--eo),background-color 300ms}.cur.on{opacity:1}.cur.big{width:52px;height:52px;margin:-26px 0 0 -26px;background:rgba(255,214,0,0.22)}
 .progress{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#FFD600;transform:scaleX(0);transform-origin:left}
 .mnav-btn{display:none}.mnav{animation:mnavIn 500ms var(--eo) both}@keyframes mnavIn{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
-.vmq{will-change:transform}.wsc img{transition:transform .5s ease}.wsc:hover img{transform:scale(1.05)}.hdr-cta{white-space:nowrap}
+.wdx{perspective:1400px}.wdx-stage{position:absolute;inset:6% 0 4% 8%;border-radius:32px;background:#111111;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:32px 32px;box-shadow:0 40px 80px -40px rgba(17,17,17,.6)}.wdx-glow{position:absolute;left:30%;top:20%;width:60%;height:60%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,0,.45),rgba(255,214,0,0));filter:blur(10px);animation:wdx-pulse 6s ease-in-out infinite}.wdx-browser{position:absolute;left:14%;top:15%;width:78%;border-radius:14px;overflow:hidden;background:#1C1B1B;border:1px solid #313030;box-shadow:0 50px 80px -30px rgba(0,0,0,.7),0 0 0 6px rgba(255,214,0,.0);transform:rotateY(-12deg) rotateX(5deg) rotateZ(-1deg);transform-style:preserve-3d;animation:wdx-float 7s ease-in-out infinite}.wdx-bar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#1C1B1B;border-bottom:1px solid #313030}.wdx-bar i{width:9px;height:9px;border-radius:50%;display:block}.wdx-url{margin-left:10px;flex:1;display:flex;align-items:center;gap:6px;height:22px;padding:0 10px;border-radius:9999px;background:#111111;color:#C8C6C5;font:500 11px/1 'Spline Sans Mono',monospace;overflow:hidden}.wdx-swap{position:relative;display:block;flex:1;height:14px}.wdx-swap>span{position:absolute;left:0;top:0;white-space:nowrap;opacity:0;animation:wdx-txt 16s infinite;animation-delay:calc(var(--k)*4s)}.wdx-screen{position:relative;aspect-ratio:16/10;overflow:hidden;background:#111}.wdx-sl{position:absolute;inset:0;width:100%;height:100% !important;max-width:none !important;object-fit:cover;opacity:0;animation:wdx-img 16s infinite;animation-delay:calc(var(--k)*4s)}.wdx-tag{position:absolute;right:12px;bottom:12px;display:flex;align-items:center;gap:8px;height:28px;padding:0 14px 0 10px;min-width:170px;border-radius:9999px;background:#FFD600;color:#111;font:700 11px/1 'Spline Sans Mono',monospace;letter-spacing:.5px;box-shadow:0 8px 20px -8px rgba(0,0,0,.5)}.wdx-tag b{width:8px;height:8px;border-radius:50%;background:#111;animation:wdx-blink 1.2s infinite}.wdx-tag .wdx-swap{height:12px}.wdx-mini{position:absolute;left:0;bottom:6%;width:34%;border-radius:14px;overflow:hidden;background:#ffffff;border:1px solid #C8C6C5;box-shadow:0 30px 50px -20px rgba(17,17,17,.55);transform:rotate(-6deg);animation:wdx-float2 6s ease-in-out infinite}.wdx-mini-bar{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;background:#111}.wdx-mini-bar span{width:28%;height:8px;border-radius:9999px;background:#FFD600}.wdx-mini-screen{position:relative;aspect-ratio:4/3}.wdx-badge{position:absolute;right:0;top:0;width:20%;max-width:120px;filter:drop-shadow(0 14px 20px rgba(17,17,17,.3))}.wdx-spin{transform-origin:60px 60px;animation:wdx-rot 14s linear infinite}.wdx-chip{position:absolute;left:var(--x);top:var(--y);display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:9999px;background:#ffffff;color:#111;font:600 13px/1 'Inter',system-ui,sans-serif;white-space:nowrap;border:1px solid #E5E2E1;box-shadow:0 14px 30px -14px rgba(17,17,17,.45);animation:wdx-bob 5s ease-in-out infinite;animation-delay:var(--d)}.wdx-chip b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#111;color:#FFD600;font-size:11px}.wdx-chip-y{background:#FFD600;border-color:#FFD600}.wdx-cursor{position:absolute;left:58%;top:58%;filter:drop-shadow(0 4px 6px rgba(0,0,0,.4));animation:wdx-cur 8s ease-in-out infinite}@keyframes wdx-img{0%{opacity:0;transform:scale(1.08)}4%,25%{opacity:1}29%,100%{opacity:0;transform:scale(1)}}@keyframes wdx-txt{0%{opacity:0;transform:translateY(6px)}3%,24%{opacity:1;transform:none}28%,100%{opacity:0;transform:translateY(-6px)}}@keyframes wdx-float{0%,100%{transform:rotateY(-12deg) rotateX(5deg) rotateZ(-1deg) translateY(0)}50%{transform:rotateY(-8deg) rotateX(3deg) rotateZ(-1deg) translateY(-10px)}}@keyframes wdx-float2{0%,100%{transform:rotate(-6deg) translateY(0)}50%{transform:rotate(-4deg) translateY(-12px)}}@keyframes wdx-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}@keyframes wdx-rot{to{transform:rotate(360deg)}}@keyframes wdx-pulse{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.1)}}@keyframes wdx-blink{50%{opacity:.25}}@keyframes wdx-cur{0%,100%{transform:translate(0,0)}30%{transform:translate(-120%,-160%)}36%{transform:translate(-120%,-160%) scale(.85)}40%{transform:translate(-120%,-160%)}70%{transform:translate(90%,-40%)}76%{transform:translate(90%,-40%) scale(.85)}80%{transform:translate(90%,-40%)}}@media (max-width:600px){.wdx-chip{font-size:10.5px;padding:6px 9px;gap:6px}.wdx-tag{right:8px;bottom:8px}.wdx-chip b{width:18px;height:18px}.wdx-tag{min-width:140px;font-size:10px}.wdx-cursor{display:none}}@media (prefers-reduced-motion:reduce){.wdx *{animation:none !important}.wdx-sl[style*="--k:0"],.wdx-swap>span[style*="--k:0"]{opacity:1}}.vmq{will-change:transform}.wsc img{transition:transform .5s ease}.wsc:hover img{transform:scale(1.05)}.hdr-cta{white-space:nowrap}
 @media (max-width:767px){.mnav-btn{display:flex}}@media (max-width:479px){.hdr-cta{display:none !important}}
 @supports (animation-timeline: view()){
 .sx{animation:sxIn linear both;animation-timeline:view();animation-range:entry 0% entry 60%}@keyframes sxIn{from{clip-path:inset(0 5% 0 5% round 56px)}to{clip-path:inset(0 0 0 0 round 0)}}
@@ -724,7 +724,7 @@ html{scroll-behavior:smooth}
 <div class="cd-stage" role="region" aria-roledescription="carousel" aria-label="Our creative designs, auto-scrolling. Drag to browse, select a design to enlarge it." style="position: relative; height: clamp(360px, 38vw, 500px); margin-top: 24px; perspective: 1300px; perspective-origin: 50% 50%; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none">
 <div class="cd-track" style="position: absolute; inset: 0; transform-style: preserve-3d">
 
-<button type="button" class="cd-card" data-cd="0" aria-label="View design: Digital Wellness, Awareness Campaign" style="position: absolute; left: 50%; top: 50%; width: clamp(200px, 21vw, 300px); aspect-ratio: 4 / 5; margin: 0px; padding: 0px; border: 0px; border-radius: 26px; overflow: hidden; background: rgb(28, 27, 27); cursor: pointer; box-shadow: rgba(17, 17, 17, 0.5) 0px 22px 40px -22px, rgba(17, 17, 17, 0.06) 0px 0px 0px 1px; transform: translate3d(calc(-50% - 5.4px), -50%, 0px) rotateY(0.21deg); will-change: transform, opacity; backface-visibility: hidden; opacity: 1;" tabindex="0">
+<button type="button" class="cd-card" data-cd="0" aria-label="View design: Digital Wellness, Awareness Campaign" style="position: absolute; left: 50%; top: 50%; width: clamp(200px, 21vw, 300px); aspect-ratio: 4 / 5; margin: 0px; padding: 0px; border: 0px; border-radius: 26px; overflow: hidden; background: rgb(28, 27, 27); cursor: pointer; box-shadow: rgba(17, 17, 17, 0.5) 0px 22px 40px -22px, rgba(17, 17, 17, 0.06) 0px 0px 0px 1px; transform: translate3d(calc(-50% - 4.3px), -50%, 0px) rotateY(0.17deg); will-change: transform, opacity; backface-visibility: hidden; opacity: 1;" tabindex="0">
 <img data-src="designs/f1.jpg" alt="" decoding="async" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; pointer-events: none" src="designs/f1.jpg">
 <span style="position: absolute; left: 0; right: 0; bottom: 0; height: 46%; background: linear-gradient(180deg, rgba(17,17,17,0) 0%, rgba(17,17,17,0.82) 72%, rgba(17,17,17,0.94) 100%); pointer-events: none"></span>
 <span style="position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; text-align: left; pointer-events: none">
@@ -733,7 +733,7 @@ html{scroll-behavior:smooth}
 </span>
 </button>
 
-<button type="button" class="cd-card" data-cd="1" aria-label="View design: Fintech Pen, Educational Post" style="position: absolute; left: 50%; top: 50%; width: clamp(200px, 21vw, 300px); aspect-ratio: 4 / 5; margin: 0px; padding: 0px; border: 0px; border-radius: 26px; overflow: hidden; background: rgb(28, 27, 27); cursor: pointer; box-shadow: rgba(17, 17, 17, 0.5) 0px 22px 40px -22px, rgba(17, 17, 17, 0.06) 0px 0px 0px 1px; transform: translate3d(calc(-50% + 324.6px), -50%, 32.5px) rotateY(-12.62deg); will-change: transform, opacity; backface-visibility: hidden; opacity: 1;" tabindex="0">
+<button type="button" class="cd-card" data-cd="1" aria-label="View design: Fintech Pen, Educational Post" style="position: absolute; left: 50%; top: 50%; width: clamp(200px, 21vw, 300px); aspect-ratio: 4 / 5; margin: 0px; padding: 0px; border: 0px; border-radius: 26px; overflow: hidden; background: rgb(28, 27, 27); cursor: pointer; box-shadow: rgba(17, 17, 17, 0.5) 0px 22px 40px -22px, rgba(17, 17, 17, 0.06) 0px 0px 0px 1px; transform: translate3d(calc(-50% + 325.7px), -50%, 32.7px) rotateY(-12.67deg); will-change: transform, opacity; backface-visibility: hidden; opacity: 1;" tabindex="0">
 <img data-src="designs/f2.jpg" alt="" decoding="async" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; pointer-events: none" src="designs/f2.jpg">
 <span style="position: absolute; left: 0; right: 0; bottom: 0; height: 46%; background: linear-gradient(180deg, rgba(17,17,17,0) 0%, rgba(17,17,17,0.82) 72%, rgba(17,17,17,0.94) 100%); pointer-events: none"></span>
 <span style="position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; text-align: left; pointer-events: none">
@@ -742,7 +742,7 @@ html{scroll-behavior:smooth}
 </span>
 </button>
 
-<button type="button" class="cd-card" data-cd="2" aria-label="View design: Paula Pimenta, Social Creative" style="position: absolute; left: 50%; top: 50%; width: clamp(200px, 21vw, 300px); aspect-ratio: 4 / 5; margin: 0px; padding: 0px; border: 0px; border-radius: 26px; overflow: hidden; background: rgb(28, 27, 27); cursor: pointer; box-shadow: rgba(17, 17, 17, 0.5) 0px 22px 40px -22px, rgba(17, 17, 17, 0.06) 0px 0px 0px 1px; transform: translate3d(calc(-50% + 654.6px), -50%, 132.3px) rotateY(-25.46deg); will-change: transform, opacity; backface-visibility: hidden; opacity: 1;" tabindex="0">
+<button type="button" class="cd-card" data-cd="2" aria-label="View design: Paula Pimenta, Social Creative" style="position: absolute; left: 50%; top: 50%; width: clamp(200px, 21vw, 300px); aspect-ratio: 4 / 5; margin: 0px; padding: 0px; border: 0px; border-radius: 26px; overflow: hidden; background: rgb(28, 27, 27); cursor: pointer; box-shadow: rgba(17, 17, 17, 0.5) 0px 22px 40px -22px, rgba(17, 17, 17, 0.06) 0px 0px 0px 1px; transform: translate3d(calc(-50% + 655.7px), -50%, 132.7px) rotateY(-25.5deg); will-change: transform, opacity; backface-visibility: hidden; opacity: 1;" tabindex="0">
 <img data-src="designs/f3.jpg" alt="" decoding="async" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; pointer-events: none" src="designs/f3.jpg">
 <span style="position: absolute; left: 0; right: 0; bottom: 0; height: 46%; background: linear-gradient(180deg, rgba(17,17,17,0) 0%, rgba(17,17,17,0.82) 72%, rgba(17,17,17,0.94) 100%); pointer-events: none"></span>
 <span style="position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; text-align: left; pointer-events: none">
@@ -751,7 +751,7 @@ html{scroll-behavior:smooth}
 </span>
 </button>
 
-<button type="button" class="cd-card" data-cd="3" aria-label="View design: JOBVOB, Recruitment Ad" style="position: absolute; left: 50%; top: 50%; width: clamp(200px, 21vw, 300px); aspect-ratio: 4 / 5; margin: 0px; padding: 0px; border: 0px; border-radius: 26px; overflow: hidden; background: rgb(28, 27, 27); cursor: pointer; box-shadow: rgba(17, 17, 17, 0.5) 0px 22px 40px -22px, rgba(17, 17, 17, 0.06) 0px 0px 0px 1px; transform: translate3d(calc(-50% + 984.6px), -50%, 299.2px) rotateY(-38.29deg); will-change: transform, opacity; backface-visibility: hidden; opacity: 0;" tabindex="-1">
+<button type="button" class="cd-card" data-cd="3" aria-label="View design: JOBVOB, Recruitment Ad" style="position: absolute; left: 50%; top: 50%; width: clamp(200px, 21vw, 300px); aspect-ratio: 4 / 5; margin: 0px; padding: 0px; border: 0px; border-radius: 26px; overflow: hidden; background: rgb(28, 27, 27); cursor: pointer; box-shadow: rgba(17, 17, 17, 0.5) 0px 22px 40px -22px, rgba(17, 17, 17, 0.06) 0px 0px 0px 1px; transform: translate3d(calc(-50% + 985.7px), -50%, 299.9px) rotateY(-38.33deg); will-change: transform, opacity; backface-visibility: hidden; opacity: 0;" tabindex="-1">
 <img data-src="designs/f4.jpg" alt="" decoding="async" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; pointer-events: none" src="designs/f4.jpg">
 <span style="position: absolute; left: 0; right: 0; bottom: 0; height: 46%; background: linear-gradient(180deg, rgba(17,17,17,0) 0%, rgba(17,17,17,0.82) 72%, rgba(17,17,17,0.94) 100%); pointer-events: none"></span>
 <span style="position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; text-align: left; pointer-events: none">
@@ -1633,7 +1633,7 @@ html{scroll-behavior:smooth}
 </span>
 </button>
 
-<button type="button" class="cd-card" data-cd="101" aria-label="View design: CEO Millions, Typography Poster" style="position: absolute; left: 50%; top: 50%; width: clamp(200px, 21vw, 300px); aspect-ratio: 4 / 5; margin: 0px; padding: 0px; border: 0px; border-radius: 26px; overflow: hidden; background: rgb(28, 27, 27); cursor: pointer; box-shadow: rgba(17, 17, 17, 0.5) 0px 22px 40px -22px, rgba(17, 17, 17, 0.06) 0px 0px 0px 1px; transform: translate3d(calc(-50% - 995.4px), -50%, 305.8px) rotateY(38.71deg); will-change: transform, opacity; backface-visibility: hidden; opacity: 0;" tabindex="-1">
+<button type="button" class="cd-card" data-cd="101" aria-label="View design: CEO Millions, Typography Poster" style="position: absolute; left: 50%; top: 50%; width: clamp(200px, 21vw, 300px); aspect-ratio: 4 / 5; margin: 0px; padding: 0px; border: 0px; border-radius: 26px; overflow: hidden; background: rgb(28, 27, 27); cursor: pointer; box-shadow: rgba(17, 17, 17, 0.5) 0px 22px 40px -22px, rgba(17, 17, 17, 0.06) 0px 0px 0px 1px; transform: translate3d(calc(-50% - 994.3px), -50%, 305.1px) rotateY(38.67deg); will-change: transform, opacity; backface-visibility: hidden; opacity: 0;" tabindex="-1">
 <img data-src="designs/d097.jpg" alt="" decoding="async" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; pointer-events: none" src="designs/d097.jpg">
 <span style="position: absolute; left: 0; right: 0; bottom: 0; height: 46%; background: linear-gradient(180deg, rgba(17,17,17,0) 0%, rgba(17,17,17,0.82) 72%, rgba(17,17,17,0.94) 100%); pointer-events: none"></span>
 <span style="position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; text-align: left; pointer-events: none">
@@ -1642,7 +1642,7 @@ html{scroll-behavior:smooth}
 </span>
 </button>
 
-<button type="button" class="cd-card" data-cd="102" aria-label="View design: Plastic Bag Free Day, Awareness Campaign" style="position: absolute; left: 50%; top: 50%; width: clamp(200px, 21vw, 300px); aspect-ratio: 4 / 5; margin: 0px; padding: 0px; border: 0px; border-radius: 26px; overflow: hidden; background: rgb(28, 27, 27); cursor: pointer; box-shadow: rgba(17, 17, 17, 0.5) 0px 22px 40px -22px, rgba(17, 17, 17, 0.06) 0px 0px 0px 1px; transform: translate3d(calc(-50% - 665.4px), -50%, 136.6px) rotateY(25.88deg); will-change: transform, opacity; backface-visibility: hidden; opacity: 1;" tabindex="0">
+<button type="button" class="cd-card" data-cd="102" aria-label="View design: Plastic Bag Free Day, Awareness Campaign" style="position: absolute; left: 50%; top: 50%; width: clamp(200px, 21vw, 300px); aspect-ratio: 4 / 5; margin: 0px; padding: 0px; border: 0px; border-radius: 26px; overflow: hidden; background: rgb(28, 27, 27); cursor: pointer; box-shadow: rgba(17, 17, 17, 0.5) 0px 22px 40px -22px, rgba(17, 17, 17, 0.06) 0px 0px 0px 1px; transform: translate3d(calc(-50% - 664.3px), -50%, 136.2px) rotateY(25.83deg); will-change: transform, opacity; backface-visibility: hidden; opacity: 1;" tabindex="0">
 <img data-src="designs/d098.jpg" alt="" decoding="async" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; pointer-events: none" src="designs/d098.jpg">
 <span style="position: absolute; left: 0; right: 0; bottom: 0; height: 46%; background: linear-gradient(180deg, rgba(17,17,17,0) 0%, rgba(17,17,17,0.82) 72%, rgba(17,17,17,0.94) 100%); pointer-events: none"></span>
 <span style="position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; text-align: left; pointer-events: none">
@@ -1651,7 +1651,7 @@ html{scroll-behavior:smooth}
 </span>
 </button>
 
-<button type="button" class="cd-card" data-cd="103" aria-label="View design: Render Digital, Brand Campaign" style="position: absolute; left: 50%; top: 50%; width: clamp(200px, 21vw, 300px); aspect-ratio: 4 / 5; margin: 0px; padding: 0px; border: 0px; border-radius: 26px; overflow: hidden; background: rgb(28, 27, 27); cursor: pointer; box-shadow: rgba(17, 17, 17, 0.5) 0px 22px 40px -22px, rgba(17, 17, 17, 0.06) 0px 0px 0px 1px; transform: translate3d(calc(-50% - 335.4px), -50%, 34.7px) rotateY(13.04deg); will-change: transform, opacity; backface-visibility: hidden; opacity: 1;" tabindex="0">
+<button type="button" class="cd-card" data-cd="103" aria-label="View design: Render Digital, Brand Campaign" style="position: absolute; left: 50%; top: 50%; width: clamp(200px, 21vw, 300px); aspect-ratio: 4 / 5; margin: 0px; padding: 0px; border: 0px; border-radius: 26px; overflow: hidden; background: rgb(28, 27, 27); cursor: pointer; box-shadow: rgba(17, 17, 17, 0.5) 0px 22px 40px -22px, rgba(17, 17, 17, 0.06) 0px 0px 0px 1px; transform: translate3d(calc(-50% - 334.3px), -50%, 34.5px) rotateY(13deg); will-change: transform, opacity; backface-visibility: hidden; opacity: 1;" tabindex="0">
 <img data-src="designs/d099.jpg" alt="" decoding="async" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; pointer-events: none" src="designs/d099.jpg">
 <span style="position: absolute; left: 0; right: 0; bottom: 0; height: 46%; background: linear-gradient(180deg, rgba(17,17,17,0) 0%, rgba(17,17,17,0.82) 72%, rgba(17,17,17,0.94) 100%); pointer-events: none"></span>
 <span style="position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; text-align: left; pointer-events: none">
@@ -1710,44 +1710,20 @@ html{scroll-behavior:smooth}
 </div>
 
 
-<div aria-hidden="true" style="flex: 6 1 480px; min-width: 0; position: relative; aspect-ratio: 6 / 4.3">
-<div style="position: absolute; inset: 6% 4% 0; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,214,0,0.38), rgba(255,214,0,0) 72%)"></div>
-
-<div class="wd-float" style="position: absolute; left: 4%; top: 6%; width: 78%; --d: 0s">
-<div class="px-a" style="background: #1C1B1B; border-radius: 14px 14px 4px 4px; padding: 2.2% 2.2% 2.6%; box-shadow: 0 30px 60px -20px rgba(17,17,17,0.45)">
-<div style="aspect-ratio: 16 / 10; background: #111111; border-radius: 4px; overflow: hidden; display: flex; flex-direction: column">
-<div style="height: 12%; display: flex; align-items: center; justify-content: space-between; padding: 0 5%; border-bottom: 1px solid #313030"><img loading="lazy" decoding="async" src="assets/dds-logo-wide.png" alt="" style="height: 62%; width: auto"><span style="width: 18%; height: 42%; border-radius: 9999px; background: #FFD600"></span></div>
-<div style="flex: 1; display: flex; gap: 5%; padding: 6% 5%">
-<div style="flex: 1; display: flex; flex-direction: column; gap: 7%"><span style="height: 9%; width: 92%; background: #ffffff; border-radius: 3px"></span><span style="height: 9%; width: 70%; background: #FFD600; border-radius: 3px"></span><span style="height: 5%; width: 96%; background: #474646; border-radius: 3px"></span><span style="height: 5%; width: 80%; background: #474646; border-radius: 3px"></span><span style="margin-top: 4%; height: 11%; width: 46%; background: #FFD600; border-radius: 9999px"></span></div>
-<div style="flex: 1.15; border-radius: 6px; overflow: hidden; border: 1px solid #313030"><img loading="lazy" decoding="async" src="assets/hero-workstation.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div class="wdx" aria-hidden="true" style="flex: 6 1 480px; min-width: 0; position: relative; aspect-ratio: 6 / 5">
+<div class="wdx-stage"></div>
+<div class="wdx-glow"></div>
+<svg class="wdx-badge" viewBox="0 0 120 120"><defs><path id="wdxc" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"></path></defs><circle cx="60" cy="60" r="58" fill="#FFD600"></circle><g class="wdx-spin"><text font-family="Spline Sans Mono, monospace" font-size="9.2" font-weight="700" letter-spacing="1.2" fill="#111111"><textPath href="#wdxc">CUSTOM CODED · NO TEMPLATES · SEO READY · MOBILE FIRST · </textPath></text></g><path d="M48 72 L72 48 M54 48 H72 V66" stroke="#111111" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<div class="wdx-browser">
+<div class="wdx-bar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i><span class="wdx-url"><svg viewBox="0 0 24 24" width="10" height="10"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z" fill="none" stroke="#9e9c9b" stroke-width="2.4"></path></svg><span class="wdx-swap"><span class="wdx-sw" style="--k:0">bistro-house.com</span><span class="wdx-sw" style="--k:1">shop-yourbrand.com</span><span class="wdx-sw" style="--k:2">autocenter.com</span><span class="wdx-sw" style="--k:3">wanderbook.travel</span></span></span></div>
+<div class="wdx-screen"><img class="wdx-sl" style="--k:0" src="/assets/img/web-restaurant.webp" alt="" loading="lazy" decoding="async" width="960" height="720"><img class="wdx-sl" style="--k:1" src="/assets/img/web-ecommerce.webp" alt="" loading="lazy" decoding="async" width="960" height="720"><img class="wdx-sl" style="--k:2" src="/assets/img/web-automotive.webp" alt="" loading="lazy" decoding="async" width="960" height="720"><img class="wdx-sl" style="--k:3" src="/assets/img/web-travel.webp" alt="" loading="lazy" decoding="async" width="960" height="720"><span class="wdx-tag"><b></b><span class="wdx-swap"><span class="wdx-sw" style="--k:0">RESTAURANT &amp; FOOD</span><span class="wdx-sw" style="--k:1">E-COMMERCE</span><span class="wdx-sw" style="--k:2">AUTOMOTIVE</span><span class="wdx-sw" style="--k:3">TRAVEL &amp; TOURISM</span></span></span></div>
 </div>
-</div>
-</div>
-<div style="height: 10px; margin: 0 -6%; background: linear-gradient(#C8C6C5, #9e9c9b); border-radius: 0 0 14px 14px"></div>
-</div>
-
-<div class="wd-float" style="position: absolute; right: 2%; top: 26%; width: 30%; --d: -1.4s">
-<div class="px-b" style="background: #111111; border-radius: 16px; padding: 6%; box-shadow: 0 30px 50px -18px rgba(17,17,17,0.5); border: 1px solid #313030">
-<div style="aspect-ratio: 3 / 4; background: #F3F0EF; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; gap: 6%; padding: 8%; box-sizing: border-box">
-<div style="height: 22%; border-radius: 6px; overflow: hidden"><img loading="lazy" decoding="async" src="assets/hero-workstation.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: 70% center; display: block"></div>
-<span style="height: 6%; width: 86%; background: #111111; border-radius: 3px"></span>
-<span style="height: 4%; width: 64%; background: #787776; border-radius: 3px"></span>
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8%; flex: 1"><span style="background: #ffffff; border: 1px solid #C8C6C5; border-radius: 6px"></span><span style="background: #FFD600; border-radius: 6px"></span><span style="background: #111111; border-radius: 6px"></span><span style="background: #ffffff; border: 1px solid #C8C6C5; border-radius: 6px"></span></div>
-</div>
-</div>
-</div>
-
-<div class="wd-float" style="position: absolute; left: 0; bottom: 0; width: 19%; --d: -2.6s">
-<div class="px-c" style="background: #111111; border-radius: 22px; padding: 7%; box-shadow: 0 26px 44px -14px rgba(17,17,17,0.55); border: 1px solid #313030">
-<div style="aspect-ratio: 9 / 19; background: #111111; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; gap: 5%; padding: 12% 9% 9%; box-sizing: border-box; border: 1px solid #313030">
-<img loading="lazy" decoding="async" src="assets/dds-logo-wide.png" alt="" style="width: 72%; height: auto">
-<span style="height: 4%; width: 92%; background: #ffffff; border-radius: 3px"></span>
-<span style="height: 4%; width: 60%; background: #FFD600; border-radius: 3px"></span>
-<div style="flex: 1; border-radius: 8px; overflow: hidden"><img loading="lazy" decoding="async" src="assets/hero-workstation.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: 40% center; display: block"></div>
-<span style="height: 8%; width: 100%; background: #FFD600; border-radius: 9999px"></span>
-</div>
-</div>
-</div>
+<div class="wdx-mini"><div class="wdx-mini-bar"><img src="assets/dds-logo-wide.png" alt="" style="height: 12px; width: auto"><span></span></div><div class="wdx-mini-screen"><img class="wdx-sl" style="--k:2" src="/assets/img/web-restaurant.webp" alt="" loading="lazy" decoding="async" width="960" height="720"><img class="wdx-sl" style="--k:3" src="/assets/img/web-ecommerce.webp" alt="" loading="lazy" decoding="async" width="960" height="720"><img class="wdx-sl" style="--k:0" src="/assets/img/web-automotive.webp" alt="" loading="lazy" decoding="async" width="960" height="720"><img class="wdx-sl" style="--k:1" src="/assets/img/web-travel.webp" alt="" loading="lazy" decoding="async" width="960" height="720"></div></div>
+<span class="wdx-chip" style="--x: auto; left: auto; right: 23%; --y: 1%; --d: -1s"><b>⚡</b>Lightning-fast load</span>
+<span class="wdx-chip" style="--x: -2%; --y: 30%; --d: -2.4s"><b>📱</b>Mobile-first</span>
+<span class="wdx-chip wdx-chip-y" style="left: auto; right: 0; --y: 88%; --d: -0.4s"><b>↗</b>SEO &amp; schema ready</span>
+<span class="wdx-chip" style="--x: 6%; --y: 92%; --d: -3.2s"><b>&lt;/&gt;</b>100% custom-coded</span>
+<svg class="wdx-cursor" viewBox="0 0 24 24" width="30" height="30"><path d="M4 2 L20 12 L12.5 13.5 L16 21 L13 22.5 L9.5 15 L4 20 Z" fill="#111111" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"></path></svg>
 </div>
 </div>
 
@@ -2433,45 +2409,21 @@ html{scroll-behavior:smooth}
 </div>
 </div>
 
-<!-- Device mockups -->
-<div aria-hidden="true" style="flex: 6 1 480px; min-width: 0; position: relative; aspect-ratio: 6 / 4.3">
-<div style="position: absolute; inset: 6% 4% 0; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,214,0,0.38), rgba(255,214,0,0) 72%)"></div>
-<!-- Laptop -->
-<div class="wd-float" style="position: absolute; left: 4%; top: 6%; width: 78%; --d: 0s">
-<div class="px-a" style="background: #1C1B1B; border-radius: 14px 14px 4px 4px; padding: 2.2% 2.2% 2.6%; box-shadow: 0 30px 60px -20px rgba(17,17,17,0.45)">
-<div style="aspect-ratio: 16 / 10; background: #111111; border-radius: 4px; overflow: hidden; display: flex; flex-direction: column">
-<div style="height: 12%; display: flex; align-items: center; justify-content: space-between; padding: 0 5%; border-bottom: 1px solid #313030"><img loading="lazy" decoding="async" src="assets/dds-logo-wide.png" alt="" style="height: 62%; width: auto"><span style="width: 18%; height: 42%; border-radius: 9999px; background: #FFD600"></span></div>
-<div style="flex: 1; display: flex; gap: 5%; padding: 6% 5%">
-<div style="flex: 1; display: flex; flex-direction: column; gap: 7%"><span style="height: 9%; width: 92%; background: #ffffff; border-radius: 3px"></span><span style="height: 9%; width: 70%; background: #FFD600; border-radius: 3px"></span><span style="height: 5%; width: 96%; background: #474646; border-radius: 3px"></span><span style="height: 5%; width: 80%; background: #474646; border-radius: 3px"></span><span style="margin-top: 4%; height: 11%; width: 46%; background: #FFD600; border-radius: 9999px"></span></div>
-<div style="flex: 1.15; border-radius: 6px; overflow: hidden; border: 1px solid #313030"><img loading="lazy" decoding="async" src="assets/hero-workstation.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<!-- Website showcase stage -->
+<div class="wdx" aria-hidden="true" style="flex: 6 1 480px; min-width: 0; position: relative; aspect-ratio: 6 / 5">
+<div class="wdx-stage"></div>
+<div class="wdx-glow"></div>
+<svg class="wdx-badge" viewBox="0 0 120 120"><defs><path id="wdxc" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><circle cx="60" cy="60" r="58" fill="#FFD600"/><g class="wdx-spin"><text font-family="Spline Sans Mono, monospace" font-size="9.2" font-weight="700" letter-spacing="1.2" fill="#111111"><textPath href="#wdxc">CUSTOM CODED · NO TEMPLATES · SEO READY · MOBILE FIRST · </textPath></text></g><path d="M48 72 L72 48 M54 48 H72 V66" stroke="#111111" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="wdx-browser">
+<div class="wdx-bar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i><span class="wdx-url"><svg viewBox="0 0 24 24" width="10" height="10"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z" fill="none" stroke="#9e9c9b" stroke-width="2.4"/></svg><span class="wdx-swap"><span class="wdx-sw" style="--k:0">bistro-house.com</span><span class="wdx-sw" style="--k:1">shop-yourbrand.com</span><span class="wdx-sw" style="--k:2">autocenter.com</span><span class="wdx-sw" style="--k:3">wanderbook.travel</span></span></span></div>
+<div class="wdx-screen"><img class="wdx-sl" style="--k:0" src="/assets/img/web-restaurant.webp" alt="" loading="lazy" decoding="async" width="960" height="720"><img class="wdx-sl" style="--k:1" src="/assets/img/web-ecommerce.webp" alt="" loading="lazy" decoding="async" width="960" height="720"><img class="wdx-sl" style="--k:2" src="/assets/img/web-automotive.webp" alt="" loading="lazy" decoding="async" width="960" height="720"><img class="wdx-sl" style="--k:3" src="/assets/img/web-travel.webp" alt="" loading="lazy" decoding="async" width="960" height="720"><span class="wdx-tag"><b></b><span class="wdx-swap"><span class="wdx-sw" style="--k:0">RESTAURANT & FOOD</span><span class="wdx-sw" style="--k:1">E-COMMERCE</span><span class="wdx-sw" style="--k:2">AUTOMOTIVE</span><span class="wdx-sw" style="--k:3">TRAVEL & TOURISM</span></span></span></div>
 </div>
-</div>
-</div>
-<div style="height: 10px; margin: 0 -6%; background: linear-gradient(#C8C6C5, #9e9c9b); border-radius: 0 0 14px 14px"></div>
-</div>
-<!-- Tablet -->
-<div class="wd-float" style="position: absolute; right: 2%; top: 26%; width: 30%; --d: -1.4s">
-<div class="px-b" style="background: #111111; border-radius: 16px; padding: 6%; box-shadow: 0 30px 50px -18px rgba(17,17,17,0.5); border: 1px solid #313030">
-<div style="aspect-ratio: 3 / 4; background: #F3F0EF; border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; gap: 6%; padding: 8%; box-sizing: border-box">
-<div style="height: 22%; border-radius: 6px; overflow: hidden"><img loading="lazy" decoding="async" src="assets/hero-workstation.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: 70% center; display: block"></div>
-<span style="height: 6%; width: 86%; background: #111111; border-radius: 3px"></span>
-<span style="height: 4%; width: 64%; background: #787776; border-radius: 3px"></span>
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8%; flex: 1"><span style="background: #ffffff; border: 1px solid #C8C6C5; border-radius: 6px"></span><span style="background: #FFD600; border-radius: 6px"></span><span style="background: #111111; border-radius: 6px"></span><span style="background: #ffffff; border: 1px solid #C8C6C5; border-radius: 6px"></span></div>
-</div>
-</div>
-</div>
-<!-- Phone -->
-<div class="wd-float" style="position: absolute; left: 0; bottom: 0; width: 19%; --d: -2.6s">
-<div class="px-c" style="background: #111111; border-radius: 22px; padding: 7%; box-shadow: 0 26px 44px -14px rgba(17,17,17,0.55); border: 1px solid #313030">
-<div style="aspect-ratio: 9 / 19; background: #111111; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; gap: 5%; padding: 12% 9% 9%; box-sizing: border-box; border: 1px solid #313030">
-<img loading="lazy" decoding="async" src="assets/dds-logo-wide.png" alt="" style="width: 72%; height: auto">
-<span style="height: 4%; width: 92%; background: #ffffff; border-radius: 3px"></span>
-<span style="height: 4%; width: 60%; background: #FFD600; border-radius: 3px"></span>
-<div style="flex: 1; border-radius: 8px; overflow: hidden"><img loading="lazy" decoding="async" src="assets/hero-workstation.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: 40% center; display: block"></div>
-<span style="height: 8%; width: 100%; background: #FFD600; border-radius: 9999px"></span>
-</div>
-</div>
-</div>
+<div class="wdx-mini"><div class="wdx-mini-bar"><img src="assets/dds-logo-wide.png" alt="" style="height: 12px; width: auto"><span></span></div><div class="wdx-mini-screen"><img class="wdx-sl" style="--k:2" src="/assets/img/web-restaurant.webp" alt="" loading="lazy" decoding="async" width="960" height="720"><img class="wdx-sl" style="--k:3" src="/assets/img/web-ecommerce.webp" alt="" loading="lazy" decoding="async" width="960" height="720"><img class="wdx-sl" style="--k:0" src="/assets/img/web-automotive.webp" alt="" loading="lazy" decoding="async" width="960" height="720"><img class="wdx-sl" style="--k:1" src="/assets/img/web-travel.webp" alt="" loading="lazy" decoding="async" width="960" height="720"></div></div>
+<span class="wdx-chip" style="--x: auto; left: auto; right: 23%; --y: 1%; --d: -1s"><b>⚡</b>Lightning-fast load</span>
+<span class="wdx-chip" style="--x: -2%; --y: 30%; --d: -2.4s"><b>📱</b>Mobile-first</span>
+<span class="wdx-chip wdx-chip-y" style="left: auto; right: 0; --y: 88%; --d: -0.4s"><b>↗</b>SEO &amp; schema ready</span>
+<span class="wdx-chip" style="--x: 6%; --y: 92%; --d: -3.2s"><b>&lt;/&gt;</b>100% custom-coded</span>
+<svg class="wdx-cursor" viewBox="0 0 24 24" width="30" height="30"><path d="M4 2 L20 12 L12.5 13.5 L16 21 L13 22.5 L9.5 15 L4 20 Z" fill="#111111" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/></svg>
 </div>
 </div>
 <!-- Website showcase marquee -->
