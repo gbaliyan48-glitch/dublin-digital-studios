@@ -66,6 +66,26 @@
       "source": "/services/web-design",
       "destination": "/services/website-development",
       "permanent": true
+    },
+    {
+      "source": "/services/social-media-management",
+      "destination": "/services/social-media-marketing",
+      "permanent": true
+    },
+    {
+      "source": "/services/pr",
+      "destination": "/services/public-relations",
+      "permanent": true
+    },
+    {
+      "source": "/services/graphics-design",
+      "destination": "/services/graphic-design",
+      "permanent": true
+    },
+    {
+      "source": "/services/brand-identity",
+      "destination": "/services/branding",
+      "permanent": true
     }
   ]
 }
