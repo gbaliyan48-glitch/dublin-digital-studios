@@ -399,7 +399,7 @@ html{scroll-behavior:smooth}
 .cur{position:fixed;left:0;top:0;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#FFD600;box-shadow:0 0 0 1.5px #111111;pointer-events:none;z-index:200;opacity:0;transition:opacity 250ms ease-out,width 450ms var(--eo),height 450ms var(--eo),margin 450ms var(--eo),background-color 300ms}.cur.on{opacity:1}.cur.big{width:52px;height:52px;margin:-26px 0 0 -26px;background:rgba(255,214,0,0.22)}
 .progress{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#FFD600;transform:scaleX(0);transform-origin:left}
 .mnav-btn{display:none}.mnav{animation:mnavIn 500ms var(--eo) both}@keyframes mnavIn{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
-.wdx{perspective:1400px}.wdx-stage{position:absolute;inset:6% 0 4% 8%;border-radius:32px;background:#111111;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:32px 32px;box-shadow:0 40px 80px -40px rgba(17,17,17,.6)}.wdx-glow{position:absolute;left:30%;top:20%;width:60%;height:60%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,0,.45),rgba(255,214,0,0));filter:blur(10px);animation:wdx-pulse 6s ease-in-out infinite}.wdx-browser{position:absolute;left:14%;top:15%;width:78%;border-radius:14px;overflow:hidden;background:#1C1B1B;border:1px solid #313030;box-shadow:0 50px 80px -30px rgba(0,0,0,.7),0 0 0 6px rgba(255,214,0,.0);transform:rotateY(-12deg) rotateX(5deg) rotateZ(-1deg);transform-style:preserve-3d;animation:wdx-float 7s ease-in-out infinite}.wdx-bar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#1C1B1B;border-bottom:1px solid #313030}.wdx-bar i{width:9px;height:9px;border-radius:50%;display:block}.wdx-url{margin-left:10px;flex:1;display:flex;align-items:center;gap:6px;height:22px;padding:0 10px;border-radius:9999px;background:#111111;color:#C8C6C5;font:500 11px/1 'Spline Sans Mono',monospace;overflow:hidden}.wdx-swap{position:relative;display:block;flex:1;height:14px}.wdx-swap>span{position:absolute;left:0;top:0;white-space:nowrap;opacity:0;animation:wdx-txt 16s infinite;animation-delay:calc(var(--k)*4s)}.wdx-screen{position:relative;aspect-ratio:16/10;overflow:hidden;background:#111}.wdx-sl{position:absolute;inset:0;width:100%;height:100% !important;max-width:none !important;object-fit:cover;opacity:0;animation:wdx-img 16s infinite;animation-delay:calc(var(--k)*4s)}.wdx-tag{position:absolute;right:12px;bottom:12px;display:flex;align-items:center;gap:8px;height:28px;padding:0 14px 0 10px;min-width:170px;border-radius:9999px;background:#FFD600;color:#111;font:700 11px/1 'Spline Sans Mono',monospace;letter-spacing:.5px;box-shadow:0 8px 20px -8px rgba(0,0,0,.5)}.wdx-tag b{width:8px;height:8px;border-radius:50%;background:#111;animation:wdx-blink 1.2s infinite}.wdx-tag .wdx-swap{height:12px}.wdx-mini{position:absolute;left:0;bottom:6%;width:34%;border-radius:14px;overflow:hidden;background:#ffffff;border:1px solid #C8C6C5;box-shadow:0 30px 50px -20px rgba(17,17,17,.55);transform:rotate(-6deg);animation:wdx-float2 6s ease-in-out infinite}.wdx-mini-bar{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;background:#111}.wdx-mini-bar span{width:28%;height:8px;border-radius:9999px;background:#FFD600}.wdx-mini-screen{position:relative;aspect-ratio:4/3}.wdx-badge{position:absolute;right:0;top:0;width:20%;max-width:120px;filter:drop-shadow(0 14px 20px rgba(17,17,17,.3))}.wdx-spin{transform-origin:60px 60px;animation:wdx-rot 14s linear infinite}.wdx-chip{position:absolute;left:var(--x);top:var(--y);display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:9999px;background:#ffffff;color:#111;font:600 13px/1 'Inter',system-ui,sans-serif;white-space:nowrap;border:1px solid #E5E2E1;box-shadow:0 14px 30px -14px rgba(17,17,17,.45);animation:wdx-bob 5s ease-in-out infinite;animation-delay:var(--d)}.wdx-chip b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#111;color:#FFD600;font-size:11px}.wdx-chip-y{background:#FFD600;border-color:#FFD600}.wdx-cursor{position:absolute;left:58%;top:58%;filter:drop-shadow(0 4px 6px rgba(0,0,0,.4));animation:wdx-cur 8s ease-in-out infinite}@keyframes wdx-img{0%{opacity:0;transform:scale(1.08)}4%,25%{opacity:1}29%,100%{opacity:0;transform:scale(1)}}@keyframes wdx-txt{0%{opacity:0;transform:translateY(6px)}3%,24%{opacity:1;transform:none}28%,100%{opacity:0;transform:translateY(-6px)}}@keyframes wdx-float{0%,100%{transform:rotateY(-12deg) rotateX(5deg) rotateZ(-1deg) translateY(0)}50%{transform:rotateY(-8deg) rotateX(3deg) rotateZ(-1deg) translateY(-10px)}}@keyframes wdx-float2{0%,100%{transform:rotate(-6deg) translateY(0)}50%{transform:rotate(-4deg) translateY(-12px)}}@keyframes wdx-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}@keyframes wdx-rot{to{transform:rotate(360deg)}}@keyframes wdx-pulse{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.1)}}@keyframes wdx-blink{50%{opacity:.25}}@keyframes wdx-cur{0%,100%{transform:translate(0,0)}30%{transform:translate(-120%,-160%)}36%{transform:translate(-120%,-160%) scale(.85)}40%{transform:translate(-120%,-160%)}70%{transform:translate(90%,-40%)}76%{transform:translate(90%,-40%) scale(.85)}80%{transform:translate(90%,-40%)}}@media (max-width:600px){.wdx-chip{font-size:10.5px;padding:6px 9px;gap:6px}.wdx-tag{right:8px;bottom:8px}.wdx-chip b{width:18px;height:18px}.wdx-tag{min-width:140px;font-size:10px}.wdx-cursor{display:none}}@media (prefers-reduced-motion:reduce){.wdx *{animation:none !important}.wdx-sl[style*="--k:0"],.wdx-swap>span[style*="--k:0"]{opacity:1}}.vmq{will-change:transform}.wsc img{transition:transform .5s ease}.wsc:hover img{transform:scale(1.05)}.hdr-cta{white-space:nowrap}
+.wdx{perspective:1400px}.wdx-stage{position:absolute;inset:6% 0 4% 8%;border-radius:32px;background:#111111;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:32px 32px;box-shadow:0 40px 80px -40px rgba(17,17,17,.6)}.wdx-glow{position:absolute;left:30%;top:20%;width:60%;height:60%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,0,.45),rgba(255,214,0,0));filter:blur(10px);animation:wdx-pulse 6s ease-in-out infinite}.wdx-browser{position:absolute;left:14%;top:15%;width:78%;border-radius:14px;overflow:hidden;background:#1C1B1B;border:1px solid #313030;box-shadow:0 50px 80px -30px rgba(0,0,0,.7),0 0 0 6px rgba(255,214,0,.0);transform:rotateY(-12deg) rotateX(5deg) rotateZ(-1deg);transform-style:preserve-3d;animation:wdx-float 7s ease-in-out infinite}.wdx-bar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:#1C1B1B;border-bottom:1px solid #313030}.wdx-bar i{width:9px;height:9px;border-radius:50%;display:block}.wdx-url{margin-left:10px;flex:1;display:flex;align-items:center;gap:6px;height:22px;padding:0 10px;border-radius:9999px;background:#111111;color:#C8C6C5;font:500 11px/1 'Spline Sans Mono',monospace;overflow:hidden}.wdx-swap{position:relative;display:block;flex:1;height:14px}.wdx-swap>span{position:absolute;left:0;top:0;white-space:nowrap;opacity:0;animation:wdx-txt 16s infinite;animation-delay:calc(var(--k)*4s)}.wdx-screen{position:relative;aspect-ratio:16/10;overflow:hidden;background:#111}.wdx-sl{position:absolute;inset:0;width:100%;height:100% !important;max-width:none !important;object-fit:cover;opacity:0;animation:wdx-img 16s infinite;animation-delay:calc(var(--k)*4s)}.wdx-tag{position:absolute;right:12px;bottom:12px;display:flex;align-items:center;gap:8px;height:28px;padding:0 14px 0 10px;min-width:170px;border-radius:9999px;background:#FFD600;color:#111;font:700 11px/1 'Spline Sans Mono',monospace;letter-spacing:.5px;box-shadow:0 8px 20px -8px rgba(0,0,0,.5)}.wdx-tag b{width:8px;height:8px;border-radius:50%;background:#111;animation:wdx-blink 1.2s infinite}.wdx-tag .wdx-swap{height:12px}.wdx-mini{position:absolute;left:0;bottom:6%;width:34%;border-radius:14px;overflow:hidden;background:#ffffff;border:1px solid #C8C6C5;box-shadow:0 30px 50px -20px rgba(17,17,17,.55);transform:rotate(-6deg);animation:wdx-float2 6s ease-in-out infinite}.wdx-mini-bar{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;background:#111}.wdx-mini-bar span{width:28%;height:8px;border-radius:9999px;background:#FFD600}.wdx-mini-screen{position:relative;aspect-ratio:4/3}.wdx-badge{position:absolute;right:0;top:0;width:20%;max-width:120px;filter:drop-shadow(0 14px 20px rgba(17,17,17,.3))}.wdx-spin{transform-origin:60px 60px;animation:wdx-rot 14s linear infinite}.wdx-chip{position:absolute;left:var(--x);top:var(--y);display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:9999px;background:#ffffff;color:#111;font:600 13px/1 'Inter',system-ui,sans-serif;white-space:nowrap;border:1px solid #E5E2E1;box-shadow:0 14px 30px -14px rgba(17,17,17,.45);animation:wdx-bob 5s ease-in-out infinite;animation-delay:var(--d)}.wdx-chip b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#111;color:#FFD600;font-size:11px}.wdx-chip-y{background:#FFD600;border-color:#FFD600}.wdx-cursor{position:absolute;left:58%;top:58%;filter:drop-shadow(0 4px 6px rgba(0,0,0,.4));animation:wdx-cur 8s ease-in-out infinite}@keyframes wdx-img{0%{opacity:0;transform:scale(1.08)}4%,25%{opacity:1}29%,100%{opacity:0;transform:scale(1)}}@keyframes wdx-txt{0%{opacity:0;transform:translateY(6px)}3%,24%{opacity:1;transform:none}28%,100%{opacity:0;transform:translateY(-6px)}}@keyframes wdx-float{0%,100%{transform:rotateY(-12deg) rotateX(5deg) rotateZ(-1deg) translateY(0)}50%{transform:rotateY(-8deg) rotateX(3deg) rotateZ(-1deg) translateY(-10px)}}@keyframes wdx-float2{0%,100%{transform:rotate(-6deg) translateY(0)}50%{transform:rotate(-4deg) translateY(-12px)}}@keyframes wdx-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}@keyframes wdx-rot{to{transform:rotate(360deg)}}@keyframes wdx-pulse{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.1)}}@keyframes wdx-blink{50%{opacity:.25}}@keyframes wdx-cur{0%,100%{transform:translate(0,0)}30%{transform:translate(-120%,-160%)}36%{transform:translate(-120%,-160%) scale(.85)}40%{transform:translate(-120%,-160%)}70%{transform:translate(90%,-40%)}76%{transform:translate(90%,-40%) scale(.85)}80%{transform:translate(90%,-40%)}}@media (max-width:600px){.wdx-chip{font-size:10.5px;padding:6px 9px;gap:6px}.wdx-tag{right:8px;bottom:8px}.wdx-chip b{width:18px;height:18px}.wdx-tag{min-width:140px;font-size:10px}.wdx-cursor{display:none}}@media (prefers-reduced-motion:reduce){.wdx *{animation:none !important}.wdx-sl[style*="--k:0"],.wdx-swap>span[style*="--k:0"]{opacity:1}}.svx{display:flex;gap:10px;height:440px}.dc-wait .svp{opacity:0;transform:translateY(40px)}.dc-in .svp{animation:svpIn .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*80ms)}@keyframes svpIn{from{opacity:0;transform:translateY(40px) scaleY(.85)}to{opacity:1;transform:none}}.svp{position:relative;flex:1 1 0;min-width:0;border-radius:24px;overflow:hidden;background:#111;color:#fff;cursor:pointer;outline:none;transition:flex-grow .7s cubic-bezier(.2,.8,.2,1),transform .5s;isolation:isolate}.svx:hover .svp:hover,.svp:focus-visible,.svx:not(:hover):not(:focus-within) .svp:first-child{flex-grow:5.5}.svp-img{position:absolute;inset:0;width:100%;height:100% !important;max-width:none !important;object-fit:cover;filter:grayscale(1) brightness(.55);transform:scale(1.15);transition:filter .7s,transform 1.2s cubic-bezier(.2,.8,.2,1);z-index:-2}.svx:hover .svp:hover .svp-img,.svp:focus-visible .svp-img,.svx:not(:hover):not(:focus-within) .svp:first-child .svp-img{filter:grayscale(0) brightness(.75);transform:scale(1.02)}.svp-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,17,.15) 0%,rgba(17,17,17,.2) 40%,rgba(17,17,17,.95) 100%);z-index:-1}.svp-num{position:absolute;left:18px;top:18px;font:700 13px/1 'Spline Sans Mono',monospace;color:#FFD600;letter-spacing:.5px}.svp-ico{position:absolute;right:16px;top:14px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#FFD600;color:#111;transform:scale(0) rotate(-90deg);transition:transform .5s cubic-bezier(.3,1.6,.5,1) .15s}.svp-vt{position:absolute;left:50%;bottom:22px;margin:0;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);font:700 17px/1.1 'Afacad Flux',sans-serif;white-space:nowrap;max-height:330px;overflow:hidden;text-overflow:ellipsis;transition:opacity .3s}.svp-body{position:absolute;left:24px;right:24px;bottom:24px;display:flex;flex-direction:column;gap:10px;opacity:0;transform:translateY(24px);transition:opacity .25s,transform .25s;pointer-events:none;min-width:300px}.svp-t{margin:0;font:700 clamp(24px,2.4vw,32px)/1.05 'Afacad Flux',sans-serif;letter-spacing:-.5px}.svp-d{margin:0;font-size:15px;line-height:22px;color:#E5E2E1;max-width:42ch}.svp-chips{display:flex;flex-wrap:wrap;gap:6px}.svp-chips span{font:500 11px/1 'Spline Sans Mono',monospace;padding:6px 10px;border-radius:9999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);color:#fff}.svp-bar{position:absolute;left:0;bottom:0;height:4px;width:0;background:#FFD600;transition:width .9s cubic-bezier(.2,.8,.2,1)}.svx:hover .svp:hover .svp-vt,.svp:focus-visible .svp-vt,.svx:not(:hover):not(:focus-within) .svp:first-child .svp-vt{opacity:0}.svx:hover .svp:hover .svp-body,.svp:focus-visible .svp-body,.svx:not(:hover):not(:focus-within) .svp:first-child .svp-body{opacity:1;transform:none;transition:opacity .5s .25s,transform .6s cubic-bezier(.2,.8,.2,1) .25s}.svx:hover .svp:hover .svp-ico,.svp:focus-visible .svp-ico,.svx:not(:hover):not(:focus-within) .svp:first-child .svp-ico{transform:scale(1) rotate(0)}.svx:hover .svp:hover .svp-bar,.svp:focus-visible .svp-bar,.svx:not(:hover):not(:focus-within) .svp:first-child .svp-bar{width:100%}.svp:focus-visible{box-shadow:0 0 0 3px #FFD600}@media (max-width:900px){.svx-hint{display:none}.svx{height:auto;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -32px;padding:0 32px 8px;scrollbar-width:none}.svx::-webkit-scrollbar{display:none}.svp{flex:0 0 78%;height:340px;scroll-snap-align:center}.svp .svp-vt{display:none}.svp .svp-body{opacity:1;transform:none;min-width:0}.svp .svp-ico{transform:none}.svp .svp-img{filter:brightness(.7);transform:none}.svp .svp-bar{width:100%}}@media (prefers-reduced-motion:reduce){.svp,.svp *{transition:none !important}}.vmq{will-change:transform}.wsc img{transition:transform .5s ease}.wsc:hover img{transform:scale(1.05)}.hdr-cta{white-space:nowrap}
 @media (max-width:767px){.mnav-btn{display:flex}}@media (max-width:479px){.hdr-cta{display:none !important}}
 @supports (animation-timeline: view()){
 .sx{animation:sxIn linear both;animation-timeline:view();animation-range:entry 0% entry 60%}@keyframes sxIn{from{clip-path:inset(0 5% 0 5% round 56px)}to{clip-path:inset(0 0 0 0 round 0)}}
@@ -1734,71 +1734,127 @@ html{scroll-behavior:smooth}
 </section>
 
 
-<section aria-labelledby="wd-services-title" style="background: #ffffff; padding: 0 0 96px">
-<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; padding-top: 48px; border-top: 1px solid #C8C6C5">
+<section aria-labelledby="wd-services-title" style="background: #ffffff; padding: 0 0 72px">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; padding-top: 40px; border-top: 1px solid #C8C6C5">
 <div style="display: flex; flex-direction: column; gap: 8px">
-<span class="rf" style="font-family: 'Spline Sans Mono', monospace; font-size: 12px; letter-spacing: 0.5px; color: #474646">WHAT WE BUILD</span>
+<span class="rf" style="font-family: 'Spline Sans Mono', monospace; font-size: 12px; letter-spacing: 0.5px; color: #474646">WHAT WE BUILD · 08 SERVICES</span>
 <h3 class="rt" id="wd-services-title" style="margin: 0; font-family: 'Afacad Flux', sans-serif; font-weight: 700; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.1; letter-spacing: -0.8px">Website &amp; development services</h3>
 </div>
-<p style="margin: 0; font-size: 14px; line-height: 20px; color: #474646; max-width: 420px">Built with HTML5, CSS3, JavaScript, React, Next.js, Node.js, Express.js, MongoDB and other modern web technologies.</p>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #474646; max-width: 420px">Built with HTML5, CSS3, JavaScript, React, Next.js, Node.js, Express.js, MongoDB and other modern web technologies. <span class="svx-hint">Hover a panel to explore.</span></p>
 </div>
-<div class="dc-wait" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 20px">
+<div class="svx dc-wait">
 
-<article class="dc-cat" style="--i: 0; background: #ffffff; border: 1px solid #C8C6C5; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box; color: #111111">
-<div style="display: flex; align-items: center; justify-content: space-between"><span style="font-family: 'Spline Sans Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.5px; color: #474646">01</span><span class="dc-ico" style="width: 44px; height: 44px; border-radius: 9999px; background: #111111; color: #FFD600; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span></div>
-<h4 style="margin: 0; font-family: 'Afacad Flux', sans-serif; font-weight: 700; font-size: 22px; line-height: 26px">Custom Business Websites</h4>
-<p style="margin: 0; font-size: 14px; line-height: 20px; color: #474646; flex: 1">A site designed and coded around your brand, services and customers.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">HTML5</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">CSS3</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">JavaScript</span></div>
+<article class="svp" tabindex="0" style="--i: 0">
+<img class="svp-img" src="/assets/img/dds-website-development.webp" alt="" loading="lazy" decoding="async">
+<span class="svp-shade"></span>
+<span class="svp-num">01</span>
+<span class="svp-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span>
+<h4 class="svp-vt">Custom Business Websites</h4>
+<div class="svp-body">
+<h4 class="svp-t">Custom Business Websites</h4>
+<p class="svp-d">A site designed and coded around your brand, services and customers.</p>
+<div class="svp-chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+</div>
+<span class="svp-bar"></span>
 </article>
 
-<article class="dc-cat" style="--i: 1; background: #ffffff; border: 1px solid #C8C6C5; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box; color: #111111">
-<div style="display: flex; align-items: center; justify-content: space-between"><span style="font-family: 'Spline Sans Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.5px; color: #474646">02</span><span class="dc-ico" style="width: 44px; height: 44px; border-radius: 9999px; background: #111111; color: #FFD600; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span></div>
-<h4 style="margin: 0; font-family: 'Afacad Flux', sans-serif; font-weight: 700; font-size: 22px; line-height: 26px">Corporate &amp; Enterprise Websites</h4>
-<p style="margin: 0; font-size: 14px; line-height: 20px; color: #474646; flex: 1">Multi-section sites with structured content for larger organisations.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">React</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">Next.js</span></div>
+<article class="svp" tabindex="0" style="--i: 1">
+<img class="svp-img" src="/assets/img/dds-team-noida.webp" alt="" loading="lazy" decoding="async">
+<span class="svp-shade"></span>
+<span class="svp-num">02</span>
+<span class="svp-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span>
+<h4 class="svp-vt">Corporate &amp; Enterprise Websites</h4>
+<div class="svp-body">
+<h4 class="svp-t">Corporate &amp; Enterprise Websites</h4>
+<p class="svp-d">Multi-section sites with structured content for larger organisations.</p>
+<div class="svp-chips"><span>React</span><span>Next.js</span></div>
+</div>
+<span class="svp-bar"></span>
 </article>
 
-<article class="dc-cat" style="--i: 2; background: #ffffff; border: 1px solid #C8C6C5; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box; color: #111111">
-<div style="display: flex; align-items: center; justify-content: space-between"><span style="font-family: 'Spline Sans Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.5px; color: #474646">03</span><span class="dc-ico" style="width: 44px; height: 44px; border-radius: 9999px; background: #111111; color: #FFD600; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span></div>
-<h4 style="margin: 0; font-family: 'Afacad Flux', sans-serif; font-weight: 700; font-size: 22px; line-height: 26px">E-commerce Website Development</h4>
-<p style="margin: 0; font-size: 14px; line-height: 20px; color: #474646; flex: 1">Online stores with product catalogues, carts and secure checkout.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">Next.js</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">Node.js</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">MongoDB</span></div>
+<article class="svp" tabindex="0" style="--i: 2">
+<img class="svp-img" src="/assets/img/web-ecommerce.webp" alt="" loading="lazy" decoding="async">
+<span class="svp-shade"></span>
+<span class="svp-num">03</span>
+<span class="svp-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span>
+<h4 class="svp-vt">E-commerce Website Development</h4>
+<div class="svp-body">
+<h4 class="svp-t">E-commerce Website Development</h4>
+<p class="svp-d">Online stores with product catalogues, carts and secure checkout.</p>
+<div class="svp-chips"><span>Next.js</span><span>Node.js</span><span>MongoDB</span></div>
+</div>
+<span class="svp-bar"></span>
 </article>
 
-<article class="dc-cat" style="--i: 3; background: #ffffff; border: 1px solid #C8C6C5; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box; color: #111111">
-<div style="display: flex; align-items: center; justify-content: space-between"><span style="font-family: 'Spline Sans Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.5px; color: #474646">04</span><span class="dc-ico" style="width: 44px; height: 44px; border-radius: 9999px; background: #111111; color: #FFD600; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span></div>
-<h4 style="margin: 0; font-family: 'Afacad Flux', sans-serif; font-weight: 700; font-size: 22px; line-height: 26px">Landing Page Development</h4>
-<p style="margin: 0; font-size: 14px; line-height: 20px; color: #474646; flex: 1">Focused, fast pages built to turn campaign traffic into enquiries.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">HTML5</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">CSS3</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">JavaScript</span></div>
+<article class="svp" tabindex="0" style="--i: 3">
+<img class="svp-img" src="/assets/img/dds-performance-marketing.webp" alt="" loading="lazy" decoding="async">
+<span class="svp-shade"></span>
+<span class="svp-num">04</span>
+<span class="svp-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span>
+<h4 class="svp-vt">Landing Page Development</h4>
+<div class="svp-body">
+<h4 class="svp-t">Landing Page Development</h4>
+<p class="svp-d">Focused, fast pages built to turn campaign traffic into enquiries.</p>
+<div class="svp-chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+</div>
+<span class="svp-bar"></span>
 </article>
 
-<article class="dc-cat" style="--i: 4; background: #ffffff; border: 1px solid #C8C6C5; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box; color: #111111">
-<div style="display: flex; align-items: center; justify-content: space-between"><span style="font-family: 'Spline Sans Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.5px; color: #474646">05</span><span class="dc-ico" style="width: 44px; height: 44px; border-radius: 9999px; background: #111111; color: #FFD600; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span></div>
-<h4 style="margin: 0; font-family: 'Afacad Flux', sans-serif; font-weight: 700; font-size: 22px; line-height: 26px">Portfolio &amp; Personal Branding Websites</h4>
-<p style="margin: 0; font-size: 14px; line-height: 20px; color: #474646; flex: 1">A polished home for your work, story and personal brand.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">React</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">Next.js</span></div>
+<article class="svp" tabindex="0" style="--i: 4">
+<img class="svp-img" src="/assets/img/dds-creative-design.webp" alt="" loading="lazy" decoding="async">
+<span class="svp-shade"></span>
+<span class="svp-num">05</span>
+<span class="svp-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span>
+<h4 class="svp-vt">Portfolio &amp; Personal Branding Websites</h4>
+<div class="svp-body">
+<h4 class="svp-t">Portfolio &amp; Personal Branding Websites</h4>
+<p class="svp-d">A polished home for your work, story and personal brand.</p>
+<div class="svp-chips"><span>React</span><span>Next.js</span></div>
+</div>
+<span class="svp-bar"></span>
 </article>
 
-<article class="dc-cat" style="--i: 5; background: #ffffff; border: 1px solid #C8C6C5; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box; color: #111111">
-<div style="display: flex; align-items: center; justify-content: space-between"><span style="font-family: 'Spline Sans Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.5px; color: #474646">06</span><span class="dc-ico" style="width: 44px; height: 44px; border-radius: 9999px; background: #111111; color: #FFD600; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span></div>
-<h4 style="margin: 0; font-family: 'Afacad Flux', sans-serif; font-weight: 700; font-size: 22px; line-height: 26px">Custom Web Applications</h4>
-<p style="margin: 0; font-size: 14px; line-height: 20px; color: #474646; flex: 1">Dashboards, portals and tools built for how your business works.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">React</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">Node.js</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">Express.js</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">MongoDB</span></div>
+<article class="svp" tabindex="0" style="--i: 5">
+<img class="svp-img" src="/assets/img/dds-app-development.webp" alt="" loading="lazy" decoding="async">
+<span class="svp-shade"></span>
+<span class="svp-num">06</span>
+<span class="svp-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span>
+<h4 class="svp-vt">Custom Web Applications</h4>
+<div class="svp-body">
+<h4 class="svp-t">Custom Web Applications</h4>
+<p class="svp-d">Dashboards, portals and tools built for how your business works.</p>
+<div class="svp-chips"><span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span></div>
+</div>
+<span class="svp-bar"></span>
 </article>
 
-<article class="dc-cat" style="--i: 6; background: #ffffff; border: 1px solid #C8C6C5; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box; color: #111111">
-<div style="display: flex; align-items: center; justify-content: space-between"><span style="font-family: 'Spline Sans Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.5px; color: #474646">07</span><span class="dc-ico" style="width: 44px; height: 44px; border-radius: 9999px; background: #111111; color: #FFD600; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span></div>
-<h4 style="margin: 0; font-family: 'Afacad Flux', sans-serif; font-weight: 700; font-size: 22px; line-height: 26px">Website Redesign &amp; Modernization</h4>
-<p style="margin: 0; font-size: 14px; line-height: 20px; color: #474646; flex: 1">Turn an outdated site into a modern, mobile-first experience.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">Next.js</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">React</span></div>
+<article class="svp" tabindex="0" style="--i: 6">
+<img class="svp-img" src="/assets/img/web-travel.webp" alt="" loading="lazy" decoding="async">
+<span class="svp-shade"></span>
+<span class="svp-num">07</span>
+<span class="svp-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span>
+<h4 class="svp-vt">Website Redesign &amp; Modernization</h4>
+<div class="svp-body">
+<h4 class="svp-t">Website Redesign &amp; Modernization</h4>
+<p class="svp-d">Turn an outdated site into a modern, mobile-first experience.</p>
+<div class="svp-chips"><span>Next.js</span><span>React</span></div>
+</div>
+<span class="svp-bar"></span>
 </article>
 
-<article class="dc-cat" style="--i: 7; background: #ffffff; border: 1px solid #C8C6C5; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box; color: #111111">
-<div style="display: flex; align-items: center; justify-content: space-between"><span style="font-family: 'Spline Sans Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.5px; color: #474646">08</span><span class="dc-ico" style="width: 44px; height: 44px; border-radius: 9999px; background: #111111; color: #FFD600; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span></div>
-<h4 style="margin: 0; font-family: 'Afacad Flux', sans-serif; font-weight: 700; font-size: 22px; line-height: 26px">API Integration &amp; Backend Development</h4>
-<p style="margin: 0; font-size: 14px; line-height: 20px; color: #474646; flex: 1">Connect payments, CRMs and third-party services with custom backends.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 6px"><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">Node.js</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">Express.js</span><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">MongoDB</span></div>
+<article class="svp" tabindex="0" style="--i: 7">
+<img class="svp-img" src="/assets/img/dds-ai-agents.webp" alt="" loading="lazy" decoding="async">
+<span class="svp-shade"></span>
+<span class="svp-num">08</span>
+<span class="svp-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span>
+<h4 class="svp-vt">API Integration &amp; Backend Development</h4>
+<div class="svp-body">
+<h4 class="svp-t">API Integration &amp; Backend Development</h4>
+<p class="svp-d">Connect payments, CRMs and third-party services with custom backends.</p>
+<div class="svp-chips"><span>Node.js</span><span>Express.js</span><span>MongoDB</span></div>
+</div>
+<span class="svp-bar"></span>
 </article>
 
 </div>
@@ -2434,22 +2490,29 @@ html{scroll-behavior:smooth}
 </section>
 
 <!-- Web services -->
-<section aria-labelledby="wd-services-title" style="background: #ffffff; padding: 0 0 96px">
-<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; padding-top: 48px; border-top: 1px solid #C8C6C5">
+<section aria-labelledby="wd-services-title" style="background: #ffffff; padding: 0 0 72px">
+<div style="max-width: 1280px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; padding-top: 40px; border-top: 1px solid #C8C6C5">
 <div style="display: flex; flex-direction: column; gap: 8px">
-<span class="rf" style="font-family: 'Spline Sans Mono', monospace; font-size: 12px; letter-spacing: 0.5px; color: #474646">WHAT WE BUILD</span>
+<span class="rf" style="font-family: 'Spline Sans Mono', monospace; font-size: 12px; letter-spacing: 0.5px; color: #474646">WHAT WE BUILD · 08 SERVICES</span>
 <h3 class="rt" id="wd-services-title" style="margin: 0; font-family: 'Afacad Flux', sans-serif; font-weight: 700; font-size: clamp(28px, 3.2vw, 44px); line-height: 1.1; letter-spacing: -0.8px">Website &amp; development services</h3>
 </div>
-<p style="margin: 0; font-size: 14px; line-height: 20px; color: #474646; max-width: 420px">Built with HTML5, CSS3, JavaScript, React, Next.js, Node.js, Express.js, MongoDB and other modern web technologies.</p>
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #474646; max-width: 420px">Built with HTML5, CSS3, JavaScript, React, Next.js, Node.js, Express.js, MongoDB and other modern web technologies. <span class="svx-hint">Hover a panel to explore.</span></p>
 </div>
-<div ref="{{ rvServices }}" class="{{ svcClass }}" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 20px">
+<div ref="{{ rvServices }}" class="svx {{ svcClass }}">
 <sc-for list="{{ webServices }}" as="w" hint-placeholder-count="8">
-<article class="dc-cat" style="--i: {{ w.i }}; background: #ffffff; border: 1px solid #C8C6C5; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-sizing: border-box; color: #111111">
-<div style="display: flex; align-items: center; justify-content: space-between"><span style="font-family: 'Spline Sans Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.5px; color: #474646">{{ w.num }}</span><span class="dc-ico" style="width: 44px; height: 44px; border-radius: 9999px; background: #111111; color: #FFD600; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"></path></svg></span></div>
-<h4 style="margin: 0; font-family: 'Afacad Flux', sans-serif; font-weight: 700; font-size: 22px; line-height: 26px">{{ w.title }}</h4>
-<p style="margin: 0; font-size: 14px; line-height: 20px; color: #474646; flex: 1">{{ w.desc }}</p>
-<div style="display: flex; flex-wrap: wrap; gap: 6px"><sc-for list="{{ w.tech }}" as="t" hint-placeholder-count="3"><span style="font-family: 'Spline Sans Mono', monospace; font-size: 11px; letter-spacing: 0.3px; padding: 3px 9px; border-radius: 9999px; border: 1px solid #C8C6C5; background: #F3F0EF; color: #111111">{{ t }}</span></sc-for></div>
+<article class="svp" tabindex="0" style="--i: {{ w.i }}">
+<img class="svp-img" src="{{ w.img }}" alt="" loading="lazy" decoding="async">
+<span class="svp-shade"></span>
+<span class="svp-num">{{ w.num }}</span>
+<span class="svp-ico"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span>
+<h4 class="svp-vt">{{ w.title }}</h4>
+<div class="svp-body">
+<h4 class="svp-t">{{ w.title }}</h4>
+<p class="svp-d">{{ w.desc }}</p>
+<div class="svp-chips"><sc-for list="{{ w.tech }}" as="t" hint-placeholder-count="3"><span>{{ t }}</span></sc-for></div>
+</div>
+<span class="svp-bar"></span>
 </article>
 </sc-for>
 </div>
@@ -3064,7 +3127,7 @@ class Component extends DCLogic {
         ['Custom Web Applications', 'Dashboards, portals and tools built for how your business works.', ['React', 'Node.js', 'Express.js', 'MongoDB']],
         ['Website Redesign & Modernization', 'Turn an outdated site into a modern, mobile-first experience.', ['Next.js', 'React']],
         ['API Integration & Backend Development', 'Connect payments, CRMs and third-party services with custom backends.', ['Node.js', 'Express.js', 'MongoDB']]
-      ].map((x, i) => ({ i: i, num: '0' + (i + 1), title: x[0], desc: x[1], tech: x[2] })),
+      ].map((x, i) => ({ i: i, num: '0' + (i + 1), title: x[0], desc: x[1], tech: x[2], img: ['/assets/img/dds-website-development.webp','/assets/img/dds-team-noida.webp','/assets/img/web-ecommerce.webp','/assets/img/dds-performance-marketing.webp','/assets/img/dds-creative-design.webp','/assets/img/dds-app-development.webp','/assets/img/web-travel.webp','/assets/img/dds-ai-agents.webp'][i] })),
       starterList: ['Up to 5 website pages', 'Custom UI/UX design', 'Responsive mobile and desktop layouts', 'Custom HTML, CSS and JavaScript development', 'Contact form integration', 'Basic on-page SEO structure', 'Performance optimization', '2 rounds of revisions'],
       proList: ['Up to 10 website pages', 'Premium custom UI/UX design', 'Fully custom-coded development', 'Advanced responsive layouts', 'Interactive animations and effects', 'Contact forms and third-party integrations', 'SEO-friendly architecture', 'Performance optimization', '3 rounds of revisions'],
       premiumList: ['Custom website architecture', 'Advanced UI/UX design', 'Complex interactive functionality', 'Custom backend development', 'Database integration', 'API integrations', 'Advanced animations', 'Performance optimization', 'Advanced functionality and workflows', 'Dedicated project consultation'],
