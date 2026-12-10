@@ -1,0 +1,15 @@
+{
+ "name": "Dublin Digital Studios",
+ "short_name": "DDS",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#111111",
+ "theme_color": "#111111",
+ "icons": [
+  {
+   "src": "/assets/dds-logo-square.png",
+   "sizes": "256x256",
+   "type": "image/png"
+  }
+ ]
+}

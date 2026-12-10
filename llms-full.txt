@@ -1,0 +1,575 @@
+# Dublin Digital Studios: full reference
+
+## Digital Marketing
+
+URL: https://www.dublindigitalstudios.com/services/digital-marketing
+
+Dublin Digital Studios plans, builds and runs full-funnel digital marketing for growing businesses: paid social, paid search, creative production, SEO and conversion rate optimisation, measured against the numbers that matter to you.
+
+## What our digital marketing service includes
+
+- Paid social advertising on Meta (Facebook and Instagram), with structured creative testing so budget moves to the ads that work.
+- Paid search and Google Ads, including Search, Performance Max and AI-driven campaign types, built around high-intent keywords and strong landing pages.
+- Creative production for ads: static, carousel, short-form video and Reels-first formats, made to be tested, not just admired.
+- SEO and AI search visibility so you are found on Google and quoted accurately in AI assistants such as ChatGPT, Gemini and Perplexity.
+- Conversion rate optimisation (CRO): landing pages, offers, forms and checkout flows tuned to turn more of your traffic into leads and sales.
+- Analytics and attribution with GA4, conversion tracking and clear reporting, so every decision is based on data.
+
+## How we work: strategy, sprints, measurement
+
+Every engagement starts with a growth audit of your current channels, tracking, website and creative. From there we agree a plan with clear goals, then work in short sprints: launch, measure, keep what works and cut what does not.
+
+You get one team for strategy, creative and media buying, so your ads, landing pages and content all point in the same direction.
+
+## Who we work with
+
+We work with product brands, ecommerce stores, service providers, real estate, healthcare, hospitality, restaurants, beauty brands, institutions and more. Our team works remotely with businesses in Dublin, across Ireland, in India and worldwide.
+
+## Why choose Dublin Digital Studios
+
+- Strategy, creative, media buying and web development under one roof.
+- Custom work for your business, not recycled templates.
+- Direct communication on WhatsApp, with no account-manager maze.
+- Decisions grounded in tracking you can see in GA4.
+
+Q: What does a digital marketing agency do?
+A: A digital marketing agency plans and runs your online growth channels: paid ads on Meta and Google, SEO, social media, content, email and website conversion. Dublin Digital Studios handles strategy, creative production, media buying, SEO and web development for its clients.
+
+Q: Do you work with businesses in Dublin and Ireland?
+A: Yes. Dublin Digital Studios works remotely with businesses in Dublin and across Ireland, as well as in India and other countries. Calls and updates happen online and on WhatsApp.
+
+Q: How do you measure results?
+A: We set up GA4 and conversion tracking first, agree the goals that matter (leads, sales, cost per acquisition, return on ad spend) and report against them in every sprint.
+
+Q: How do I get started?
+A: Message us on WhatsApp at +91 88400 06050. We start with a free strategy call and a growth audit of your current marketing.
+
+## Social Media Marketing
+
+URL: https://www.dublindigitalstudios.com/services/social-media-marketing
+
+We plan, create and manage social media for brands that want more than likes: content that builds an audience, and paid social that turns that audience into customers.
+
+## Social media services
+
+- Social media management for Instagram, Facebook, LinkedIn and YouTube: content calendars, posting, captions and community management.
+- Instagram Reels and short-form video designed for the platform: strong hooks in the first seconds, captions for sound-off viewing, and text kept inside the safe zone so the app's buttons never cover it.
+- UGC-style and creator-style ads that feel native to the feed.
+- Paid social campaigns on Meta, with creative testing and audience strategy.
+- Social graphics and carousels from the same design team behind our creative work.
+
+## Our approach
+
+We start from your goals and audience, not from a posting quota. Each month we agree themes, formats and the offers to push, then produce content in batches so your feed stays consistent.
+
+Organic and paid work together: posts that perform well organically become candidates for paid promotion, and ad learnings feed back into the content plan.
+
+## Platforms we cover
+
+Instagram, Facebook, LinkedIn, YouTube and YouTube Shorts. We also advise on which platforms are worth your time, because not every brand needs to be everywhere.
+
+## Related reading
+
+- Instagram Reels strategy for brands
+- Performance marketing on a small budget
+
+Q: Do you create the content or just post it?
+A: We do both. Our team handles strategy, design, video editing, captions and scheduling, and works from your brand guidelines and product information.
+
+Q: Can you manage social media for a business in Dublin?
+A: Yes. We manage social media remotely for businesses in Dublin and across Ireland, as well as in India and worldwide.
+
+Q: Do you run paid social ads as well?
+A: Yes. We run Meta ads for Facebook and Instagram, using the same creative team so ads and organic content stay on-brand.
+
+## SEO & AI Search Optimisation (GEO)
+
+URL: https://www.dublindigitalstudios.com/services/seo-ai-search
+
+People now search on Google, in AI Overviews and in assistants like ChatGPT, Gemini and Perplexity. We make your website fast, crawlable and clear, so search engines can rank it and AI tools can read it and quote your facts correctly.
+
+## What is included
+
+- Technical SEO: crawlability, indexing, site speed, Core Web Vitals, mobile experience, sitemaps and robots.txt.
+- On-page SEO: keyword research, titles, meta descriptions, heading structure, internal linking and image alt text.
+- Content strategy: service pages, location pages and blog articles that answer the questions your customers actually ask.
+- Generative Engine Optimisation (GEO) and Answer Engine Optimisation (AEO): structured data (schema.org), llms.txt, crawler access for AI bots, and clear, consistent facts that AI tools can cite.
+- Local and international SEO for businesses targeting Dublin, Ireland, India or several markets at once.
+- Google Search Console, Bing Webmaster Tools and GA4 set up, so progress can be measured.
+
+## What GEO is, in plain words
+
+Generative Engine Optimisation means making your website easy for AI systems to read and summarise accurately. It is built on open standards: clean HTML that loads without JavaScript tricks, schema markup, honest and specific content, and a presence on the sites AI tools already trust. Nobody can force an AI to recommend a business, and we will never sell you that. What we can do is make sure that when an assistant looks, it finds the right facts about you.
+
+Read more in our guide: What is Generative Engine Optimisation (GEO)?
+
+## How long SEO takes
+
+SEO compounds over months, not days. Technical fixes can be indexed within weeks, while rankings for competitive terms usually build over several months of consistent work. We report progress from Search Console and GA4 so you can see the trend.
+
+Q: What is the difference between SEO and GEO?
+A: SEO helps your pages rank in search engine results. GEO (Generative Engine Optimisation) helps AI tools such as ChatGPT, Gemini, Perplexity and Google AI Overviews read your site and cite your business accurately. They share the same foundations: crawlable pages, clear content and structured data.
+
+Q: Can you guarantee a number one ranking on Google?
+A: No honest agency can guarantee rankings, because search engines decide them. We focus on what moves results over time: technical quality, useful content, structured data and authority.
+
+Q: Do you offer SEO for businesses in Dublin and Ireland?
+A: Yes. We work remotely on SEO for businesses in Dublin and across Ireland, as well as India and international markets.
+
+## Website Development
+
+URL: https://www.dublindigitalstudios.com/services/website-development
+
+We design and build fast, mobile-first websites from scratch: business websites, e-commerce stores, landing pages, portfolios, custom web applications and API integrations. No generic templates.
+
+## Website packages (USD)
+
+- Starter: Custom Business Website, from $299. A custom-designed, responsive website for small businesses that need a professional presence.
+- Professional: Professional Business Website, from $599. Our most popular package for growing businesses that need more pages, features and polish.
+- Premium: Advanced Custom Website, from $999+. For advanced builds, custom functionality, e-commerce and integrations.
+
+Final pricing depends on scope, features, integrations, complexity and business requirements. Domain, hosting, third-party subscriptions and ongoing maintenance are quoted separately. You get a written quote before work begins.
+
+## What we build
+
+- Custom business websites
+- Corporate and enterprise websites
+- E-commerce websites
+- Landing pages for ads and campaigns
+- Portfolio and personal branding websites
+- Custom web applications
+- Website redesign and modernisation
+- API integration and backend development (Node.js and Express.js)
+
+## Our 5-step process
+
+1. Discovery and consultation: your goals, audience and requirements, then an agreed scope.
+2. Strategy and UI/UX design: site structure, wireframes and visual design for your review.
+3. Custom development: the approved design coded into a fast, responsive website.
+4. Testing and optimisation: cross-device testing, performance tuning and SEO checks.
+5. Launch and delivery: we go live and hand over everything you need.
+
+## Built for search from day one
+
+Every site ships with clean, crawlable HTML, page titles and descriptions, structured data and a sitemap, so it is ready for Google and for AI search.
+
+Related: How much does a website cost in 2026?
+
+Q: How much does a custom website cost?
+A: Our packages start at $299 USD for a Starter website, $599 for a Professional website and $999+ for an Advanced Custom website. Final pricing depends on scope and is confirmed in a written quote before work begins.
+
+Q: Do you build websites for clients in Ireland?
+A: Yes. We work remotely with clients in Dublin and across Ireland, as well as the USA, Canada, India, the Philippines and other countries. Pricing is in USD.
+
+Q: Will my website work on mobile?
+A: Yes. Every site is built mobile-first and tested across phones, tablets and desktops.
+
+Q: Do you provide hosting and domains?
+A: Domain, hosting and third-party subscriptions are not included in package prices. They are quoted separately, and we advise you on the right options.
+
+## Creative Design & Branding
+
+URL: https://www.dublindigitalstudios.com/services/creative-design
+
+Our creative studio produces the visuals that carry your brand: ad creatives, social media posts, posters, campaign key visuals, brand identities and short-form video, designed to stop the scroll and drive action.
+
+## Creative services
+
+- Ad creatives for Meta, Google and YouTube, produced in testable variations.
+- Social media design: posts, carousels, stories and Reels covers.
+- Campaign and festive creatives for launches, offers and seasonal moments.
+- Branding and visual identity: logos, colour palettes, typography and brand guidelines.
+- Posters, flyers and print-ready designs.
+- Video editing and motion graphics for Reels, Shorts and ads.
+
+## See our work
+
+Browse more than 100 designs from our studio in the Our Creative Designs gallery on our homepage.
+
+## How creative and performance work together
+
+Good-looking work is not enough on its own. We design with the channel in mind (safe zones, sound-off viewing, the first three seconds) and, for paid campaigns, produce variations so the data can tell us which message and visual work best. Learn more about our digital marketing service.
+
+## Industries
+
+Healthcare, product brands, service providers, real estate, government, political campaigns, restaurants, hotels, beauty brands, e-commerce, institutions, astrology and more.
+
+Q: Are you a creative agency in Ireland?
+A: Dublin Digital Studios is a creative and digital marketing agency that works remotely with businesses in Dublin and across Ireland, as well as India and worldwide.
+
+Q: Can you match our existing brand guidelines?
+A: Yes. We work from your logo, colours, fonts and tone of voice, or help you build brand guidelines if you do not have them yet.
+
+Q: Do you produce video as well as static design?
+A: Yes. We edit short-form video for Reels, Shorts and ads, alongside static and carousel designs.
+
+## AI Agents & Marketing Automation
+
+URL: https://www.dublindigitalstudios.com/services/ai-agents-automation
+
+We build AI-powered tools and agents that take repetitive work off your team: answering and qualifying leads, drafting content, preparing reports and connecting the apps you already use.
+
+## What we build
+
+- Lead response and qualification agents that reply to enquiries quickly and pass qualified leads to your team.
+- Content workflow tools that draft social captions, product descriptions and campaign variations for human review.
+- Reporting automations that pull data from your ad platforms and GA4 into clear summaries.
+- Website and WhatsApp-style chat assistants trained on your own services, pricing and FAQs.
+- Custom AI web apps for internal tasks your team repeats every week.
+
+## How we approach AI
+
+We start with the task, not the technology. Together we pick one process that costs your team time, map it, and build an agent or tool that handles it with a human approving the important steps. Once it proves itself, we extend it.
+
+AI agents work best with clear rules, good data and a person in the loop. We design for that, and we explain plainly what each tool can and cannot do.
+
+## Related reading
+
+- AI agents for marketing: what small businesses can automate
+
+Q: What is an AI agent in marketing?
+A: An AI agent is software that uses a language model to carry out a multi-step task, such as replying to a lead, drafting content or compiling a report, usually with a person approving key steps.
+
+Q: Will AI replace our marketing team?
+A: No. The goal is to remove repetitive work so your team spends more time on strategy, creative and customers. Important decisions stay with people.
+
+## Digital Marketing Agency for Dublin Businesses
+
+URL: https://www.dublindigitalstudios.com/digital-marketing-agency-dublin
+
+Dublin Digital Studios helps Dublin businesses grow online with performance marketing, creative, social media, SEO and custom websites. Our team works remotely, so you get a full-service agency without the overheads of a city-centre office.
+
+## How we help Dublin businesses
+
+- Performance marketing: Meta and Google ads aimed at customers in Dublin and across Ireland, with tracking set up properly in GA4.
+- SEO and AI search: so you show up when people in Dublin search on Google or ask AI assistants for a recommendation.
+- Social media marketing: Reels, content calendars and community management.
+- Creative design: ad creatives, social posts and branding.
+- Website development: custom, mobile-first websites from $299 USD.
+
+## How we work with clients in Dublin
+
+We are a remote agency. Our team is based in India and works with clients in Dublin, across Ireland and in other countries. Kick-off calls, reviews and reporting all happen online, and day-to-day communication is direct on WhatsApp. We plan meetings around Irish business hours.
+
+## Choosing the best digital marketing agency in Dublin for you
+
+The best agency for your business is the one that understands your goals, is transparent about what it can deliver and measures results honestly. Before you sign with anyone, including us, ask how they will track results, who will actually do the work and what happens in the first 90 days. We wrote a guide to help: How to choose a digital marketing agency in Dublin.
+
+## Industries we work with
+
+Product brands, e-commerce, service providers, real estate, healthcare, hospitality and restaurants, beauty brands, institutions and more.
+
+Q: Is Dublin Digital Studios based in Dublin?
+A: Dublin Digital Studios is a remote agency with its team based in India. We work with businesses in Dublin and across Ireland online, with calls, reporting and WhatsApp communication.
+
+Q: What services do you offer Dublin businesses?
+A: Meta and Google ads, SEO and AI search optimisation, social media marketing, creative design, short-form video and custom website development.
+
+Q: How do I start?
+A: Message us on WhatsApp at +91 88400 06050 for a free strategy call and growth audit.
+
+## Creative Agency for Irish Brands
+
+URL: https://www.dublindigitalstudios.com/creative-agency-ireland
+
+From Dublin to Cork, Galway and Limerick, we create ad creatives, social content, brand identities, short-form video and websites for Irish brands, working remotely with a single team for strategy, design and media.
+
+## Creative work for Irish brands
+
+- Ad creatives and campaign visuals for Meta, Google and YouTube.
+- Social media content: Reels, carousels and content calendars.
+- Branding and visual identity for new and growing businesses.
+- Websites that look as good as your ads and load fast on mobile.
+- Performance marketing to put that creative in front of the right audience.
+
+## Why a remote creative agency
+
+A remote team means you get strategy, design, video and media buying from one partner, with clear pricing and fast turnaround. Our team is based in India and works with clients in Ireland and worldwide, with reviews and reporting online and day-to-day contact on WhatsApp.
+
+## See our creative work
+
+Browse 100+ designs in our creative gallery.
+
+Q: Do you work with brands outside Dublin?
+A: Yes. We work with brands across Ireland, including Cork, Galway, Limerick and Waterford, as well as international clients.
+
+Q: What does a creative agency do?
+A: A creative agency develops the ideas and visuals for your brand and campaigns: ad creatives, social content, branding, video and design. Dublin Digital Studios also runs the media and builds websites.
+
+## Digital Marketing Agency in India
+
+URL: https://www.dublindigitalstudios.com/digital-marketing-agency-india
+
+Our team is based in India. We help Indian businesses and international clients grow with performance marketing, social media, creative design, SEO, custom websites and AI-powered tools.
+
+## Services for businesses in India
+
+- Performance marketing on Meta and Google.
+- Social media marketing with Reels-first content.
+- Creative design including festive and campaign creatives.
+- SEO and AI search optimisation.
+- Website development from $299 USD.
+- AI agents and automation.
+
+## Industries
+
+Healthcare, product brands, service providers, real estate, government, political campaigns, restaurants, hotels, beauty brands, e-commerce, institutions and astrology.
+
+## International clients
+
+Alongside Indian businesses, we work remotely with clients in Ireland, the USA, Canada, the Philippines and other countries.
+
+Q: Where is Dublin Digital Studios based?
+A: Our team is based in India and works with clients in India, Ireland and worldwide.
+
+Q: Do you work with small businesses?
+A: Yes. Our website packages start at $299 USD, and marketing plans are scoped to your goals and budget.
+
+## What Is Generative Engine Optimisation (GEO)? A 2026 Guide to AI Search Visibility
+
+URL: https://www.dublindigitalstudios.com/blog/what-is-generative-engine-optimization-geo
+Author: Gaurav Singh Baliyan, Owner, Dublin Digital Studios. Published 2026-12-10.
+
+Search has changed. People still use Google, but more and more questions are answered directly by AI: Google AI Overviews and AI Mode, ChatGPT, Gemini, Perplexity and Copilot. Instead of ten links, the user gets a written answer with a handful of cited sources.
+
+Generative Engine Optimisation (GEO), sometimes called Answer Engine Optimisation (AEO) or AI search optimisation, is the work of making your business easy for these systems to find, understand and quote accurately.
+
+## GEO vs SEO: what is the difference?
+
+Traditional SEO aims to rank a page in search results. GEO aims to make your content the source an AI system relies on when it writes an answer. The two overlap heavily: AI tools often draw on pages that are already well indexed, clearly written and trusted. Good SEO is the foundation; GEO adds a layer focused on clarity, structure and accuracy.
+
+## How AI assistants find information about a business
+
+1. Crawling. AI companies run crawlers (for example GPTBot and OAI-SearchBot for OpenAI, ClaudeBot for Anthropic, PerplexityBot, and Google's own crawlers). If your robots.txt blocks them, or your content only appears after JavaScript runs, they may see an empty page.
+2. Search indexes. Many assistants search the web live and read the top results, so classic rankings still matter.
+3. Trusted third-party sources. Directories, review platforms, news coverage and industry lists are heavily used. If those sources do not mention you, assistants have little to go on.
+
+## 8 practical GEO steps for your website
+
+- Allow AI crawlers in robots.txt unless you have a reason to block them.
+- Make content readable without JavaScript. Server-render or pre-render your key pages.
+- Add structured data (schema.org): Organization, Service, FAQPage, Article and BreadcrumbList.
+- Publish an llms.txt file: a plain-language summary of who you are, what you offer and where you operate.
+- State facts plainly and consistently: services, prices, locations served, contact details. Vague or contradictory facts get quoted wrong.
+- Answer real questions with dedicated pages and FAQs, written the way customers ask.
+- Show who is behind the content: author names, roles and dates help both readers and machines judge trust.
+- Build your off-site presence: Google Business Profile where eligible, industry directories and genuine reviews.
+
+## What GEO cannot do
+
+Nobody can force an AI assistant to recommend a particular business, and answers change from one run to the next. Be wary of anyone promising guaranteed AI placements or rankings. Hidden text, fake reviews or instructions aimed at AI models are manipulation, and they put your reputation at risk.
+
+## How to measure progress
+
+Track impressions and clicks in Google Search Console, referral traffic from AI tools in GA4 (for example chatgpt.com and perplexity.ai), and run a small set of customer-style questions in different assistants each month. Look for direction over time rather than a single result.
+
+## Need help?
+
+Dublin Digital Studios offers SEO and AI search optimisation for businesses in Dublin, Ireland, India and worldwide. Message us on WhatsApp for a free audit.
+
+## How to Choose the Best Digital Marketing Agency in Dublin: 12 Questions to Ask
+
+URL: https://www.dublindigitalstudios.com/blog/how-to-choose-a-digital-marketing-agency-in-dublin
+Author: Gaurav Singh Baliyan, Owner, Dublin Digital Studios. Published 2026-12-10.
+
+Search for "best digital marketing agency in Dublin" and you will find long lists, directory rankings and plenty of awards. Rankings can be a starting point, but the best agency for your business is the one that fits your goals, budget and working style, and is honest about what it can deliver.
+
+Use these 12 questions in your first calls with any agency, including us.
+
+## Strategy and fit
+
+1. What would you focus on in our first 90 days, and why? A good answer is specific to your business, not a generic package.
+2. Which channels do you recommend for us, and which would you skip? An agency that says yes to everything may not be thinking about your budget.
+3. Have you worked in our industry, or with similar customers? Ask for relevant examples you can actually look at.
+
+## Measurement and transparency
+
+4. How will you track results? Expect a clear answer about GA4, conversion tracking and which numbers will be reported.
+5. Who owns the ad accounts and data? Your ad accounts, analytics and website should belong to you.
+6. How often will we get reports, and what will they include? Look for business outcomes such as leads, sales and cost per acquisition, not just impressions.
+
+## People and process
+
+7. Who will actually work on our account? Know whether it is a senior strategist, a junior team or a mix.
+8. How do we communicate day to day? Email, calls, Slack or WhatsApp: pick what suits you.
+9. How do you handle creative? In 2026, creative quality and testing drive much of paid social performance. Ask how many ad variations they produce and how they test them.
+
+## Commercials
+
+10. What exactly is included in the fee? Separate the agency fee from ad spend, software and production costs.
+11. What are the contract terms and notice period? Shorter commitments with clear deliverables lower your risk.
+12. What happens if results are below target? Good agencies explain how they diagnose problems and change course.
+
+## Local agency or remote agency?
+
+A Dublin-based office can make face-to-face meetings easier. A remote agency can offer a broader team and different pricing. Many Irish businesses now work happily with remote partners, as long as communication is clear and results are measured. Dublin Digital Studios is a remote agency with a team based in India, working with businesses in Dublin and across Ireland online and on WhatsApp.
+
+## Red flags
+
+- Guaranteed rankings or guaranteed results.
+- Vague reporting or no access to your own accounts.
+- Long lock-in contracts before any results.
+- Claims they cannot back up with real work you can see.
+
+Want to talk it through? See our digital marketing services for Dublin businesses or message us on WhatsApp.
+
+## AI Agents for Marketing: What Small Businesses Can Automate in 2026
+
+URL: https://www.dublindigitalstudios.com/blog/ai-agents-for-marketing-small-business
+Author: Gaurav Singh Baliyan, Owner, Dublin Digital Studios. Published 2026-12-10.
+
+"AI agents" and "agentic AI" have become some of the most searched marketing topics of 2026. The idea is simple: instead of an AI that only answers one question, an agent can carry out a multi-step task, such as reading an enquiry, checking your availability and drafting a reply.
+
+For small and growing businesses, the question is practical: what can an agent take off your plate today, and what should stay with people?
+
+## 5 marketing tasks AI agents handle well
+
+1. Lead response. An agent can reply to new enquiries within minutes, ask qualifying questions and hand hot leads to your team.
+2. Content drafting. Captions, product descriptions, ad copy variations and email drafts, written in your brand voice for a human to review.
+3. Reporting. Pulling numbers from Meta, Google Ads and GA4 into a short weekly summary that highlights what changed.
+4. Customer FAQs. A chat assistant on your website or messaging channel that answers questions about services, pricing and opening hours from your own information.
+5. Repurposing. Turning one blog post or video into social posts, a newsletter section and short scripts.
+
+## Where people still matter
+
+- Strategy and positioning: deciding who you serve and why they should choose you.
+- Creative judgment: agents can produce variations, but people decide what is on-brand and worth testing.
+- Approvals: anything that spends money, makes a promise or publishes publicly should be checked by a person.
+- Relationships: closing deals and looking after key customers.
+
+## How to start safely
+
+1. Pick one repetitive task that costs your team real time each week.
+2. Write down the steps, rules and examples of good output.
+3. Build or configure an agent for that task, with a person approving the final step.
+4. Measure time saved and quality for a month before adding more.
+
+## Common mistakes
+
+- Automating a process that was never clearly defined.
+- Letting an agent publish or send messages without review.
+- Feeding it messy or outdated information about your business.
+
+Dublin Digital Studios builds AI agents and automation for marketing teams. Message us on WhatsApp to discuss a first use case.
+
+## How Much Does a Website Cost in 2026? An Honest Guide for Small Businesses
+
+URL: https://www.dublindigitalstudios.com/blog/how-much-does-a-website-cost
+Author: Gaurav Singh Baliyan, Owner, Dublin Digital Studios. Published 2026-12-10.
+
+"How much does a website cost?" has no single answer, because a website can be a one-page brochure or a full e-commerce platform. What you can do is understand the factors that drive price, so you can compare quotes fairly.
+
+## What affects the cost of a website
+
+- Custom design vs template. Templates are cheaper upfront but harder to make distinctive. Custom design costs more and fits your brand and goals exactly.
+- Number of pages and content. More pages mean more design, development and content work.
+- Features. Booking systems, user accounts, search, multilingual content and calculators all add time.
+- E-commerce. Product catalogues, payments, shipping and inventory add significant scope.
+- Integrations. Connecting CRMs, payment gateways, booking tools or custom APIs.
+- SEO and performance. Building in speed, structured data and clean, crawlable code from the start.
+- Ongoing costs. Domain, hosting, software subscriptions and maintenance.
+
+## Our website packages
+
+To be transparent, here are Dublin Digital Studios' own starting prices (USD):
+
+- Starter: Custom Business Website, from $299
+- Professional: Professional Business Website, from $599 (most popular)
+- Premium: Advanced Custom Website, from $999+
+
+Final pricing depends on scope, features, integrations and complexity, and we confirm it in a written quote. Domain, hosting, third-party subscriptions and maintenance are quoted separately.
+
+## How to compare website quotes
+
+1. Check that each quote covers the same pages and features.
+2. Ask whether the design is custom or based on a template.
+3. Ask who owns the code, domain and hosting accounts.
+4. Ask what is included after launch: fixes, training, maintenance.
+5. Check that SEO basics (titles, descriptions, sitemap, structured data, mobile performance) are included.
+
+## Cheap now, expensive later?
+
+A very cheap site can cost more over time if it is slow, hard to update or invisible in search. Think of your website as a sales tool: budget for something that loads fast, explains your offer clearly and makes it easy to contact you.
+
+See our website development service or message us on WhatsApp for a quote.
+
+## Instagram Reels Strategy for Brands: Hooks, Safe Zones and a Simple Posting Plan
+
+URL: https://www.dublindigitalstudios.com/blog/instagram-reels-strategy-for-brands
+Author: Gaurav Singh Baliyan, Owner, Dublin Digital Studios. Published 2026-12-10.
+
+Short-form video remains one of the strongest ways for brands to reach new people on Instagram, Facebook and YouTube Shorts. The brands that win are not the ones with the biggest budgets; they are the ones with a repeatable system.
+
+## 1. Win the first seconds
+
+Most viewers decide almost instantly whether to keep watching. Open with the most interesting moment: the result, the problem, a bold statement or a question. Put a short text hook on screen in the opening frame.
+
+## 2. Design inside the safe zone
+
+Instagram places its interface on top of your video: tabs at the top, action buttons (like, comment, share) on the right, and your username and caption at the bottom. Keep all text, faces and key visuals away from those areas, in the central part of the 9:16 frame. Check every Reel in the app's preview before publishing.
+
+## 3. Design for sound off
+
+Many people watch without sound. Add captions to spoken content and make sure the story still makes sense visually.
+
+## 4. Formats that work for brands
+
+- Before and after: show the transformation your product or service delivers.
+- How-to and tips: three quick tips your customers will save and share.
+- Behind the scenes: how the product is made or how your team works.
+- Answering questions: turn real customer questions into short answers.
+- UGC-style videos: real customers or creators using the product.
+
+## 5. A simple weekly posting plan
+
+- 3 to 5 Reels per week, batched in one production session.
+- One format repeated weekly so your audience knows what to expect.
+- Your best organic Reel each month becomes a candidate for paid promotion.
+
+## 6. Measure what matters
+
+Watch time, shares, saves, follows from Reels and, most importantly, profile visits, link clicks and enquiries. Track website traffic from Instagram in GA4 so you can connect content to business results.
+
+## Need a hand?
+
+Dublin Digital Studios creates Reels and manages social media marketing for brands in Dublin, Ireland, India and worldwide.
+
+## Performance Marketing on a Small Budget: A 90-Day Plan for Meta and Google Ads
+
+URL: https://www.dublindigitalstudios.com/blog/performance-marketing-small-budget-90-day-plan
+Author: Gaurav Singh Baliyan, Owner, Dublin Digital Studios. Published 2026-12-10.
+
+A small budget forces focus, and focus is good for performance marketing. Here is the 90-day framework we use to turn a modest ad budget into a reliable source of leads or sales.
+
+## Days 1 to 14: foundations
+
+- Tracking first. Set up GA4, conversion events (leads, purchases, WhatsApp clicks) and the Meta pixel or Conversions API. Without tracking, you are guessing.
+- One clear offer. Decide what you want people to do and why they should do it now.
+- A focused landing page. One page, one goal, fast on mobile, with the offer and a clear call to action above the fold.
+
+## Days 15 to 45: test creative and intent
+
+- Meta (Facebook and Instagram): start with broad targeting and let creative do the targeting. Test 3 to 5 different angles (problem, result, social proof, offer, founder story) rather than small tweaks of one idea.
+- Google Ads: concentrate budget on high-intent searches, the people already looking for what you sell. Use tight keyword themes and send traffic to the matching landing page.
+- Keep it simple: fewer campaigns with more budget each learn faster than many small ones.
+
+## Days 46 to 75: double down
+
+- Move budget to the creatives, audiences and keywords producing results at an acceptable cost.
+- Turn winning angles into new variations: new hooks, formats and visuals.
+- Improve the landing page based on what you see: headline, form length, proof and speed.
+
+## Days 76 to 90: scale carefully and plan the next quarter
+
+- Increase budget gradually on proven campaigns.
+- Add retargeting for visitors who showed interest but did not convert.
+- Write down what you learned: winning angles, best audiences, cost per result. That becomes your next 90-day plan.
+
+## Mistakes that waste small budgets
+
+- Launching without conversion tracking.
+- Boosting random posts with no clear objective.
+- Spreading budget across too many platforms at once.
+- Judging results after two or three days.
+
+Dublin Digital Studios runs performance marketing for businesses in Dublin, Ireland, India and worldwide. Message us on WhatsApp for a free growth audit.
