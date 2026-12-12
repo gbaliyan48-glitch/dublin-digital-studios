@@ -1,0 +1,36 @@
+name: Publish scheduled blog posts
+
+on:
+  schedule:
+    - cron: "35 18 * * *"   # 00:05 India time every day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["_scheduled/manifest.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-scheduled-posts
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish posts dated today or earlier
+        run: python3 scripts/publish_scheduled.py | tee published.txt
+      - name: Commit and push
+        run: |
+          if [ ! -s published.txt ]; then echo "Nothing due today"; exit 0; fi
+          git config user.name "Dublin Digital Studios scheduler"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A blog blog.html sitemap.xml llms.txt _scheduled
+          git commit -m "Scheduled blog posts for $(TZ=Asia/Kolkata date +%F)" -m "$(cat published.txt)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 20
+          done
+          exit 1
