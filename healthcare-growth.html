@@ -376,6 +376,34 @@ form.enq .full{grid-column:1/-1}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hg *,.hg *::before,.hg *::after,.wa-float::after{animation:none !important;transition:none !important}.rv{opacity:1;transform:none}.steps .track i{width:100%}.hx-stage>picture img{transform:none}}
 
 @media (max-width:560px){.hx-title h1 .inl svg.ic{display:none}.hx-title h1 .inl .btn{white-space:nowrap;font-size:14px}}
+
+/* creative work carousel */
+.cw{position:relative;margin-top:44px;padding:30px 0 10px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.cw-track{list-style:none;margin:0;padding:0;display:flex;gap:26px;will-change:transform;transition:transform 1s cubic-bezier(.65,0,.25,1);touch-action:pan-y;cursor:grab}
+.cw-track.drag{transition:none;cursor:grabbing}
+.cw-card{flex:0 0 clamp(220px,24vw,310px);transform:scale(.86);opacity:.5;filter:saturate(.7);transition:transform 1s cubic-bezier(.65,0,.25,1),opacity .8s,filter .8s}
+.cw-card.on{transform:scale(1.06);opacity:1;filter:none}
+.cw-card.near{transform:scale(.93);opacity:.85;filter:none}
+.cw-card figure{margin:0}
+.cw-media{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:#1B2537;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.cw-media img,.cw-media video{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block;transform:scale(1);transition:transform 1.2s ease;user-select:none;-webkit-user-drag:none}
+.cw-card.on .cw-media img,.cw-card.on .cw-media video{animation:cwZoom var(--hold,3400ms) ease-out forwards}
+@keyframes cwZoom{from{transform:scale(1)}to{transform:scale(1.09)}}
+.cw-card.on .cw-media{box-shadow:0 40px 80px -30px rgba(27,111,214,.55),0 0 0 2px rgba(255,214,0,.85)}
+.cw-reel{position:absolute;left:12px;top:12px;display:inline-flex;align-items:center;gap:6px;background:var(--y);color:var(--ink);font:800 10.5px/1 "Syne",sans-serif;letter-spacing:1px;text-transform:uppercase;padding:7px 10px;border-radius:999px}
+.cw-card figcaption{display:flex;flex-direction:column;gap:3px;padding:16px 4px 0;opacity:0;transform:translateY(8px);transition:opacity .6s .2s,transform .6s .2s}
+.cw-card.on figcaption,.cw-card.near figcaption{opacity:1;transform:none}
+.cw-card figcaption b{font:700 15px "Montserrat",sans-serif;color:#fff}
+.cw-card figcaption span{font-size:13px;color:#AEB6C3}
+.cw-ctl{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:30px}
+.cw-btn{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.25);background:transparent;color:#fff;display:grid;place-items:center;cursor:pointer;transition:background .25s,border-color .25s}
+.cw-btn:hover{background:#fff;color:var(--ink);border-color:#fff}
+.cw-btn:focus-visible{outline:2px solid var(--y);outline-offset:3px}
+.cw-dots{display:flex;gap:7px}
+.cw-dots i{width:8px;height:8px;border-radius:999px;background:rgba(255,255,255,.25);transition:width .5s,background .5s}
+.cw-dots i.on{width:28px;background:var(--y)}
+@media (max-width:760px){.cw{-webkit-mask-image:none;mask-image:none}.cw-card{flex-basis:68vw}.cw-track{gap:16px}}
+@media (prefers-reduced-motion:reduce){.cw-track,.cw-card{transition:none}.cw-card.on .cw-media img,.cw-card.on .cw-media video{animation:none}}
 /* overrides for site.css !important button colours */
 .hg .btn,.mnav .btn{color:#fff !important}
 .hg .btn.ghost{color:var(--ink) !important}.hg .btn.ghost:hover{color:#fff !important}
@@ -542,38 +570,10 @@ fieldset.fld legend.lbl{color:var(--ink) !important}
   <div class="wrap">
     <span class="eyebrow rv">Proof of craft</span>
     <h2 class="h2 rv" id="work-title" style="--d:1">Creative Execution Meets Professional Storytelling.</h2>
-    <p class="sub rv" style="--d:2">The tiles below are concept demonstrations of the formats we produce for healthcare brands. Verified healthcare project work will be added here with our clients' permission.</p>
-    <div class="work">
-      <article class="wk big rv" tabindex="0">
-        <div class="bg bg-a"></div>
-        <div class="art" aria-hidden="true"><svg width="62%" viewBox="0 0 200 160"><rect x="10" y="10" width="180" height="120" rx="12" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.15)"/><circle cx="70" cy="62" r="20" fill="#E9B98F"/><path d="M50 58c0-13 9-21 20-21s20 8 20 20c-5-6-11-9-20-9s-15 4-20 10z" fill="#1E1A18"/><path d="M36 130c2-24 16-36 34-36s32 12 34 36z" fill="#F4F4F4"/><rect x="118" y="44" width="58" height="8" rx="4" fill="#FFD600"/><rect x="118" y="60" width="44" height="6" rx="3" fill="rgba(255,255,255,.4)"/><rect x="118" y="72" width="50" height="6" rx="3" fill="rgba(255,255,255,.25)"/><rect x="30" y="110" width="140" height="14" rx="7" fill="rgba(0,0,0,.55)"/></svg></div>
-        <div class="ov"></div><span class="pl" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="#111"><path d="M7 4v16l13-8z"/></svg></span>
-        <div class="inf"><div class="tags"><span>CONCEPT DEMO</span><span>Video production</span></div><h3>Doctor explainer series</h3><p>Two-camera talking-head recording, clean audio, burned-in subtitles and branded lower thirds for a weekly education series.</p></div>
-      </article>
-      <article class="wk rv" style="--d:1" tabindex="0">
-        <div class="bg bg-b"></div>
-        <div class="art" aria-hidden="true"><svg width="44%" viewBox="0 0 100 160"><rect x="6" y="4" width="88" height="152" rx="14" fill="rgba(0,0,0,.35)" stroke="rgba(255,255,255,.2)"/><rect x="16" y="104" width="68" height="10" rx="5" fill="#FFD600"/><rect x="22" y="120" width="56" height="6" rx="3" fill="rgba(255,255,255,.5)"/><circle cx="50" cy="56" r="18" fill="rgba(255,255,255,.12)"/><path d="M45 47l14 9-14 9z" fill="#fff"/></svg></div>
-        <div class="ov"></div>
-        <div class="inf"><div class="tags"><span>CONCEPT DEMO</span><span>Post-production</span></div><h3>Awareness reels</h3><p>Vertical edits with captions sized for the Instagram and YouTube Shorts safe zones.</p></div>
-      </article>
-      <article class="wk rv" style="--d:2" tabindex="0">
-        <div class="bg bg-c"></div>
-        <div class="art" aria-hidden="true"><svg width="56%" viewBox="0 0 160 110"><rect x="4" y="4" width="152" height="102" rx="10" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.18)"/><rect x="16" y="18" width="70" height="10" rx="5" fill="#fff"/><rect x="16" y="34" width="54" height="6" rx="3" fill="rgba(255,255,255,.45)"/><rect x="16" y="50" width="40" height="12" rx="6" fill="#5EEAD4"/><rect x="96" y="18" width="48" height="60" rx="8" fill="rgba(94,234,212,.25)"/></svg></div>
-        <div class="ov"></div>
-        <div class="inf"><div class="tags"><span>CONCEPT DEMO</span><span>Web design</span></div><h3>Clinic website</h3><p>Doctor profiles, departments, timings, maps and an enquiry form that works on every phone.</p></div>
-      </article>
-      <article class="wk rv" style="--d:1" tabindex="0">
-        <div class="bg bg-d"></div>
-        <div class="art" aria-hidden="true"><svg width="56%" viewBox="0 0 160 110"><rect x="10" y="10" width="64" height="40" rx="6" fill="rgba(255,255,255,.12)"/><rect x="86" y="10" width="64" height="40" rx="6" fill="rgba(255,214,0,.35)"/><rect x="10" y="60" width="64" height="40" rx="6" fill="rgba(94,234,212,.3)"/><rect x="86" y="60" width="64" height="40" rx="6" fill="rgba(255,255,255,.12)"/></svg></div>
-        <div class="ov"></div>
-        <div class="inf"><div class="tags"><span>CONCEPT DEMO</span><span>Creative direction</span></div><h3>Thumbnail &amp; template system</h3><p>A consistent visual system for YouTube thumbnails, covers and post templates.</p></div>
-      </article>
-      <article class="wk rv" style="--d:2" tabindex="0">
-        <div class="bg bg-a" style="filter:hue-rotate(-30deg)"></div>
-        <div class="art" aria-hidden="true"><svg width="50%" viewBox="0 0 160 110"><path d="M10 90 C 40 70, 60 80, 80 55 S 120 30, 150 20" stroke="#FFD600" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="80" cy="55" r="6" fill="#5EEAD4"/><path d="M10 100h140" stroke="rgba(255,255,255,.3)"/></svg></div>
-        <div class="ov"></div>
-        <div class="inf"><div class="tags"><span>CONCEPT DEMO</span><span>Visual communication</span></div><h3>Healthcare storytelling</h3><p>Facility and team films that explain what a practice offers, factually and without claims.</p></div>
-      </article>
+    <p class="sub rv" style="--d:2">A selection of social creatives and reels our team has designed for hospitals, clinics, doctors and health brands.</p>
+    <div class="cw" id="cw" role="region" aria-roledescription="carousel" aria-label="Healthcare creatives we have designed">
+      <ul class="cw-track" id="cwTrack"><li class="cw-card"><figure><div class="cw-media"><img src="/assets/img/work/nefi-one-team.webp" alt="One Team for Every Step: a social creative explaining IVF, egg donation, embryo creation and surrogacy coordination" loading="lazy" decoding="async" draggable="false"></div><figcaption><b>NEFI</b><span>Fertility services creative</span></figcaption></figure></li><li class="cw-card"><figure><div class="cw-media"><img src="/assets/img/work/care-chl-hearing-myth-fact.webp" alt="Myth versus fact creative on hearing aids for an ENT specialist at CARE CHL Hospitals, Indore" loading="lazy" decoding="async" draggable="false"></div><figcaption><b>CARE CHL Hospitals, Indore</b><span>Myth vs fact, ENT</span></figcaption></figure></li><li class="cw-card"><figure><div class="cw-media"><img src="/assets/img/work/techvint-revenue.webp" alt="Techvint Digital campaign creative with a tap pouring rupee notes: We don't run ads. We generate revenue." loading="lazy" decoding="async" draggable="false"></div><figcaption><b>Techvint Digital</b><span>Brand campaign</span></figcaption></figure></li><li class="cw-card"><figure><div class="cw-media"><img src="/assets/img/work/hydor-health-care-considered.webp" alt="Hydor Health creative: Care, considered, with a clinician checking a patient's pulse" loading="lazy" decoding="async" draggable="false"></div><figcaption><b>Hydor Health</b><span>Brand storytelling</span></figcaption></figure></li><li class="cw-card"><figure><div class="cw-media"><img src="/assets/img/work/abu-hayat-kidney.webp" alt="Abu Hayat Medical Centre creative showing a person inside a water-filled kidney, about kidney pain" loading="lazy" decoding="async" draggable="false"></div><figcaption><b>Abu Hayat Medical Centre</b><span>Awareness creative</span></figcaption></figure></li><li class="cw-card"><figure><div class="cw-media"><img src="/assets/img/work/care-chl-thyroid.webp" alt="Thyroid awareness creative with a flowering tree shaped like a thyroid gland, for an ENT specialist" loading="lazy" decoding="async" draggable="false"></div><figcaption><b>CARE CHL Hospitals, Indore</b><span>Thyroid awareness</span></figcaption></figure></li><li class="cw-card"><figure><div class="cw-media"><img src="/assets/img/work/medinova-follow-ups.webp" alt="Medinova creative reminding patients to keep medical follow-ups, with a calendar over a heart" loading="lazy" decoding="async" draggable="false"></div><figcaption><b>Medinova Polyclinic</b><span>Patient reminder</span></figcaption></figure></li><li class="cw-card"><figure><div class="cw-media"><img src="/assets/img/work/samir-nayyar-dental.webp" alt="Dental care creative looking out through a row of teeth: Don't wait until you lose all" loading="lazy" decoding="async" draggable="false"></div><figcaption><b>Dr. Samir Nayyar Clinic</b><span>Dental care</span></figcaption></figure></li><li class="cw-card"><figure><div class="cw-media"><video src="/assets/img/work/southgate-smile-dental-reel.mp4" poster="/assets/img/work/southgate-smile-dental-poster.webp" muted loop playsinline preload="none" aria-label="SouthGate Smile Dental animated reel"></video><span class="cw-reel" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>Reel</span></div><figcaption><b>SouthGate Smile Dental</b><span>Animated reel</span></figcaption></figure></li></ul>
+      <div class="cw-ctl"><button type="button" class="cw-btn" id="cwPrev" aria-label="Previous design"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><div class="cw-dots" id="cwDots" aria-hidden="true"></div><button type="button" class="cw-btn" id="cwNext" aria-label="Next design"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button></div>
     </div>
   </div>
 </section>
@@ -805,6 +805,56 @@ fieldset.fld legend.lbl{color:var(--ink) !important}
   /* reveals */
   var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px', threshold: .12 }) : null;
   document.querySelectorAll('.rv, #steps').forEach(function (el) { if (io) io.observe(el); else el.classList.add('in'); });
+
+
+  /* creative work carousel: centre card zooms, holds, then slides */
+  (function () {
+    var root = document.getElementById('cw'), track = document.getElementById('cwTrack'); if (!root) return;
+    var orig = [].slice.call(track.children), n = orig.length, HOLD = 3400;
+    var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // three copies for a seamless loop
+    [0, 1].forEach(function (k) { orig.forEach(function (li) { var c = li.cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.querySelectorAll('img').forEach(function (im) { im.alt = ''; }); (k ? track : track).appendChild(c); }); });
+    var prepend = orig.map(function (li) { var c = li.cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.querySelectorAll('img').forEach(function (im) { im.alt = ''; }); return c; });
+    prepend.reverse().forEach(function (c) { track.insertBefore(c, track.firstChild); });
+    var cards = [].slice.call(track.children); // 4 copies: [clone][orig][clone][clone]
+    var i = n, timer = null, paused = false, inView = false;
+    var dots = document.getElementById('cwDots'); for (var d = 0; d < n; d++) dots.appendChild(document.createElement('i'));
+    root.style.setProperty('--hold', HOLD + 'ms');
+    function offsetFor(idx) { var c = cards[idx]; return root.clientWidth / 2 - (c.offsetLeft + c.offsetWidth / 2); }
+    function mark() {
+      cards.forEach(function (c, k) { c.classList.toggle('on', k === i); c.classList.toggle('near', Math.abs(k - i) === 1);
+        var v = c.querySelector('video'); if (v) { if (k === i && inView) { v.preload = 'auto'; var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); } else v.pause(); } });
+      [].forEach.call(dots.children, function (dot, k) { dot.classList.toggle('on', k === ((i % n) + n) % n); });
+    }
+    function go(idx, instant) {
+      i = idx;
+      if (instant) track.style.transition = 'none';
+      track.style.transform = 'translateX(' + offsetFor(i) + 'px)';
+      if (instant) { void track.offsetWidth; track.style.transition = ''; }
+      mark();
+    }
+    track.addEventListener('transitionend', function (e) {
+      if (e.target !== track) return;
+      if (i >= 2 * n) go(i - n, true); else if (i < n) go(i + n, true);
+    });
+    function schedule() { clearTimeout(timer); if (!paused && inView && !reduce) timer = setTimeout(function () { go(i + 1); schedule(); }, HOLD); }
+    document.getElementById('cwNext').addEventListener('click', function () { go(i + 1); schedule(); });
+    document.getElementById('cwPrev').addEventListener('click', function () { go(i - 1); schedule(); });
+    root.addEventListener('mouseenter', function () { paused = true; clearTimeout(timer); });
+    root.addEventListener('mouseleave', function () { paused = false; schedule(); });
+    root.addEventListener('focusin', function () { paused = true; clearTimeout(timer); });
+    root.addEventListener('focusout', function () { paused = false; schedule(); });
+    root.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { go(i + 1); schedule(); } if (e.key === 'ArrowLeft') { go(i - 1); schedule(); } });
+    // swipe / drag
+    var sx = null, base = 0, moved = 0;
+    track.addEventListener('pointerdown', function (e) { sx = e.clientX; moved = 0; base = offsetFor(i); track.classList.add('drag'); clearTimeout(timer); });
+    window.addEventListener('pointermove', function (e) { if (sx === null) return; moved = e.clientX - sx; track.style.transform = 'translateX(' + (base + moved) + 'px)'; });
+    window.addEventListener('pointerup', function () { if (sx === null) return; track.classList.remove('drag'); sx = null; var step = cards[0].offsetWidth * 0.25; go(moved < -step ? i + 1 : moved > step ? i - 1 : i); schedule(); });
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { inView = es[0].isIntersecting; mark(); schedule(); }, { threshold: .25 }).observe(root); else { inView = true; }
+    document.addEventListener('visibilitychange', function () { if (document.hidden) clearTimeout(timer); else schedule(); });
+    window.addEventListener('resize', function () { go(i, true); });
+    go(i, true); schedule();
+  })();
 
   /* form */
   var form = document.getElementById('enqForm'), t0 = Date.now(), msg = document.getElementById('fmsg'), sub = document.getElementById('fsubmit');
