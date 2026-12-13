@@ -117,6 +117,7 @@
 
   document.addEventListener('submit', function (e) {
     var f = e.target, lead = { page: location.pathname };
+    if (f.hasAttribute && f.hasAttribute('data-dds-own')) { var o = base('form_submit'); o.label = f.id || 'enquiry form'; send({ events: [o] }); return; }
     ['name', 'business', 'email', 'country', 'type', 'budget', 'requirements'].forEach(function (k) {
       var el = f.elements && (f.elements[k] || f.querySelector('#' + k));
       if (el && el.value) lead[k] = String(el.value).slice(0, k === 'requirements' ? 4000 : 200);

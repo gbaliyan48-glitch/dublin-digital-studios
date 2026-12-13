@@ -347,8 +347,8 @@ function paintLeads() {
     <div class="tbl-wrap"><table><thead><tr><th>Received</th><th>Contact</th><th>Project</th><th>Requirements</th><th>Status</th><th>Notes</th></tr></thead><tbody>
     ${rows.length ? rows.map((l) => `<tr class="lead-row" data-id="${l.id}">
       <td>${new Date(l.ts).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })}<br><span style="color:var(--mute)">${flag(l.geo_country)} ${esc(l.page || '')}</span></td>
-      <td><b>${esc(l.name)}</b><br>${l.email ? `<a href="mailto:${esc(l.email)}">${esc(l.email)}</a>` : ''}<br><span style="color:var(--mute)">${esc(l.business)}</span></td>
-      <td>${esc(l.type)}<br><span style="color:var(--mute)">${esc(l.budget)} · ${esc(l.country)}</span></td>
+      <td><b>${esc(l.name)}</b><br>${l.email ? `<a href="mailto:${esc(l.email)}">${esc(l.email)}</a>` : ''}${l.phone ? `<br><a href="tel:${esc(l.phone.replace(/[^+0-9]/g,''))}">${esc(l.phone)}</a> · <a href="https://wa.me/${esc(l.phone.replace(/[^0-9]/g,''))}" target="_blank" rel="noopener">WhatsApp</a>` : ''}<br><span style="color:var(--mute)">${esc(l.business)}${l.city ? ' · ' + esc(l.city) : ''}</span>${l.website ? `<br><a href="${/^https?:/i.test(l.website) ? esc(l.website) : 'https://' + esc(l.website)}" target="_blank" rel="noopener nofollow">${esc(l.website)}</a>` : ''}</td>
+      <td>${esc(l.speciality || l.type)}<br><span style="color:var(--mute)">${esc(l.budget)}${l.country ? ' · ' + esc(l.country) : ''}</span>${l.services ? `<br><span style="font-size:12px">${esc(l.services)}</span>` : ''}${l.source ? `<br><span class="tag">${esc(l.source)}</span>` : ''}</td>
       <td style="max-width:280px;white-space:pre-wrap">${esc(l.requirements)}</td>
       <td><select data-f="status">${['new', 'contacted', 'qualified', 'won', 'lost'].map((s) => `<option ${s === l.status ? 'selected' : ''}>${s}</option>`).join('')}</select></td>
       <td style="min-width:180px"><textarea data-f="notes" placeholder="Add a note">${esc(l.notes)}</textarea></td></tr>`).join('') : '<tr><td colspan="6" class="empty">No leads yet. Enquiry-form submissions on the website will appear here.</td></tr>'}
@@ -356,7 +356,7 @@ function paintLeads() {
   $('#lq').oninput = (e) => { leadSearch = e.target.value; const p = e.target.selectionStart; paintLeads(); const n = $('#lq'); n.focus(); n.setSelectionRange(p, p); };
   $('#lf').onchange = (e) => { leadFilter = e.target.value; paintLeads(); };
   $('#csv').onclick = () => {
-    const cols = ['ts', 'name', 'email', 'business', 'country', 'type', 'budget', 'requirements', 'page', 'geo_country', 'status', 'notes'];
+    const cols = ['ts', 'name', 'phone', 'email', 'business', 'city', 'speciality', 'website', 'services', 'country', 'type', 'budget', 'requirements', 'page', 'source', 'geo_country', 'consent', 'status', 'notes'];
     const csv = [cols.join(',')].concat(rows.map((l) => cols.map((c) => `"${String(l[c] ?? '').replace(/"/g, '""')}"`).join(','))).join('\n');
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' })); a.download = 'dds-leads.csv'; a.click();
   };
