@@ -3,6 +3,9 @@ name: Publish scheduled blog posts
 on:
   schedule:
     - cron: "35 18 * * *"   # 00:05 India time every day
+    - cron: "17 19 * * *"   # 00:47 India time, backup if the first is skipped
+    - cron: "43 21 * * *"   # 03:13 India time, backup
+    - cron: "11 1 * * *"    # 06:41 India time, backup
   workflow_dispatch:
   push:
     branches: [main]
