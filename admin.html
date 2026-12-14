@@ -184,7 +184,9 @@ $('#authForm').onsubmit = async (e) => {
   } catch (err) { setMsg(err.message || String(err), 'err'); }
   btn.disabled = false;
 };
+let authToken = null, gaSeq = 0;
 sb.auth.onAuthStateChange((ev, session) => {
+  authToken = session ? session.access_token : null;
   if (ev === 'PASSWORD_RECOVERY') { showAuth(); setMode('newpass'); return; }
   if (ev === 'SIGNED_IN' && mode !== 'newpass') boot();
   if (ev === 'SIGNED_OUT') showAuth();
@@ -215,7 +217,7 @@ $('#refresh').onclick = () => load();
 async function boot() {
   const { data: { session } } = await sb.auth.getSession();
   if (!session) { showAuth(); setMode(mode === 'newpass' ? 'newpass' : 'signin'); return; }
-  user = session.user;
+  user = session.user; authToken = session.access_token;
   const { data: ok, error } = await sb.rpc('is_admin');
   if (error || ok !== true) { showAuth(); setMode('signin'); setMsg(`${user.email} is signed in but is not an admin of this site.`, 'err'); await sb.auth.signOut({ scope: 'local' }); return; }
   $('#auth').classList.add('hidden'); $('#app').classList.remove('hidden');
@@ -227,7 +229,7 @@ async function load() {
   if (error) { $('#view').innerHTML = `<div class="msg err">${esc(error.message)}</div>`; return; }
   stats = data; $('#liveN').textContent = fmt(stats.totals.live_30m); render();
 }
-clearInterval(window.__live); window.__live = setInterval(() => { if (!$('#app').classList.contains('hidden') && document.visibilityState === 'visible') load(); }, 60000);
+clearInterval(window.__live); window.__live = setInterval(() => { if (!$('#app').classList.contains('hidden') && document.visibilityState === 'visible' && view !== 'ga') load(); }, 60000);
 
 /* ---------- widgets ---------- */
 function delta(cur, prev) {
@@ -371,11 +373,20 @@ function paintLeads() {
 function alertBox(t) { const d = document.createElement('div'); d.className = 'msg err'; d.textContent = t; d.style.cssText += ';position:fixed;bottom:16px;right:16px;z-index:9'; document.body.appendChild(d); setTimeout(() => d.remove(), 4000); }
 
 async function ga() {
+  const seq = ++gaSeq;
   $('#view').innerHTML = '<div class="empty">Loading Google Analytics…</div>';
-  const { data: { session } } = await sb.auth.getSession();
+  let token = authToken;
+  if (!token) {
+    const s = await Promise.race([sb.auth.getSession(), new Promise((r) => setTimeout(() => r(null), 4000))]);
+    token = s && s.data && s.data.session ? s.data.session.access_token : null;
+  }
   let j;
-  try { const r = await fetch('/api/ga?days=' + days, { headers: { Authorization: 'Bearer ' + session.access_token } }); j = await r.json(); }
-  catch (e) { j = { error: 'Could not reach /api/ga: ' + e.message }; }
+  try {
+    const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 20000);
+    const r = await fetch('/api/ga?days=' + days, { headers: { Authorization: 'Bearer ' + (token || '') }, signal: ctl.signal });
+    clearTimeout(timer); j = await r.json();
+  } catch (e) { j = { error: 'Could not reach /api/ga: ' + (e.name === 'AbortError' ? 'timed out' : e.message) }; }
+  if (seq !== gaSeq || view !== 'ga') return;
   if (j.configured === false) {
     $('#view').innerHTML = `<div class="card" style="max-width:820px"><h3>Connect Google Analytics</h3>
       <p style="color:var(--mute);margin-top:0">Your site already sends data to GA4 (measurement ID <span class="mono">G-Z8LHGLWGFT</span>). To show those numbers here, give this panel read-only access once:</p>
