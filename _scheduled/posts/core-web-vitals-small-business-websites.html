@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Core Web Vitals Explained for US Small Business Websites</title>
+<meta name="description" content="Core Web Vitals in plain English for US small businesses: what LCP, INP and CLS measure, the thresholds to hit, how to test your site and the usual fixes.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="google-site-verification" content="_mZvU0JUEGtnT6bOvV6Kq7F3latxYxhWrSgimj3wJLQ">
+<link rel="canonical" href="https://www.dublindigitalstudios.com/blog/core-web-vitals-small-business-websites">
+<link rel="alternate" hreflang="en" href="https://www.dublindigitalstudios.com/blog/core-web-vitals-small-business-websites">
+<link rel="alternate" hreflang="x-default" href="https://www.dublindigitalstudios.com/blog/core-web-vitals-small-business-websites">
+<meta name="theme-color" content="#111111">
+<meta name="author" content="Gaurav Singh Baliyan, Dublin Digital Studios">
+<meta property="article:published_time" content="2027-01-03">
+<link rel="icon" type="image/png" href="/assets/dds-logo-square.png">
+<link rel="apple-touch-icon" href="/assets/dds-logo-square.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Dublin Digital Studios Blog" href="/blog/rss.xml">
+<meta property="og:site_name" content="Dublin Digital Studios">
+<meta property="og:locale" content="en_IE">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Core Web Vitals Explained for US Small Business Websites">
+<meta property="og:description" content="Core Web Vitals in plain English for US small businesses: what LCP, INP and CLS measure, the thresholds to hit, how to test your site and the usual fixes.">
+<meta property="og:url" content="https://www.dublindigitalstudios.com/blog/core-web-vitals-small-business-websites">
+<meta property="og:image" content="https://www.dublindigitalstudios.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dublin Digital Studios: digital marketing and creative agency">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Core Web Vitals Explained for US Small Business Websites">
+<meta name="twitter:description" content="Core Web Vitals in plain English for US small businesses: what LCP, INP and CLS measure, the thresholds to hit, how to test your site and the usual fixes.">
+<meta name="twitter:image" content="https://www.dublindigitalstudios.com/assets/og-image.jpg">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://www.dublindigitalstudios.com/#organization",
+   "name": "Dublin Digital Studios",
+   "alternateName": "DDS",
+   "url": "https://www.dublindigitalstudios.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.dublindigitalstudios.com/assets/dds-logo-square.png",
+    "width": 256,
+    "height": 256
+   },
+   "image": "https://www.dublindigitalstudios.com/assets/og-image.jpg",
+   "description": "Dublin Digital Studios is a digital marketing and creative agency offering performance marketing, social media, creative design, SEO and AI search optimisation, custom website development and AI agents. Its team is based in India and works remotely with clients in Ireland, India, Saudi Arabia, the UAE, the Philippines, Canada, the USA, Australia, South Africa and worldwide.",
+   "foundingDate": "2024",
+   "numberOfEmployees": {
+    "@type": "QuantitativeValue",
+    "value": 15
+   },
+   "founder": {
+    "@type": "Person",
+    "@id": "https://www.dublindigitalstudios.com/about#founder",
+    "name": "Gaurav Singh Baliyan",
+    "jobTitle": "Founder"
+   },
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Dublin",
+     "containedInPlace": {
+      "@type": "Country",
+      "name": "Ireland"
+     }
+    },
+    {
+     "@type": "City",
+     "name": "Dubai",
+     "containedInPlace": {
+      "@type": "Country",
+      "name": "United Arab Emirates"
+     }
+    },
+    {
+     "@type": "Country",
+     "name": "Ireland"
+    },
+    {
+     "@type": "Country",
+     "name": "India"
+    },
+    {
+     "@type": "Country",
+     "name": "Saudi Arabia"
+    },
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    },
+    {
+     "@type": "Country",
+     "name": "Philippines"
+    },
+    {
+     "@type": "Country",
+     "name": "Canada"
+    },
+    {
+     "@type": "Country",
+     "name": "United States"
+    },
+    {
+     "@type": "Country",
+     "name": "Australia"
+    },
+    {
+     "@type": "Country",
+     "name": "South Africa"
+    },
+    {
+     "@type": "Place",
+     "name": "Worldwide"
+    }
+   ],
+   "knowsAbout": [
+    "Digital marketing",
+    "Performance marketing",
+    "Meta ads",
+    "Google Ads",
+    "Social media marketing",
+    "Instagram Reels",
+    "Creative design",
+    "Branding",
+    "Search engine optimisation",
+    "Generative engine optimisation",
+    "Answer engine optimisation",
+    "Conversion rate optimisation",
+    "Website development",
+    "E-commerce websites",
+    "AI agents",
+    "Marketing automation",
+    "GA4 analytics"
+   ],
+   "telephone": "+91 88400 06050",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sector 3",
+    "addressLocality": "Noida",
+    "addressRegion": "Uttar Pradesh",
+    "addressCountry": "IN"
+   },
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "contactType": "sales",
+     "telephone": "+91 88400 06050",
+     "url": "https://wa.me/918840006050",
+     "availableLanguage": [
+      "English",
+      "Hindi"
+     ],
+     "areaServed": [
+      "IE",
+      "IN",
+      "SA",
+      "AE",
+      "PH",
+      "CA",
+      "US",
+      "AU",
+      "ZA"
+     ]
+    }
+   ],
+   "email": "dublindigitalstudios@gmail.com",
+   "sameAs": [
+    "https://www.instagram.com/dublindigital.studios/"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.dublindigitalstudios.com/#website",
+   "url": "https://www.dublindigitalstudios.com/",
+   "name": "Dublin Digital Studios",
+   "publisher": {
+    "@id": "https://www.dublindigitalstudios.com/#organization"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.dublindigitalstudios.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://www.dublindigitalstudios.com/blog"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Core Web Vitals Explained for US Small Business Websites",
+     "item": "https://www.dublindigitalstudios.com/blog/core-web-vitals-small-business-websites"
+    }
+   ]
+  },
+  {
+   "@type": "BlogPosting",
+   "@id": "https://www.dublindigitalstudios.com/blog/core-web-vitals-small-business-websites#article",
+   "headline": "Core Web Vitals Explained for US Small Business Websites",
+   "description": "Core Web Vitals in plain English for US small businesses: what LCP, INP and CLS measure, the thresholds to hit, how to test your site and the usual fixes.",
+   "datePublished": "2027-01-03",
+   "dateModified": "2027-01-03",
+   "author": {
+    "@type": "Person",
+    "name": "Gaurav Singh Baliyan",
+    "jobTitle": "Owner, Dublin Digital Studios",
+    "worksFor": {
+     "@id": "https://www.dublindigitalstudios.com/#organization"
+    }
+   },
+   "publisher": {
+    "@id": "https://www.dublindigitalstudios.com/#organization"
+   },
+   "mainEntityOfPage": "https://www.dublindigitalstudios.com/blog/core-web-vitals-small-business-websites",
+   "image": "https://www.dublindigitalstudios.com/assets/img/dds-website-development.webp",
+   "articleSection": "Web Performance · USA",
+   "keywords": "core web vitals",
+   "wordCount": 860,
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://www.dublindigitalstudios.com/blog#blog"
+   },
+   "about": {
+    "@type": "Service",
+    "name": "Website development services",
+    "url": "https://www.dublindigitalstudios.com/services/website-development",
+    "provider": {
+     "@id": "https://www.dublindigitalstudios.com/#organization"
+    }
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What are good Core Web Vitals scores?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Largest Contentful Paint of 2.5 seconds or less, Interaction to Next Paint of 200 milliseconds or less and Cumulative Layout Shift of 0.1 or less, measured at the 75th percentile of visits."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do Core Web Vitals affect Google rankings?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google says good Core Web Vitals align with what its ranking systems reward and recommends achieving them, but they do not guarantee a top ranking. Relevant, helpful content still matters most."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does PageSpeed Insights show different scores each time?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The lab score comes from a single simulated load, so it varies. Field data from real Chrome users over 28 days is the more reliable measure."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What replaced First Input Delay?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Interaction to Next Paint (INP) replaced First Input Delay as a Core Web Vital in 2024. It measures responsiveness across the whole visit, not just the first interaction."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why is there no field data for my site?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Field data needs enough visits from opted-in Chrome users. New or low-traffic pages may only show site-wide data, or lab data alone."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+<script src="/assets/site-config.js"></script><script src="/assets/analytics.js" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@600;700&amp;family=Instrument+Sans:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=4a2e9152">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr"><div class="wrap">
+<a href="/" aria-label="Dublin Digital Studios home"><img src="/assets/dds-logo-wide.png" alt="Dublin Digital Studios" width="160" height="40"></a>
+<nav class="nav" aria-label="Primary">
+<a class="hide-m" href="/services">Services</a>
+<a class="hide-m" href="/#designs">Work</a>
+<a class="hide-m" href="/locations">Locations</a>
+<a class="hide-m" href="/industries">Industries</a>
+<a class="hide-m" href="/services/website-development">Pricing</a>
+<a class="hide-s" href="/blog" aria-current="page">Blog</a>
+<a class="btn" href="https://wa.me/918840006050?text=Hi%20Dublin%20Digital%20Studios%2C%20I%20would%20like%20to%20book%20a%20free%20strategy%20call." target="_blank" rel="noopener">WhatsApp Us</a>
+</nav></div></header>
+<main id="main">
+<div class="hero hero-img" style="--hero:url(/assets/img/dds-website-development.webp)"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/blog">Blog</a> <span aria-hidden="true">/</span> Core Web Vitals Explained for US Small Business Websites</nav><span class="kicker">Web Performance · USA</span><h1>Core Web Vitals Explained for US Small Business Websites</h1><p class="lead">Core Web Vitals measure how fast, responsive and stable your pages feel to real visitors. Here is what the scores mean and what a small business can fix.</p>
+<p class="meta">By Gaurav Singh Baliyan, Owner, Dublin Digital Studios · <time datetime="2027-01-03">3 January 2027</time> · 4 min read</p></div></div>
+<div class="content"><div class="wrap"><article class="prose"><p><strong>Core Web Vitals are three Google metrics that measure real visitors' experience of a page: Largest Contentful Paint for loading, Interaction to Next Paint for responsiveness and Cumulative Layout Shift for visual stability. A page passes when at least 75% of visits score "good" on all three.</strong></p><p>For a small business, the point is not a perfect score. It is a site that loads quickly on a phone, responds when someone taps "Book now" and does not jump around while they read. Google's Search documentation says it highly recommends achieving good Core Web Vitals for success with Search, though good scores alone do not guarantee rankings.</p><p>There is a practical reason to care beyond search, too. A slow or jumpy page frustrates people who arrived from an ad you paid for, a Google Business Profile listing or a social post. Improving the experience helps every channel that sends visitors to your site, and the fixes are often simple once you know which page templates are failing and why.</p><h2>The three Core Web Vitals and their thresholds</h2><div class="tbl"><table><thead><tr><th>Metric</th><th>What it measures</th><th>Good</th><th>Poor</th></tr></thead><tbody><tr><td>Largest Contentful Paint (LCP)</td><td>How long the main image or text block takes to appear</td><td>2.5 seconds or less</td><td>Over 4 seconds</td></tr><tr><td>Interaction to Next Paint (INP)</td><td>How quickly the page responds to taps, clicks and key presses</td><td>200 milliseconds or less</td><td>Over 500 milliseconds</td></tr><tr><td>Cumulative Layout Shift (CLS)</td><td>How much content moves unexpectedly while loading</td><td>0.1 or less</td><td>Over 0.25</td></tr></tbody></table></div><p>Scores between good and poor are rated "needs improvement". Google measures each one at the 75th percentile of page visits, separately for mobile and desktop. INP replaced the older First Input Delay metric as a Core Web Vital in 2024.</p><h2>How to check your Core Web Vitals</h2><h3>Search Console</h3><p>The Core Web Vitals report in Google Search Console groups your URLs into good, needs improvement and poor, based on real visitors. Google's Search documentation points site owners to this report first.</p><h3>PageSpeed Insights</h3><p>PageSpeed Insights shows two kinds of data for any public URL:</p><ul><li><strong>Field data</strong> from real Chrome users over the previous 28 days, from the Chrome UX Report. This is what counts.</li><li><strong>Lab data</strong> from a single simulated load by Lighthouse, emulating a mid-range phone on a mobile network. It is useful for debugging but can differ from real results.</li></ul><p>Many small business sites do not have enough traffic for page-level field data. In that case PageSpeed Insights falls back to data for your whole site, and if there is not enough of that either, you will only see lab data.</p><h2>Fixing slow loading (LCP)</h2><p>The LCP element is usually your hero image, a banner or a large heading. Common fixes:</p><ul><li>Compress and resize hero images, and serve modern formats such as WebP or AVIF.</li><li>Do not lazy-load the main above-the-fold image; load it early.</li><li>Use good hosting and a content delivery network so the server responds quickly.</li><li>Cut heavy sliders, autoplaying videos and unused plugins.</li><li>Reduce render-blocking CSS and JavaScript, especially from page builders.</li></ul><h2>Fixing sluggish taps and clicks (INP)</h2><p>INP tracks the latency of clicks, taps and key presses throughout a visit, from the input until the browser paints the next frame. Scrolling and hovering do not count. Poor INP usually comes from too much JavaScript:</p><ul><li>Remove chat widgets, trackers and pop-ups you no longer use.</li><li>Delay non-essential third-party scripts until after the page loads.</li><li>Keep menus, filters and forms light, especially on mobile.</li><li>Ask your developer to break up long tasks so the browser can respond between them.</li></ul><h2>Fixing jumping layouts (CLS)</h2><p>Layout shift is when the button you were about to tap moves because something loaded above it. The usual causes:</p><ul><li>Images and videos without set width and height, so the browser cannot reserve space.</li><li>Web fonts that render larger or smaller than the fallback font.</li><li>Ads, embeds or widgets that resize after loading.</li><li>Banners, cookie notices or promotions inserted above existing content.</li></ul><p>Setting dimensions on media, reserving space for embeds and showing notices as overlays rather than pushing content down fixes most problems.</p><h2>Core Web Vitals priorities for small businesses</h2><ol><li>Check the Core Web Vitals report in Search Console and note which page groups fail.</li><li>Start with templates that carry the most traffic and leads, such as your home page, service pages and booking page.</li><li>Fix images and third-party scripts first; they are behind many problems.</li><li>Retest with PageSpeed Insights, then wait for field data to update, which takes up to 28 days.</li><li>Recheck after adding any new plugin, tracking code or theme update.</li></ol><p>If your site is built on a heavy theme with dozens of plugins, there may be a point where a lighter rebuild costs less than repeated patching. Ask for a short audit first, so any decision to rebuild is based on what is actually slowing the site down.</p><h2>How we can help</h2><p>Our <a href="/services/website-development">website development team</a> builds fast, lightweight sites and can audit an existing site against Core Web Vitals. Pair that with our <a href="/services/seo-ai-search">SEO and AI search service</a> to improve how your pages rank. If you are weighing a rebuild, see our guide on <a href="/blog/how-to-choose-a-web-development-company-usa">how to choose a web development company in the USA</a>.</p>
+<h2>Sources</h2>
+<ul><li><a href="https://web.dev/articles/vitals" rel="noopener" target="_blank">Web Vitals (web.dev, Google)</a></li><li><a href="https://web.dev/articles/inp" rel="noopener" target="_blank">Interaction to Next Paint (INP) (web.dev, Google)</a></li><li><a href="https://web.dev/articles/lcp" rel="noopener" target="_blank">Largest Contentful Paint (LCP) (web.dev, Google)</a></li><li><a href="https://web.dev/articles/cls" rel="noopener" target="_blank">Cumulative Layout Shift (CLS) (web.dev, Google)</a></li><li><a href="https://developers.google.com/search/docs/appearance/core-web-vitals" rel="noopener" target="_blank">Understanding Core Web Vitals and Google search results (Google Search Central)</a></li><li><a href="https://developers.google.com/speed/docs/insights/v5/about" rel="noopener" target="_blank">About PageSpeed Insights (Google for Developers)</a></li></ul></article><section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Frequently asked questions</h2><details><summary>What are good Core Web Vitals scores?</summary><p>Largest Contentful Paint of 2.5 seconds or less, Interaction to Next Paint of 200 milliseconds or less and Cumulative Layout Shift of 0.1 or less, measured at the 75th percentile of visits.</p></details><details><summary>Do Core Web Vitals affect Google rankings?</summary><p>Google says good Core Web Vitals align with what its ranking systems reward and recommends achieving them, but they do not guarantee a top ranking. Relevant, helpful content still matters most.</p></details><details><summary>Why does PageSpeed Insights show different scores each time?</summary><p>The lab score comes from a single simulated load, so it varies. Field data from real Chrome users over 28 days is the more reliable measure.</p></details><details><summary>What replaced First Input Delay?</summary><p>Interaction to Next Paint (INP) replaced First Input Delay as a Core Web Vital in 2024. It measures responsiveness across the whole visit, not just the first interaction.</p></details><details><summary>Why is there no field data for my site?</summary><p>Field data needs enough visits from opted-in Chrome users. New or low-traffic pages may only show site-wide data, or lab data alone.</p></details></section><aside class="gfav" aria-label="Add Dublin Digital Studios to your Google favorites"><div><h2>See our guides first on Google</h2><p>Add Dublin Digital Studios to your favorites on Google, and our new articles are more likely to show up for you in Top Stories and AI answers.</p></div><a class="gfav-btn" href="https://www.google.com/preferences/favorites?q=dublindigitalstudios.com" target="_blank" rel="noopener"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><span>Add to favorites on Google</span></a></aside><aside class="cta-band"><div><h2>Want help with this for your business?</h2><p>Free strategy call and growth audit. Reply on WhatsApp, usually the same day.</p></div><a class="btn" href="https://wa.me/918840006050?text=Hi%20Dublin%20Digital%20Studios%2C%20I%20read%20your%20article%20%22Core%20Web%20Vitals%20Explained%20for%20US%20Small%20Business%20Websites%22%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">Chat on WhatsApp</a></aside>
+<section class="related"><h2>Keep reading</h2><div class="grid"><a class="card" href="/blog/how-to-choose-a-web-development-company-usa"><span class="tag">Web Development · USA</span><h3>How to Choose a Web Development Company in the USA: 2026 Buyer&#x27;s Checklist</h3><p>“Web development company” is searched thousands of times a month in the US. Here is how to compare quotes and avoid the expensive mistakes.</p></a><a class="card" href="/blog/how-much-does-a-website-cost"><span class="tag">Web Development</span><h3>How Much Does a Website Cost in 2026? An Honest Guide for Small Businesses</h3><p>Website prices range from free templates to six-figure builds. Here is what actually drives the cost, and how to budget sensibly.</p></a><a class="card" href="/blog/what-is-seo"><span class="tag">SEO &amp; AI Search</span><h3>What Is SEO? Search Engine Optimisation Explained</h3><p>How Google decides which pages to show, what SEO work actually involves, and how to spot an agency you can trust.</p></a></div></section></div></div>
+</main>
+<footer class="ftr"><div class="wrap"><div class="cols">
+<div><img src="/assets/dds-logo-square.png" alt="Dublin Digital Studios" width="56" height="56" loading="lazy"><p style="max-width:300px">Digital marketing and creative agency. Team based in India, working with clients in Dublin, across Ireland, in India and worldwide.</p>
+<p><a href="https://wa.me/918840006050?text=Hi%20Dublin%20Digital%20Studios%2C%20I%20would%20like%20to%20book%20a%20free%20strategy%20call." target="_blank" rel="noopener" style="color:#FFD600">WhatsApp +91 88400 06050</a></p></div>
+<nav aria-label="Services"><b>Services</b><a href="/services/digital-marketing">Digital Marketing</a><a href="/services/performance-marketing">Performance Marketing</a><a href="/services/social-media-marketing">Social Media Marketing</a><a href="/services/seo-ai-search">SEO &amp; AI Search Optimisation (GEO)</a><a href="/services/website-development">Website Development</a><a href="/services/app-development">App Development</a><a href="/services/ecommerce-website-development">E-commerce Website Development</a><a href="/services/creative-design">Creative Design &amp; Branding</a><a href="/services/graphic-design">Graphic Design</a><a href="/services/branding">Branding &amp; Brand Identity</a><a href="/services/video-editing">Video Editing</a><a href="/services/content-creation">Content Creation</a><a href="/services/public-relations">PR &amp; Digital PR</a><a href="/services/ai-agents-automation">AI Marketing &amp; AI Agents</a></nav>
+<nav aria-label="Locations"><b>Locations</b><a href="/digital-marketing-agency-noida">Digital Marketing Agency in Noida &amp; Delhi NCR</a><a href="/digital-marketing-agency-dublin">Digital Marketing Agency for Dublin Businesses</a><a href="/creative-agency-ireland">Creative Agency for Irish Brands</a><a href="/digital-marketing-agency-india">Digital Marketing Agency in India</a><a href="/locations">All locations</a></nav>
+<nav aria-label="Resources"><b>Resources</b><a href="/about">About us</a><a href="/blog">Blog</a><a href="/industries">Industries</a><a href="/case-studies">Case studies</a><a href="/#designs">Creative gallery</a><a href="/services">All services</a><a href="/privacy">Privacy</a><a href="https://www.google.com/preferences/favorites?q=dublindigitalstudios.com" target="_blank" rel="noopener">Add us to your Google favorites</a></nav>
+</div><p style="margin-top:28px">&copy; 2026 Dublin Digital Studios</p></div></footer>
+</body>
+</html>
