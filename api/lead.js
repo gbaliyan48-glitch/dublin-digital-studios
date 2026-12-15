@@ -16,7 +16,7 @@ const FORMS = {
   },
   'astrology-growth': {
     type: 'Astrology & spiritual business growth', country: '', businessLabel: 'business or brand name', profLabel: 'profession',
-    budgets: ['₹10,000–₹15,000', '₹15,000–₹25,000', '₹25,000–₹35,000', '₹35,000–₹50,000', '₹50,000+'],
+    budgets: ['Under ₹10,000', '₹10,000–₹15,000', '₹15,000–₹25,000', '₹25,000–₹35,000', '₹35,000–₹50,000', '₹50,000+'],
     services: ['Website Development', 'Reels & Video Editing', 'Social Media Management', 'YouTube Growth', 'Digital Advertising Consultancy', 'SEO', 'Consultation Booking System', 'Payment Integration', 'CRM and Automation', 'Complete Digital Solution'],
     professions: ['Astrologer', 'Numerologist', 'Vastu Consultant', 'Tarot Reader', 'Spiritual Coach', 'Astrology Academy', 'Other'],
   },
