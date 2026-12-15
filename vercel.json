@@ -71,6 +71,11 @@
       "permanent": true
     },
     {
+      "source": "/seo-services",
+      "destination": "/services/seo-ai-search",
+      "permanent": true
+    },
+    {
       "source": "/services/seo",
       "destination": "/services/seo-ai-search",
       "permanent": true

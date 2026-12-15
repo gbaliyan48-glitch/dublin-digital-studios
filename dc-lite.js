@@ -68,6 +68,7 @@
       var t = {}, h = {}, ref = null;
       for (var a = 0; a < c.attributes.length; a++) {
         var name = c.attributes[a].name, val = c.attributes[a].value;
+        if (name.indexOf('dc-') === 0) name = name.slice(3); /* dc-href / dc-src keep template holes out of crawlers' link lists */
         if (name.indexOf('hint-') === 0) continue;
         var m = val.match(WHOLE);
         if (name === 'ref') { ref = m ? lookup(m[1], scope) : null; continue; }
