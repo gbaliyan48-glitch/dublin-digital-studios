@@ -94,6 +94,12 @@ module.exports = async (req, res) => {
       sources: rows(B[0]), devices: rows(B[1]), events: rows(B[2]), cities: rows(B[3]), landing: rows(B[4]),
     }));
   } catch (err) {
-    res.statusCode = 200; res.end(JSON.stringify({ configured: true, error: String(err.message || err) }));
+    const raw = process.env.GA_PRIVATE_KEY || '';
+    const keyCheck = /DECODER|PEM|private key|asn1/i.test(String(err.message)) ? {
+      rawLength: raw.length, startsWith: raw.trim().slice(0, 12).replace(/[A-Za-z0-9+/]/g, '*'),
+      hasBegin: /-----BEGIN [A-Z ]*PRIVATE KEY-----/.test(raw), hasEnd: /-----END [A-Z ]*PRIVATE KEY-----/.test(raw),
+      bodyChars: (key.match(/-----BEGIN[^\n]*\n([\s\S]*?)-----END/) || ['', ''])[1].replace(/\s/g, '').length,
+    } : undefined;
+    res.statusCode = 200; res.end(JSON.stringify({ configured: true, error: String(err.message || err), keyCheck }));
   }
 };
