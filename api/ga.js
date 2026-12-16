@@ -33,6 +33,21 @@ const rows = (rep) => (rep && rep.rows ? rep.rows.map((r) => ({
   d: (r.dimensionValues || []).map((x) => x.value), m: (r.metricValues || []).map((x) => Number(x.value)),
 })) : []);
 
+
+// Accepts the private key however it was pasted: the whole JSON key file, the quoted
+// JSON value, literal "\n" sequences, or a PEM squashed onto one line.
+function normaliseKey(raw) {
+  let v = String(raw).trim();
+  if (v.startsWith('{')) { try { v = JSON.parse(v).private_key || ''; } catch (e) { /* fall through */ } }
+  v = v.replace(/^"private_key"\s*:\s*/, '').replace(/,\s*$/, '').trim();
+  if (v.startsWith('"') && v.endsWith('"')) { try { v = JSON.parse(v); } catch (e) { v = v.slice(1, -1); } }
+  v = v.replace(/\\\\n/g, '\n').replace(/\\n/g, '\n').replace(/\r/g, '');
+  const m = v.match(/-----BEGIN ([A-Z ]*PRIVATE KEY)-----([\s\S]*?)-----END \1-----/);
+  if (!m) return v;
+  const body = m[2].replace(/[^A-Za-z0-9+/=]/g, '');
+  return `-----BEGIN ${m[1]}-----\n${body.match(/.{1,64}/g).join('\n')}\n-----END ${m[1]}-----\n`;
+}
+
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   res.setHeader('Content-Type', 'application/json');
@@ -40,7 +55,7 @@ module.exports = async (req, res) => {
   if (!(await isAdmin(token))) { res.statusCode = 401; return res.end(JSON.stringify({ error: 'Not signed in as an admin' })); }
 
   const prop = process.env.GA4_PROPERTY_ID, email = process.env.GA_CLIENT_EMAIL;
-  const key = (process.env.GA_PRIVATE_KEY || '').replace(/\\n/g, '\n');
+  const key = normaliseKey(process.env.GA_PRIVATE_KEY || '');
   if (!prop || !email || !key) { res.statusCode = 200; return res.end(JSON.stringify({ configured: false })); }
 
   const days = Math.max(1, Math.min(365, parseInt((req.query && req.query.days) || '30', 10) || 30));
