@@ -14,8 +14,7 @@ on:
     - cron: "3 2 * * *"
   workflow_dispatch:
   push:
-    branches: [main]
-    paths: ["_scheduled/manifest.json"]
+    branches: [main]   # any change to the site also publishes posts that are due
 
 permissions:
   contents: write
