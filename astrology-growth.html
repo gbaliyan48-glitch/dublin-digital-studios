@@ -652,6 +652,26 @@ body.agp .hp-spot:hover::after{opacity:1}
 @keyframes hpSx{from{clip-path:inset(0 4% 0 4% round 56px)}to{clip-path:inset(0 0 0 0 round 0)}}
 @keyframes hpMark{from{background-size:0% 100%}to{background-size:100% 100%}}
 @keyframes hpRt{from{opacity:.15;transform:translateY(.35em)}to{opacity:1;transform:none}}
+/* ===== Galaxy hero (Dec 2026): animated orbit scene recreated from the Galaxy Infographic design ===== */
+body.agp .ag .ahero{background:#0B0A14}
+body.agp .ahero .hp-glow.g1{opacity:.55}
+.gx{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.gx::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,10,20,.92) 0%,rgba(11,10,20,.72) 34%,rgba(11,10,20,.15) 62%,rgba(11,10,20,0) 80%),linear-gradient(180deg,rgba(11,10,20,.55) 0%,rgba(11,10,20,0) 22%)}
+.gx-svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.gx-l{transition:transform .9s cubic-bezier(.16,1,.3,1)}
+.gx-star{animation:gxTw var(--t,4s) ease-in-out infinite;animation-delay:var(--dl,0s)}
+@keyframes gxTw{0%,100%{opacity:.25}50%{opacity:1}}
+.gx-spark{transform-box:fill-box;transform-origin:center;animation:gxSp 3.6s ease-in-out infinite;animation-delay:var(--dl,0s)}
+@keyframes gxSp{0%,100%{opacity:.45;transform:scale(.75) rotate(0deg)}50%{opacity:1;transform:scale(1.15) rotate(45deg)}}
+.gx-halo{animation:gxBreath 7s ease-in-out infinite alternate}
+@keyframes gxBreath{to{opacity:.6}}
+.gx-rim{animation:gxRim 5s ease-in-out infinite alternate}
+@keyframes gxRim{to{stroke-opacity:.95}}
+@media (max-width:980px){#gxMovers{display:none}}
+.gx-lab{font:500 15px "Spline Sans Mono",monospace;letter-spacing:2px;fill:#E9E4FF;fill-opacity:.82;text-anchor:middle}
+body.agp .ahero .hphoto{box-shadow:0 40px 90px -30px rgba(0,0,0,.95),0 0 0 1px rgba(201,191,255,.18)}
+@media (max-width:980px){.gx::after{background:linear-gradient(180deg,rgba(11,10,20,.86) 0%,rgba(11,10,20,.7) 45%,rgba(11,10,20,.2) 75%,rgba(11,10,20,0) 100%)}}
+@media (prefers-reduced-motion:reduce){.gx-star,.gx-spark,.gx-halo,.gx-rim{animation:none}.gx-l{transition:none}}
 /* ===== Packages (Dec 2026): four packages on a navy and purple glass section, homepage yellow kept as the main accent ===== */
 .sr{position:absolute !important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 body.agp .ag section#packages.pk-sec{background:radial-gradient(70% 55% at 12% 0%,rgba(110,84,255,.28),transparent 70%),radial-gradient(60% 50% at 100% 30%,rgba(54,92,255,.18),transparent 70%),linear-gradient(180deg,#0B0B1F 0%,#0E0C24 55%,#0A0A16 100%);color:#fff;border:0;overflow:hidden;position:relative}
@@ -809,7 +829,39 @@ body.agp .ag .cb h4{font:700 22px/1.2 "Afacad Flux",sans-serif;color:#fff;margin
 <!-- HERO -->
 <section class="ahero" aria-labelledby="hero-title">
   <div class="stars" aria-hidden="true"></div>
-  <div class="hp-glow g1" aria-hidden="true"></div><div class="hp-glow g2" aria-hidden="true"></div>
+  <div class="gx" aria-hidden="true">
+    <svg class="gx-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" focusable="false">
+      <defs>
+        <radialGradient id="gxSky" cx="60%" cy="100%" r="80%"><stop offset="0" stop-color="#2A1F63"/><stop offset=".45" stop-color="#14102E"/><stop offset="1" stop-color="#0B0A14"/></radialGradient>
+        <radialGradient id="gxHalo" cx="50%" cy="50%" r="50%"><stop offset=".62" stop-color="#7B5CFF" stop-opacity=".38"/><stop offset=".8" stop-color="#4B3AB8" stop-opacity=".14"/><stop offset="1" stop-color="#4B3AB8" stop-opacity="0"/></radialGradient>
+        <radialGradient id="gxBody" cx="42%" cy="18%" r="85%"><stop offset="0" stop-color="#6E58D8"/><stop offset=".35" stop-color="#3B2C8C"/><stop offset=".7" stop-color="#1A1440"/><stop offset="1" stop-color="#0C0A1C"/></radialGradient>
+        <linearGradient id="gxRim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC56E" stop-opacity=".75"/><stop offset=".035" stop-color="#FF8F7A" stop-opacity=".4"/><stop offset=".1" stop-color="#B77BFF" stop-opacity="0"/></linearGradient>
+        <radialGradient id="gxP1" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#8F7BFF"/><stop offset=".6" stop-color="#3D2F9C"/><stop offset="1" stop-color="#1B1650"/></radialGradient>
+        <radialGradient id="gxP2" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#6B8BFF"/><stop offset=".6" stop-color="#2B3B8F"/><stop offset="1" stop-color="#141A47"/></radialGradient>
+        <radialGradient id="gxP3" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#9DB6C9"/><stop offset=".6" stop-color="#3F5568"/><stop offset="1" stop-color="#1B2532"/></radialGradient>
+        <radialGradient id="gxSun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFF6C9"/><stop offset=".35" stop-color="#FFD600"/><stop offset=".6" stop-color="#FFB23E" stop-opacity=".55"/><stop offset="1" stop-color="#FFB23E" stop-opacity="0"/></radialGradient>
+        <clipPath id="gxClipBody"><circle cx="880" cy="1260" r="560"/></clipPath>
+      </defs>
+      <rect width="1440" height="900" fill="url(#gxSky)"/>
+      <g class="gx-l gx-stars" data-depth="6"></g>
+      <g class="gx-l" data-depth="12">
+        <g class="gx-orbits" fill="none" stroke="#C9BFFF" stroke-opacity=".22" stroke-width="1.2">
+          <circle cx="880" cy="1260" r="660"/><circle cx="880" cy="1260" r="760"/><circle cx="880" cy="1260" r="860"/><circle cx="880" cy="1260" r="960"/><circle cx="880" cy="1260" r="1060"/>
+        </g>
+        <circle class="gx-halo" cx="880" cy="1260" r="760" fill="url(#gxHalo)"/>
+      </g>
+      <g class="gx-l" data-depth="20" id="gxMovers"></g>
+      <g class="gx-l" data-depth="8">
+        <circle cx="880" cy="1260" r="560" fill="url(#gxBody)"/>
+        <g clip-path="url(#gxClipBody)" class="gx-land" fill="#8C7BFF" fill-opacity=".09">
+          <ellipse cx="760" cy="790" rx="120" ry="34"/><ellipse cx="980" cy="760" rx="80" ry="22"/><ellipse cx="900" cy="840" rx="150" ry="40"/><ellipse cx="640" cy="880" rx="90" ry="30"/><ellipse cx="1110" cy="860" rx="110" ry="30"/>
+        </g>
+        <circle cx="880" cy="1260" r="560" fill="url(#gxRim)"/>
+        <circle class="gx-rim" cx="880" cy="1260" r="561" fill="none" stroke="#FFCF7A" stroke-opacity=".55" stroke-width="2.5"/>
+      </g>
+    </svg>
+  </div>
+  <div class="hp-glow g1" aria-hidden="true"></div>
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/industries">Industries</a> <span aria-hidden="true">/</span> Astrology &amp; Spiritual Business Growth</nav>
     <div class="hgrid">
@@ -1235,6 +1287,66 @@ body.agp .ag .cb h4{font:700 22px/1.2 "Afacad Flux",sans-serif;color:#fff;margin
     });
     jacc.appendChild(it);
   });
+
+  /* galaxy hero: stars, sparkles, orbiting planets and a soft pointer parallax */
+  (function () {
+    var hero = document.querySelector('.ahero'), svg = document.querySelector('.gx-svg');
+    if (!hero || !svg) return;
+    var NS = 'http://www.w3.org/2000/svg', CX = 880, CY = 1260;
+    function el(n, a) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); return e; }
+    var stars = svg.querySelector('.gx-stars'), seed = 7;
+    function rnd() { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; }
+    for (var i = 0; i < 110; i++) {
+      var c = el('circle', { cx: (rnd() * 1440).toFixed(1), cy: (rnd() * 720).toFixed(1), r: (rnd() * 1.3 + .4).toFixed(2), fill: '#fff', 'class': 'gx-star' });
+      c.style.setProperty('--t', (3 + rnd() * 4).toFixed(2) + 's'); c.style.setProperty('--dl', (-rnd() * 6).toFixed(2) + 's'); stars.appendChild(c);
+    }
+    [[250, 300, '#F6A8FF'], [640, 150, '#FFD600'], [1320, 560, '#7DF0C8'], [1180, 120, '#FFFFFF']].forEach(function (p, j) {
+      var w = stars.appendChild(el('g', { transform: 'translate(' + p[0] + ' ' + p[1] + ')' }));
+      var g = w.appendChild(el('path', { d: 'M0 -14 L3 -3 L14 0 L3 3 L0 14 L-3 3 L-14 0 L-3 -3 Z', fill: p[2], 'class': 'gx-spark' }));
+      g.style.setProperty('--dl', (-j * .9) + 's');
+    });
+    var movers = document.getElementById('gxMovers');
+    var P = [
+      { R: 1060, a: -6, amp: 3, sp: .10, r: 44, f: 'url(#gxP1)', lab: 'MERCURY', ring: 'stripe' },
+      { R: 1060, a: 26, amp: 3, sp: .08, r: 50, f: 'url(#gxP2)', lab: 'JUPITER', ring: 'wave' },
+      { R: 860, a: 36, amp: 4, sp: .13, r: 20, f: 'url(#gxP3)', lab: 'MOON' },
+      { R: 660, a: 40, amp: 5, sp: .09, r: 30, f: 'url(#gxSun)', sun: true }
+    ];
+    P.forEach(function (p, k) {
+      var g = el('g', {}), b;
+      if (p.sun) { g.appendChild(el('circle', { r: p.r, fill: p.f })); g.appendChild(el('circle', { r: 11, fill: '#FFE580' })); }
+      else {
+        g.appendChild(el('circle', { r: p.r + 10, fill: '#8C7BFF', 'fill-opacity': '.10' }));
+        b = el('circle', { r: p.r, fill: p.f, stroke: '#B7A8FF', 'stroke-opacity': '.45', 'stroke-width': '1.5' }); g.appendChild(b);
+        if (p.ring) {
+          var cp = el('clipPath', { id: 'gxc' + k }); cp.appendChild(el('circle', { r: p.r })); svg.querySelector('defs').appendChild(cp);
+          var pat = g.appendChild(el('g', { 'clip-path': 'url(#gxc' + k + ')' }));
+          if (p.ring === 'stripe') for (var s2 = -4; s2 <= 4; s2++) pat.appendChild(el('line', { x1: s2 * 12 - 24, y1: -50, x2: s2 * 12 + 24, y2: 50, stroke: '#C9BFFF', 'stroke-opacity': '.22', 'stroke-width': '1.2' }));
+          if (p.ring === 'wave') for (var w2 = -2; w2 <= 2; w2++) pat.appendChild(el('path', { d: 'M' + (-p.r - 4) + ' ' + (w2 * 17) + ' q13 -8 26 0 t26 0 t26 0 t26 0 t26 0', fill: 'none', stroke: '#C9D4FF', 'stroke-opacity': '.3', 'stroke-width': '2' }));
+        }
+        var t = el('text', { y: -(p.r + 18), 'class': 'gx-lab' }); t.textContent = p.lab; g.appendChild(t);
+      }
+      p.g = g; p.ph = k * 1.7; movers.appendChild(g);
+    });
+    function place(t) {
+      P.forEach(function (p) { var a = (p.a + p.amp * Math.sin(t * p.sp + p.ph)) * Math.PI / 180; p.g.setAttribute('transform', 'translate(' + (CX + p.R * Math.sin(a)).toFixed(1) + ' ' + (CY - p.R * Math.cos(a)).toFixed(1) + ')'); });
+    }
+    place(0);
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var on = true, t0 = performance.now();
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { on = e[0].isIntersecting; if (on) requestAnimationFrame(loop); }).observe(hero);
+    function loop(now) { if (!on || document.hidden) return; place((now - t0) / 1000); requestAnimationFrame(loop); }
+    document.addEventListener('visibilitychange', function () { if (!document.hidden && on) requestAnimationFrame(loop); });
+    requestAnimationFrame(loop);
+    if (matchMedia('(pointer: fine)').matches) {
+      var layers = [].slice.call(svg.querySelectorAll('.gx-l'));
+      hero.addEventListener('pointermove', function (e) {
+        var r = hero.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        layers.forEach(function (l) { var d = +l.getAttribute('data-depth'); l.style.transform = 'translate(' + (-x * d).toFixed(1) + 'px,' + (-y * d).toFixed(1) + 'px)'; });
+      });
+      hero.addEventListener('pointerleave', function () { layers.forEach(function (l) { l.style.transform = ''; }); });
+    }
+  })();
 
   /* homepage-style spotlight on cards */
   document.querySelectorAll('.svc,.price,.why div,.ap').forEach(function (el) {
