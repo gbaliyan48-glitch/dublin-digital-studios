@@ -6,6 +6,12 @@ on:
     - cron: "17 19 * * *"   # 00:47 India time, backup if the first is skipped
     - cron: "43 21 * * *"   # 03:13 India time, backup
     - cron: "11 1 * * *"    # 06:41 India time, backup
+    - cron: "53 18 * * *"
+    - cron: "7 20 * * *"
+    - cron: "29 22 * * *"
+    - cron: "37 23 * * *"
+    - cron: "23 0 * * *"
+    - cron: "3 2 * * *"
   workflow_dispatch:
   push:
     branches: [main]
