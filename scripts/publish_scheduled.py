@@ -36,9 +36,34 @@ def insert_once(text, anchor, addition, label):
     return text[:i] + addition + text[i:]
 
 
+GTM = (
+    '<!-- Google Tag Manager -->\n'
+    '<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NR2MWSBD"></script>\n'
+    '<script>\n'
+    '  window.dataLayer = window.dataLayer || [];\n'
+    '  function gtag(){dataLayer.push(arguments);}\n'
+    "  gtag('js', new Date());\n"
+    '</script>\n'
+    '<!-- End Google Tag Manager -->\n'
+)
+
+
+def add_gtm(path):
+    """Make sure the post carries the Google Tag Manager tag right after <head>."""
+    page = read(path)
+    if "GTM-NR2MWSBD" in page:
+        return
+    m = re.search(r"<head(\s[^>]*)?>\n?", page, re.I)
+    if m:
+        cut = m.end()
+        lead = "" if page[cut - 1] == "\n" else "\n"
+        write(path, page[:cut] + lead + GTM + page[cut:])
+
+
 def publish(m):
     slug, url = m["slug"], f"{BASE}/blog/{m['slug']}"
     shutil.move(f"_scheduled/posts/{slug}.html", f"blog/{slug}.html")
+    add_gtm(f"blog/{slug}.html")
 
     blog = read("blog.html")
     card = (f'<a class="card" href="/blog/{slug}"><img class="card-img" src="/assets/img/{m["image"]}" '
