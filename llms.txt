@@ -78,6 +78,9 @@
 
 ## Blog
 
+- [Meta Muse Image 2 and Video 2: What They Mean for Instagram Ads](https://www.dublindigitalstudios.com/blog/meta-muse-image-2-video-2-instagram-whatsapp-ads): Meta's Muse Video 2 makes 30-second clips with synced audio, and both new models will power Advantage+ creative and Ads Creative Studio. What small brands should do.
+- [Meta's Muse AI Agent Launches in India: What Businesses Should Know](https://www.dublindigitalstudios.com/blog/meta-muse-ai-agent-india-whatsapp-businesses): Meta launched Muse, its personal AI agent, in India on WhatsApp and iOS with nearly 20 brand partners. What it does and how Indian businesses should prepare.
+- [Bots Made 60% of Web Page Requests in 2026: What Site Owners Should Do](https://www.dublindigitalstudios.com/blog/cloudflare-bots-60-percent-web-traffic-2026): Cloudflare's 2026 Radar Year in Review says bots made 60% of HTML requests and Claude led AI agent traffic. What it means for your analytics, SEO and AI search.
 - [Anthropic Now Runs 43,000 AI Agents: Lessons for Small Businesses](https://www.dublindigitalstudios.com/blog/anthropic-43000-ai-agents-lessons-for-business): Anthropic says about 43,000 AI agents ran at once on its main internal platform in October 2026. What went wrong at scale and what it means for your business.
 - [Canva Dream Lab Now Has 15+ AI Models: What Marketers Should Know](https://www.dublindigitalstudios.com/blog/canva-dream-lab-ai-models-image-video-audio): Canva relaunched Dream Lab with more than 15 AI models for images, video and audio. What is new, which plans get it and how small brands can use it well.
 - [OpenAI Data: Top Firms Use 8.1x More AI. Lessons for Small Businesses](https://www.dublindigitalstudios.com/blog/openai-enterprise-ai-gap-8x-usage-agents): OpenAI's December 2026 data shows leading firms use 8.1x more AI per person and agents make up 76% of enterprise use. What it means for smaller businesses.
