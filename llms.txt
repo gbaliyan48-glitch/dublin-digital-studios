@@ -78,6 +78,9 @@
 
 ## Blog
 
+- [Claude Quick Write: Dictate and Draft in Almost Any App (Beta)](https://www.dublindigitalstudios.com/blog/claude-quick-write-dictation-any-app): Anthropic's Quick write in the Claude desktop app types your words, or a Claude draft, at your cursor in almost any app. What it does, who gets it and how to use it well.
+- [Meta Opens Muse Realtime Voice to Developers at 2 Cents a Minute](https://www.dublindigitalstudios.com/blog/meta-muse-realtime-voice-api-voice-agents): Meta's Muse Realtime Voice speech-to-speech model is now on the Meta Model API: 200+ voices, 11 languages including Hindi, $0.02 a minute. What it means for businesses.
+- [Adobe Lets You Turn Off Generative AI in Photoshop and Lightroom](https://www.dublindigitalstudios.com/blog/adobe-turn-off-generative-ai-photoshop-lightroom): Adobe added a setting to turn off generative AI in Photoshop and Lightroom, with Illustrator and InDesign next. What it covers and what it means for brands and agencies.
 - [AI Tools for Digital Marketing: A Practical Stack by Task](https://www.dublindigitalstudios.com/blog/ai-tools-for-digital-marketing-stack): Which AI tools and platforms to use for each marketing job: research, writing, design, video, ads, SEO, CRM and automation, with free options and the limits of AI.
 - [Best GitHub Repos for Video Editing, Animation, Design, SEO, Marketing and CRM](https://www.dublindigitalstudios.com/blog/best-github-repos-video-editing-design-seo-crm): Open-source GitHub repositories for creators and marketers: video editing, animation, graphic design, SEO, analytics, email, social scheduling and CRM, with licences.
 - [How to Edit Videos With AI: Free Tools and a Workflow That Works](https://www.dublindigitalstudios.com/blog/how-to-edit-videos-with-ai): How to edit videos with AI: which AI video editors are free, what AI does well (captions, cutting silences, noise removal), what it cannot do, and a Reels workflow.
