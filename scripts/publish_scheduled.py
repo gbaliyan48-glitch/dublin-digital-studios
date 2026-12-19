@@ -63,6 +63,34 @@ def add_gtm(path):
 AI_NEWS = "latest-ai-news.html"
 
 
+def rebuild_ai_news_list():
+    """Rebuild the page's ItemList schema from its cards, newest first, with each post's name and dates."""
+    page = read(AI_NEWS)
+    cards = re.findall(r'<a class="card" href="/blog/([^"]+)">.*?<time datetime="([0-9-]+)">.*?<h2>(.*?)</h2>',
+                       page.split("<!-- ai-news:cards -->", 1)[1], re.S)
+    items = []
+    for n, (slug, date, title) in enumerate(cards, 1):
+        url = f"{BASE}/blog/{slug}"
+        modified = date
+        if os.path.exists(f"blog/{slug}.html"):
+            mm = re.search(r'"dateModified": "([0-9-]+)"', read(f"blog/{slug}.html"))
+            if mm:
+                modified = mm.group(1)
+        items.append({"@type": "ListItem", "position": n, "url": url,
+                      "item": {"@type": "BlogPosting", "@id": f"{url}#article", "url": url,
+                               "headline": html.unescape(title), "datePublished": date, "dateModified": modified}})
+    m = re.search(r'<script type="application/ld\+json">(.*?)</script>', page, re.S)
+    graph = json.loads(m.group(1))
+    for node in graph["@graph"]:
+        if node.get("@type") == "CollectionPage":
+            node["mainEntity"]["itemListElement"] = items
+            node["mainEntity"]["numberOfItems"] = len(items)
+            node["mainEntity"]["itemListOrder"] = "https://schema.org/ItemListOrderDescending"
+            if cards:
+                node["dateModified"] = max(c[1] for c in cards)
+    write(AI_NEWS, page[:m.start(1)] + json.dumps(graph, indent=1, ensure_ascii=False) + page[m.end(1):])
+
+
 def add_to_ai_news(m):
     """Posts with the kicker "AI News" also go on the Latest AI news page, newest first."""
     if m.get("kicker") != "AI News" or not os.path.exists(AI_NEWS):
@@ -75,14 +103,9 @@ def add_to_ai_news(m):
             f'<h2>{esc(m["title"])}</h2><p>{esc(m["lead"])}</p></a>')
     if f'href="/blog/{slug}"' not in page:
         page = insert_once(page, "<!-- ai-news:cards -->", card, "ai news cards")
-    # Rebuild the ItemList from the cards, in page order.
-    slugs = re.findall(r'<a class="card" href="/blog/([^"]+)"', page.split("<!-- ai-news:cards -->", 1)[1])
-    items = ",".join(
-        f'\n       {{\n        "@type": "ListItem",\n        "position": {n},\n        "url": "{BASE}/blog/{s}"\n       }}'
-        for n, s in enumerate(slugs, 1))
-    page = re.sub(r'("@id": "[^"]*/latest-ai-news#list",\s*"itemListElement": \[)[^\]]*(\])',
-                  lambda x: x.group(1) + items + "\n      " + x.group(2), page, count=1)
     write(AI_NEWS, page)
+    rebuild_ai_news_list()
+    page = read(AI_NEWS)
     sm = read("sitemap.xml")
     sm = re.sub(r"(<loc>https://www\.dublindigitalstudios\.com/latest-ai-news</loc><lastmod>)[0-9-]+", r"\g<1>" + m["date"], sm)
     write("sitemap.xml", sm)
