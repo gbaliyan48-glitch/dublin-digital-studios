@@ -12,7 +12,7 @@ html,body{overflow-x:clip}
 .dg-title span{background:linear-gradient(transparent 62%,rgba(255,214,0,.55) 62%)}
 .dg-sub{margin:0;max-width:440px;font-size:15px;line-height:1.55;color:#C8C6C5}
 .dg--light .dg-sub{color:#474646}
-.dg-view{position:relative;overflow:hidden;padding:26px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.dg-view{position:relative;overflow:hidden;padding:64px 0;margin:-30px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
 .dg-glow{position:absolute;z-index:-1;left:50%;top:50%;width:70%;height:70%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(255,214,0,.28),transparent);filter:blur(30px);animation:dg-drift 14s ease-in-out infinite alternate;pointer-events:none}
 .dg--light .dg-glow{background:radial-gradient(closest-side,rgba(255,214,0,.4),transparent)}
 .dg-stage{display:flex;flex-direction:column;gap:var(--gap);transform:perspective(1600px) rotateX(9deg) rotateZ(-3deg) scale(1.08);transform-origin:50% 50%}
@@ -45,7 +45,7 @@ html,body{overflow-x:clip}
   .dg{--w:210px;--gap:14px;margin:40px 0}
   .dg-head{padding:0 20px;margin-bottom:18px}
   .dg--light .dg-head{padding:0 20px}
-  .dg-view{padding:16px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+  .dg-view{padding:36px 0;margin:-16px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
   .dg-stage{transform:perspective(1200px) rotateX(6deg) rotateZ(-2deg) scale(1.04)}
   .dg-bar{height:22px}.dg-bar span{font-size:8.5px}
 }
