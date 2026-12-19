@@ -55,7 +55,7 @@
     build();
     var W = window.innerWidth, H = window.innerHeight, phone = W < 700;
     var light = isLight(el);
-    var shade = light ? '#2a2a2a' : '#f4f4f4', peak = light ? 0.5 : 0.6;
+    var shade = light ? '#1f5fff' : '#4d9bff', peak = light ? 0.42 : 0.72;   // deeper blue on light sections, brighter blue on dark
     var line = Math.min(Math.max(el.getBoundingClientRect().top, H * 0.25), H * 0.8);
     var n = phone ? 4 : 6, longest = 0;
     layer.style.display = 'block';
@@ -64,15 +64,15 @@
       if (i >= n) { p.style.display = 'none'; continue; }
       p.style.display = 'block';
       var s = phone ? rand(1.05, 1.45) * W : rand(0.4, 0.6) * W;
-      var yellow = i === 2;                              // one brand-yellow wisp
+      var accent = i === 2;                              // one light sky-blue wisp
       p.style.width = p.style.height = s + 'px';
-      p.style.background = yellow ? '#FFD600' : shade;
+      p.style.background = accent ? (light ? '#4fa8ff' : '#8fd0ff') : shade;
       var fromLeft = i % 2 === 0;
       var x0 = fromLeft ? -s * rand(0.75, 0.95) : W - s * rand(0.05, 0.25);
       var x1 = fromLeft ? W * rand(0.15, 0.55) - s / 2 : W * rand(0.45, 0.85) - s / 2;
       var y0 = line + rand(-0.16, 0.16) * H - s / 2, y1 = y0 - H * rand(0.08, 0.18);
       var r0 = rand(0, 360), r1 = r0 + rand(-45, 45);
-      var o = yellow ? peak * 0.55 : peak * rand(0.8, 1);
+      var o = accent ? peak * 0.7 : peak * rand(0.8, 1);
       var dur = rand(1500, 2000), delay = i * 60;
       longest = Math.max(longest, dur + delay);
       p.animate([
