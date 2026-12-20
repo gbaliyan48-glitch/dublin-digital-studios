@@ -71,6 +71,9 @@ th{color:var(--mute);font-weight:500;font-size:12px;text-transform:uppercase;let
 .feed{display:flex;flex-direction:column;gap:2px;max-height:420px;overflow:auto}
 .feed div{display:grid;grid-template-columns:70px 90px 1fr;gap:8px;padding:7px 4px;border-bottom:1px solid var(--line);font-size:12.5px}
 .feed time{color:var(--mute)}
+.feed .more{display:block;grid-template-columns:none;border:0;padding:10px 4px;text-align:center;color:var(--mute);font-size:12.5px}
+.feed .more button{min-height:36px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--panel2);color:var(--text);font:inherit;cursor:pointer}
+.feed .more button:hover{border-color:var(--y)}
 .hours{display:grid;grid-template-columns:repeat(24,1fr);gap:3px;align-items:end;height:110px}
 .hours i{display:block;background:var(--y);border-radius:4px 4px 0 0;min-height:2px;opacity:.85}
 .hlab{display:grid;grid-template-columns:repeat(24,1fr);font-size:10px;color:var(--mute);text-align:center;margin-top:4px}
@@ -88,7 +91,7 @@ th{color:var(--mute);font-weight:500;font-size:12px;text-transform:uppercase;let
 @media (max-width:980px){.two,.halves,.thirds{grid-template-columns:1fr}}
 @media (max-width:760px){.mob-only{display:inline-block}.app{grid-template-columns:1fr}.side{display:none}main{padding:16px}
  .mobile-nav{display:flex;gap:6px;overflow:auto;padding-bottom:6px;margin-bottom:14px}.mobile-nav .nav{white-space:nowrap;border:1px solid var(--line)}
- .feed div{grid-template-columns:60px 1fr}.feed div span:nth-child(2){display:none}.tbl-wrap{overflow:auto}}
+ .feed div{grid-template-columns:60px 1fr}.feed div span:nth-child(2){display:none}.feed .more{display:block}.tbl-wrap{overflow:auto}}
 </style>
 </head>
 <body>
@@ -224,11 +227,51 @@ async function boot() {
   $('#whoEmail').textContent = user.email; paintNav(); load();
 }
 async function load() {
-  $('#view').innerHTML = '<div class="empty">Loading…</div>';
-  const { data, error } = await sb.rpc('admin_stats', { days });
+  if (!stats) $('#view').innerHTML = '<div class="empty">Loading…</div>';
+  const [{ data, error }] = await Promise.all([sb.rpc('admin_stats', { days }), loadActivity(false, true)]);
   if (error) { $('#view').innerHTML = `<div class="msg err">${esc(error.message)}</div>`; return; }
   stats = data; $('#liveN').textContent = fmt(stats.totals.live_30m); render();
 }
+/* Live activity: every event, newest first, 100 at a time. Older ones load as you scroll the list. */
+const ACT_PAGE = 100;
+let act = { items: [], total: 0, done: false, busy: false, ok: true };
+const newer = (a, b) => (a.ts === b.ts ? a.id > b.id : new Date(a.ts) > new Date(b.ts));
+async function loadActivity(older, quiet) {
+  if (act.busy || (older && act.done)) return;
+  act.busy = true; if (older) paintFeed();
+  const last = act.items[act.items.length - 1];
+  const args = older && last ? { before_ts: last.ts, before_id: last.id, lim: ACT_PAGE } : { lim: ACT_PAGE };
+  const { data, error } = await sb.rpc('admin_activity', args);
+  act.busy = false;
+  if (error) { act.ok = false; if (!quiet) paintFeed(); return; }
+  act.ok = true; act.total = data.total || 0;
+  const got = data.items || [];
+  if (older) { act.items = act.items.concat(got); act.done = got.length < ACT_PAGE; }
+  else {
+    const ids = new Set(got.map((r) => r.id)), oldest = got[got.length - 1];
+    const overlaps = !act.items.length || ids.has(act.items[0].id) || got.length < ACT_PAGE;
+    const kept = overlaps && oldest ? act.items.filter((r) => !ids.has(r.id) && newer(oldest, r)) : [];
+    act.items = got.concat(kept);
+    act.done = kept.length ? act.done : got.length < ACT_PAGE;
+  }
+  if (!quiet) paintFeed();
+}
+const feedRow = (r) => `<div><time title="${esc(new Date(r.ts).toLocaleString())}">${ago(r.ts)} ago</time><span><span class="tag ${esc(r.type)}">${typeName[r.type] || esc(r.type)}</span></span><span>${esc(r.path || '')}${r.label ? ' · ' + esc(r.label) : ''} <span style="color:var(--mute)">${flag(r.country)} ${esc(r.city || '')} ${esc(r.device || '')}${r.ref_host ? ' · from ' + esc(r.ref_host) : ''}</span></span></div>`;
+function paintFeed(scrollTop) {
+  const box = $('#actFeed'), cnt = $('#actCount');
+  if (!box) return;
+  const st = scrollTop ?? box.scrollTop;
+  if (!act.ok && !act.items.length) { box.outerHTML = feed(stats ? stats.recent : []).replace('class="feed"', 'class="feed" id="actFeed"'); if (cnt) cnt.textContent = 'latest 40'; return; }
+  if (!act.items.length) { box.innerHTML = '<div class="empty">No activity yet. Visit the site in another tab and it will appear here.</div>'; if (cnt) cnt.textContent = ''; return; }
+  const tail = act.done ? `<div class="more">That's everything: all ${fmt(act.total)} entries</div>`
+    : act.busy ? '<div class="more">Loading older activity…</div>'
+    : `<div class="more"><button type="button" data-act-more>Load older activity</button></div>`;
+  box.innerHTML = act.items.map(feedRow).join('') + tail;
+  box.scrollTop = st;
+  if (cnt) cnt.textContent = `showing ${fmt(act.items.length)} of ${fmt(act.total)}`;
+}
+document.addEventListener('scroll', (e) => { const b = e.target; if (b && b.id === 'actFeed' && b.scrollTop + b.clientHeight >= b.scrollHeight - 120) loadActivity(true); }, true);
+document.addEventListener('click', (e) => { if (e.target.closest('[data-act-more]')) loadActivity(true); });
 clearInterval(window.__live); window.__live = setInterval(() => { if (!$('#app').classList.contains('hidden') && document.visibilityState === 'visible' && view !== 'ga') load(); }, 60000);
 
 /* ---------- widgets ---------- */
@@ -275,7 +318,7 @@ function render() {
 }
 function overview() {
   if (!stats) return;
-  const t = stats.totals, p = stats.prev;
+  const t = stats.totals, p = stats.prev, st = $('#actFeed')?.scrollTop || 0;
   $('#view').innerHTML = `
   <div class="grid kpis">
     ${kpi('Page views', fmt(t.pageviews), delta(t.pageviews, p.pageviews))}
@@ -287,13 +330,14 @@ function overview() {
   </div>
   <div class="grid two" style="margin-top:16px">
     <div class="card"><h3>Traffic <small>${days === 1 ? 'last 24 hours' : 'last ' + days + ' days'}</small></h3>${lineChart(stats.daily, ['pv', 's', 'c'], ['#FFD600', '#5AA9FF', '#3DDC84'], ['Page views', 'Visits', 'Clicks'])}</div>
-    <div class="card"><h3>Live activity <small>latest 40</small></h3>${feed(stats.recent)}</div>
+    <div class="card"><h3>Live activity <small id="actCount"></small></h3><div class="feed" id="actFeed"></div></div>
   </div>
   <div class="grid thirds" style="margin-top:16px">
     <div class="card"><h3>Top pages</h3>${bars(stats.pages.slice(0, 8))}</div>
     <div class="card"><h3>Where visitors come from</h3>${bars(stats.sources.slice(0, 8))}</div>
     <div class="card"><h3>Countries</h3>${bars(stats.countries.slice(0, 8), countryLabel)}</div>
   </div>`;
+  paintFeed(st);
 }
 function traffic() {
   if (!stats) return;
