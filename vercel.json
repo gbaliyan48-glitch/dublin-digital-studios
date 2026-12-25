@@ -106,6 +106,31 @@
       "permanent": true
     },
     {
+      "source": "/blog/law-firm-marketing-legal-seo-google-ads",
+      "destination": "/blog/law-firm-seo-personal-injury-family-law",
+      "permanent": true
+    },
+    {
+      "source": "/blog/bilingual-arabic-english-seo-saudi-websites",
+      "destination": "/blog/arabic-seo-keyword-research-rtl-bilingual-sites",
+      "permanent": true
+    },
+    {
+      "source": "/blog/real-estate-digital-marketing-india-lead-quality",
+      "destination": "/blog/real-estate-digital-marketing-noida-lead-playbook",
+      "permanent": true
+    },
+    {
+      "source": "/lander",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/Blog",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
       "source": "/_scheduled/:path*",
       "destination": "/blog",
       "permanent": false
