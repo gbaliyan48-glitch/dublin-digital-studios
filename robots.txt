@@ -53,3 +53,4 @@ Allow: /
 Disallow: /404
 
 Sitemap: https://www.dublindigitalstudios.com/sitemap.xml
+Sitemap: https://www.dublindigitalstudios.com/sitemap-ai-news.xml

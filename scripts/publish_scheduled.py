@@ -89,6 +89,8 @@ def rebuild_ai_news_list():
             if cards:
                 node["dateModified"] = max(c[1] for c in cards)
     write(AI_NEWS, page[:m.start(1)] + json.dumps(graph, indent=1, ensure_ascii=False) + page[m.end(1):])
+    import ai_news  # author, company groups, post links, AI news sitemap, homepage and SEO page lists
+    ai_news.refresh_all()
 
 
 def add_to_ai_news(m):
@@ -99,7 +101,7 @@ def add_to_ai_news(m):
     page = read(AI_NEWS)
     card = (f'<a class="card" href="/blog/{slug}"><img class="card-img" src="/assets/img/{m["image"]}" '
             f'alt="" loading="lazy" width="640" height="360"><span class="tag">AI News · '
-            f'<time datetime="{m["date"]}">{datetime.date.fromisoformat(m["date"]).strftime("%-d %b %Y")}</time></span>'
+            f'<time datetime="{m["date"]}">{datetime.date.fromisoformat(m["date"]).strftime("%-d %b %Y")}</time> · By Gaurav Singh Baliyan</span>'
             f'<h2>{esc(m["title"])}</h2><p>{esc(m["lead"])}</p></a>')
     if f'href="/blog/{slug}"' not in page:
         page = insert_once(page, "<!-- ai-news:cards -->", card, "ai news cards")
@@ -156,6 +158,8 @@ def main():
     for m in due:
         publish(m)
         print(m["slug"])
+    import ai_news
+    ai_news.update_footer_year()  # the footer year moves on by itself each January
 
 
 if __name__ == "__main__":
